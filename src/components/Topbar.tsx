@@ -33,6 +33,15 @@ export default function Topbar({
   const navigate = useNavigate()
   const [notifOpen, setNotifOpen] = useState(false)
   const [landingMenuOpen, setLandingMenuOpen] = useState(false)
+  const [landingScrolled, setLandingScrolled] = useState(false)
+
+  useEffect(() => {
+    if (!landing) return
+    const onScroll = () => setLandingScrolled(window.scrollY > 12)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [landing])
   const notifWrapRef = useRef<HTMLDivElement | null>(null)
 
   useEffect(() => {
@@ -66,7 +75,7 @@ export default function Topbar({
   if (landing) {
     return (
       <>
-        <header className="topbar topbar-landing">
+        <header className={`topbar topbar-landing${landingScrolled ? ' topbar-landing-scrolled' : ''}`}>
           <Brand to="/" />
           <nav className="landing-nav" aria-label="Landing navigation">
             {LANDING_LINKS.map((item) => (

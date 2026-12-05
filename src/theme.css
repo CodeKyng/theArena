@@ -1520,3 +1520,194 @@ textarea:focus-visible,
   outline-color:#9dc2f7;
 }
 
+
+/* ── Landing rebuild (21st / Magic UI sections) ───────────────────────────── */
+.landing-app {
+  background: #f6f8fc;
+}
+.landing-app .main-column {
+  position: relative;
+}
+
+/* Header blends into hero: absolute over hero, transparent until scroll */
+.landing-app .topbar-landing {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  height: 76px;
+  padding: 0 max(calc((100% - 1190px) / 2), 48px);
+  background: transparent !important;
+  border-bottom: 1px solid transparent !important;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  color: #173252;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    backdrop-filter 0.25s ease;
+}
+.landing-app .topbar-landing-scrolled {
+  position: fixed;
+  background: rgba(246, 248, 252, 0.82) !important;
+  border-bottom-color: rgba(213, 224, 239, 0.9) !important;
+  backdrop-filter: blur(16px) saturate(1.2);
+  -webkit-backdrop-filter: blur(16px) saturate(1.2);
+  box-shadow: 0 8px 30px rgba(16, 45, 91, 0.06);
+}
+.landing-app .topbar-landing .landing-nav a,
+.landing-app .topbar-landing .login-link {
+  color: #3a506c;
+  font-size: 13px;
+  font-weight: 500;
+}
+.landing-app .topbar-landing .landing-nav a:hover,
+.landing-app .topbar-landing .login-link:hover {
+  color: #d83246;
+}
+.landing-app .topbar-landing .brand {
+  color: #173252;
+}
+.landing-app .landing-mobile-drawer {
+  position: absolute;
+  top: 76px;
+  left: 0;
+  right: 0;
+  z-index: 39;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 20px 16px;
+  background: rgba(246, 248, 252, 0.96);
+  border-bottom: 1px solid #dce4ef;
+  backdrop-filter: blur(14px);
+}
+.landing-app .landing-mobile-drawer a {
+  padding: 10px 8px;
+  border-radius: 8px;
+  color: #25466f;
+  font-size: 14px;
+  font-weight: 500;
+}
+.landing-app .landing-mobile-drawer a:hover {
+  background: #e8f0fb;
+  color: #d83246;
+}
+
+/* Hero sits under transparent header — full-bleed, no double padding clash */
+.landing-app .landing-main {
+  max-width: none;
+  margin: 0;
+  padding: 0 !important;
+  width: 100%;
+}
+.landing-app .hero-section {
+  /* pull hero up so background lives under the header */
+  margin-top: 0;
+  padding-top: 108px; /* header clearance without visible seam */
+  min-height: min(92vh, 820px);
+  border-radius: 0;
+}
+
+/* Shared section chrome */
+.landing-page-rebuild {
+  width: 100%;
+  background: #f6f8fc;
+  color: #172943;
+}
+.landing-section {
+  width: 100%;
+  padding: 72px 0;
+}
+.landing-section-inner {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+}
+.landing-section-kicker {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1.6px;
+  font-weight: 500;
+  color: #d83246;
+  margin: 0;
+}
+.landing-section-title {
+  margin: 10px 0 0;
+  font: 800 clamp(1.75rem, 3.4vw, 2.55rem) / 1.12 Manrope, sans-serif;
+  letter-spacing: -0.04em;
+  color: #142b4b;
+}
+.landing-section-copy {
+  margin: 12px 0 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #5f738f;
+  max-width: 540px;
+}
+.landing-section-header {
+  max-width: 640px;
+}
+.text-accent-brand {
+  color: #d83246;
+  font-style: normal;
+}
+
+.logo-cloud-section {
+  padding-top: 28px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #e4ebf5;
+}
+.stats-section,
+.features-bento-section,
+.how-it-works-section,
+.houses-orbit-section,
+.activity-showcase-section,
+.faq-section,
+.newsletter-section-v2,
+.final-cta-section {
+  border-bottom: 1px solid #e8eef6;
+}
+.testimonials-section {
+  padding-bottom: 56px;
+  border-bottom: 1px solid #e8eef6;
+}
+.landing-footer-v2 {
+  background: #eef3fa;
+  border-top: 1px solid #dce4ef;
+}
+
+/* Keep legacy sections aligned with new rhythm */
+.landing-page-rebuild .discover-section,
+.landing-page-rebuild .builder-section {
+  width: min(1120px, calc(100% - 48px));
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+.landing-page-rebuild .section-wrap {
+  max-width: none;
+}
+
+@media (max-width: 850px) {
+  .landing-app .topbar-landing {
+    padding-left: 18px;
+    padding-right: 18px;
+    height: 64px;
+  }
+  .landing-app .hero-section {
+    padding-top: 88px;
+    min-height: auto;
+  }
+  .landing-section {
+    padding: 56px 0;
+  }
+  .landing-section-inner {
+    width: min(1120px, calc(100% - 32px));
+  }
+  .landing-app .landing-mobile-drawer {
+    top: 64px;
+  }
+}

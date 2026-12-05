@@ -3,6 +3,32 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 215 50% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 50% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 50% 15%;
+    --primary: 214 70% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 214 32% 94%;
+    --secondary-foreground: 215 50% 20%;
+    --muted: 214 28% 94%;
+    --muted-foreground: 215 16% 42%;
+    --accent: 352 68% 52%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 28% 88%;
+    --input: 214 28% 88%;
+    --ring: 214 70% 42%;
+    --radius: 0.75rem;
+  }
+}
+
+
+@layer base {
   * {
     border-color: #27252c;
   }
@@ -38,6 +64,12 @@
   ::selection {
     background: rgba(99, 102, 241, 0.3);
     color: #fff;
+  }
+  .theme {
+    --animate-marquee: marquee var(--duration) infinite linear;
+    --animate-marquee-vertical: marquee-vertical var(--duration) linear infinite;
+    --animate-shine: shine var(--duration) infinite linear;
+    --animate-orbit: orbit calc(var(--duration)*1s) linear infinite;
   }
 }
 

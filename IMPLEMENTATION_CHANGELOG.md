@@ -1,6 +1,14 @@
 # Implementation Changelog
 
 
+
+## Landing rebuild with 21st.dev / Magic UI (2026-12-05)
+
+- Kept `HeroSection` unchanged; rebuilt the rest of the public landing around Magic UI + shadcn components (featured on 21st.dev).
+- Added sections: Logo marquee, live stats (NumberTicker), Features bento, How it works, Houses orbit, Activity stream (AnimatedList), Testimonials marquee, FAQ accordion, Newsletter, Final CTA (BorderBeam), richer footer.
+- Installed registry components: marquee, number-ticker, bento-grid, blur-fade, border-beam, shine-border, animated-list, orbiting-circles, plus shadcn button/accordion/card/badge/separator/avatar.
+- Landing header now sits *over* the hero (transparent) and glass-blurs on scroll so it blends into the hero background.
+
 ## Logo brand integration (2026-12-05)
 
 - Wired `public/logo.png` (navy + crimson monogram) into the shared `Brand` component used by Sidebar, landing Topbar, LandingFooter, and AuthBrandPanel.
