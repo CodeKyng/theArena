@@ -1,5 +1,14 @@
 # Implementation Changelog
 
+
+## Logo brand integration (2026-12-05)
+
+- Wired `public/logo.png` (navy + crimson monogram) into the shared `Brand` component used by Sidebar, landing Topbar, LandingFooter, and AuthBrandPanel.
+- Added `public/logo-light.png` (white + crimson) for dark surfaces (sidebar / dark auth panel).
+- Replaced the CSS geometric brand-mark with the real logo images; CSS auto-selects dark vs light mark by context.
+- Hero “Get Started” feature card now uses the light monogram on the blue plate instead of a plain “A”.
+- Favicon set: `favicon-32.png`, `favicon-48.png`, full `logo.png`, plus `apple-touch-icon.png` and theme-color.
+
 ## Architectural Migration Summary
 Evolved the imported static community UI template (`P0lym4thPunk/theArena`) into a stateful, specification-compliant frontend prototype of **The Arena**.
 
