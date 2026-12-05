@@ -5,6 +5,7 @@ import { useArena } from '../app/arenaContext'
 import { LANDING_LINKS, resolveBreadcrumb } from '../app/navigation'
 import AccountMenu from './AccountMenu'
 import Brand from './Brand'
+import ThemeToggle from './ThemeToggle'
 
 export default function Topbar({
   landing = false,
@@ -104,6 +105,7 @@ export default function Topbar({
                 </Link>
               </>
             )}
+            <ThemeToggle className="theme-toggle-landing" />
             <button
               type="button"
               className="icon-button landing-mobile-toggle"
@@ -174,6 +176,7 @@ export default function Topbar({
       </div>
 
       <div className="topbar-actions">
+        <ThemeToggle />
         {sidebarCollapsed && (
           <button
             type="button"

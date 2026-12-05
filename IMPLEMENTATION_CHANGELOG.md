@@ -2,6 +2,14 @@
 
 
 
+
+## Light / dark mode with diagonal wipe (2026-12-05)
+
+- Added `ThemeProvider` (`arena.theme` in localStorage, system preference fallback) and FOUC-safe boot script in `index.html`.
+- Moon/Sun toggle in landing topbar, workspace topbar, and auth screen.
+- Theme switch uses the View Transitions API with a **diagonal clip-path wipe**; CSS fallback overlay when VT is unavailable; reduced-motion skips animation.
+- Comprehensive `dark-mode.css` surface overrides for app chrome, landing sections, hero, auth, cards, and marquees.
+
 ## Landing rebuild with 21st.dev / Magic UI (2026-12-05)
 
 - Kept `HeroSection` unchanged; rebuilt the rest of the public landing around Magic UI + shadcn components (featured on 21st.dev).
