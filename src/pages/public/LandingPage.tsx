@@ -11,7 +11,6 @@ import LandingFooter from '../../components/landing/LandingFooter'
 import LogoCloud from '../../components/landing/LogoCloud'
 import Newsletter from '../../components/landing/Newsletter'
 import OpportunityHighlights from '../../components/landing/OpportunityHighlights'
-import StatsSection from '../../components/landing/StatsSection'
 import Testimonials from '../../components/landing/Testimonials'
 
 export default function LandingPage() {
@@ -23,7 +22,6 @@ export default function LandingPage() {
       <HeroSection />
 
       <LogoCloud />
-      <StatsSection />
       <FeaturesBento />
       <HowItWorks />
       <HousesOrbit />
