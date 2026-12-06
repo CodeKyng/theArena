@@ -1955,3 +1955,260 @@ html.dark .docs-side-external{border-top-color:#2a3a52}
 @media (max-width:900px){
   .landing-nav{display:none}
 }
+
+/* ── Platform feature cards ─────────────────────────────────────────────── */
+.features-bento-section .features-header{
+  max-width:640px;
+}
+.feature-bento-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+}
+.feature-bento-grid > .feature-card--wide,
+.feature-bento-grid > [class*="feature-card--wide"]{
+  grid-column:span 2;
+}
+/* BlurFade wrappers should stretch */
+.feature-bento-grid > *{
+  display:flex;
+  min-height:100%;
+}
+.feature-bento-grid > *.feature-card--wide,
+.feature-bento-grid > [class*="feature-card--wide"]{
+  grid-column:span 2;
+}
+.feature-bento-grid > * > .feature-card{
+  flex:1;
+  width:100%;
+  min-height:100%;
+}
+
+.feature-card{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  min-height:220px;
+  overflow:hidden;
+  border:1px solid #d7e2f1;
+  border-radius:18px;
+  background:#fff;
+  text-decoration:none;
+  color:inherit;
+  box-shadow:
+    0 1px 0 rgba(255,255,255,.8) inset,
+    0 10px 28px rgba(16,45,91,.06);
+  transition:
+    transform .25s cubic-bezier(.2,.8,.2,1),
+    border-color .2s ease,
+    box-shadow .25s ease;
+}
+.feature-card:hover,
+.feature-card:focus-visible{
+  transform:translateY(-3px);
+  border-color:#a8c4e8;
+  box-shadow:
+    0 1px 0 rgba(255,255,255,.9) inset,
+    0 18px 40px rgba(16,45,91,.12);
+  outline:none;
+}
+.feature-card:focus-visible{
+  box-shadow:
+    0 0 0 3px rgba(30,92,181,.25),
+    0 18px 40px rgba(16,45,91,.12);
+}
+.feature-card-bg{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+}
+.feature-card-body{
+  position:relative;
+  z-index:2;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  height:100%;
+  padding:22px 22px 18px;
+}
+.feature-card-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+.feature-card-icon{
+  display:grid;
+  place-items:center;
+  width:44px;
+  height:44px;
+  border-radius:12px;
+  color:#1e5cb5;
+  background:linear-gradient(160deg,#e8f0fb,#fff);
+  border:1px solid #d5e4f7;
+  box-shadow:0 6px 14px rgba(30,92,181,.08);
+  transition:transform .25s ease, background .2s ease;
+}
+.feature-card:hover .feature-card-icon{
+  transform:scale(1.05);
+  background:linear-gradient(160deg,#1e5cb5,#2a6fd1);
+  color:#fff;
+  border-color:#1e5cb5;
+}
+.feature-card-badge{
+  font:600 10px/1 "DM Mono",monospace;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:#1e5cb5;
+  background:#e8f0fb;
+  border:1px solid #d0e0f5;
+  border-radius:999px;
+  padding:5px 9px;
+}
+.feature-card-copy{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  flex:1;
+}
+.feature-card-copy h3{
+  margin:0;
+  font:700 18px/1.25 Manrope,sans-serif;
+  letter-spacing:-.3px;
+  color:#142b4b;
+}
+.feature-card-copy p{
+  margin:0;
+  font-size:13.5px;
+  line-height:1.6;
+  color:#5a7190;
+  max-width:42ch;
+}
+.feature-card-cta{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  margin-top:auto;
+  padding-top:6px;
+  font:600 13px/1 Manrope,sans-serif;
+  color:#1e5cb5;
+  transition:gap .2s ease;
+}
+.feature-card:hover .feature-card-cta{
+  gap:10px;
+}
+.feature-card-sheen{
+  pointer-events:none;
+  position:absolute;
+  inset:0;
+  z-index:1;
+  background:linear-gradient(135deg,transparent 40%,rgba(30,92,181,.04) 100%);
+  opacity:0;
+  transition:opacity .25s ease;
+}
+.feature-card:hover .feature-card-sheen{opacity:1}
+
+/* Distinct soft patterns (blue/white only) */
+.feature-card-pattern{position:absolute;inset:0}
+.feature-card-pattern--houses{
+  background:
+    radial-gradient(ellipse 70% 60% at 100% 0%, rgba(30,92,181,.14), transparent 55%),
+    radial-gradient(circle at 10% 90%, rgba(91,157,255,.1), transparent 40%),
+    linear-gradient(145deg,#f8fbff,#eef4fc);
+}
+.feature-card-pattern--missions{
+  background:
+    radial-gradient(circle at 15% 15%, rgba(30,92,181,.12), transparent 45%),
+    linear-gradient(180deg,#f7faff,#fff);
+}
+.feature-card-pattern--academy{
+  background:
+    linear-gradient(160deg,#eef5ff 0%,#fff 55%,#f5f9ff 100%);
+}
+.feature-card-pattern--ranks{
+  background:
+    radial-gradient(ellipse at 80% 100%, rgba(91,157,255,.14), transparent 50%),
+    linear-gradient(200deg,#fafbff,#eef4fc);
+}
+.feature-card-pattern--steward{
+  background:
+    linear-gradient(180deg,#f3f8ff,#fff 60%);
+}
+.feature-card-pattern--events{
+  background:
+    radial-gradient(circle at 85% 10%, rgba(30,92,181,.13), transparent 42%),
+    linear-gradient(120deg,#f9fbff,#eef3fa);
+}
+
+.features-bottom-note{
+  width:min(100%,560px);
+}
+
+@media (max-width:960px){
+  .feature-bento-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .feature-bento-grid > *.feature-card--wide,
+  .feature-bento-grid > [class*="feature-card--wide"]{
+    grid-column:span 2;
+  }
+}
+@media (max-width:640px){
+  .feature-bento-grid{
+    grid-template-columns:1fr;
+    gap:12px;
+  }
+  .feature-bento-grid > *.feature-card--wide,
+  .feature-bento-grid > [class*="feature-card--wide"]{
+    grid-column:span 1;
+  }
+  .feature-card{min-height:0}
+  .feature-card-body{padding:18px}
+  .feature-card-copy h3{font-size:17px}
+}
+
+html.dark .feature-card{
+  background:#121a28;
+  border-color:#2a3a52;
+  box-shadow:0 12px 32px rgba(0,0,0,.28);
+}
+html.dark .feature-card:hover,
+html.dark .feature-card:focus-visible{
+  border-color:#3d5a82;
+  box-shadow:0 18px 40px rgba(0,0,0,.4);
+}
+html.dark .feature-card-icon{
+  background:linear-gradient(160deg,#1a2740,#152033);
+  border-color:#2a3a52;
+  color:#7eb0ff;
+}
+html.dark .feature-card:hover .feature-card-icon{
+  background:linear-gradient(160deg,#1e5cb5,#2a6fd1);
+  color:#fff;
+  border-color:#2a6fd1;
+}
+html.dark .feature-card-badge{
+  color:#7eb0ff;
+  background:#1a2740;
+  border-color:#2a3a52;
+}
+html.dark .feature-card-copy h3{color:#f2f6fc}
+html.dark .feature-card-copy p{color:#a9bbd0}
+html.dark .feature-card-cta{color:#7eb0ff}
+html.dark .feature-card-pattern--houses,
+html.dark .feature-card-pattern--missions,
+html.dark .feature-card-pattern--academy,
+html.dark .feature-card-pattern--ranks,
+html.dark .feature-card-pattern--steward,
+html.dark .feature-card-pattern--events{
+  background:
+    radial-gradient(ellipse at 90% 0%, rgba(30,92,181,.18), transparent 50%),
+    linear-gradient(145deg,#152033,#121a28);
+}
+html.dark .features-bottom-note{
+  background:#121a28 !important;
+  border-color:#2a3a52 !important;
+  color:#a9bbd0;
+}
+html.dark .features-bottom-note p{color:#a9bbd0}
