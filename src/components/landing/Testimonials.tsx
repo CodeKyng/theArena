@@ -55,7 +55,7 @@ function QuoteCard({
     >
       <blockquote className="text-sm leading-relaxed text-[#3d536e]">“{quote}”</blockquote>
       <figcaption className="mt-4 flex items-center gap-3">
-        <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[#1e5cb5] to-[#d83246] text-[11px] font-bold text-white">
+        <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[#1e5cb5] to-[#1e5cb5] text-[11px] font-bold text-white">
           {name
             .split(' ')
             .map((p) => p[0])

@@ -14,7 +14,7 @@ html.dark {
   --secondary-foreground: 210 25% 90%;
   --muted: 222 16% 16%;
   --muted-foreground: 215 14% 65%;
-  --accent: 352 72% 55%;
+  --accent: 214 72% 52%;
   --accent-foreground: 0 0% 100%;
   --destructive: 0 72% 50%;
   --destructive-foreground: 0 0% 98%;
@@ -27,7 +27,7 @@ html.dark {
   --line: #2a3548;
   --surface: #121a28;
   --page-bg: #0b1220;
-  --pink: #ff6b7c;
+  --pink: #5b9dff;
   --violet: #5b9dff;
 }
 
@@ -91,7 +91,7 @@ html.dark .landing-app .topbar-landing .login-link {
 }
 html.dark .landing-app .topbar-landing .landing-nav a:hover,
 html.dark .landing-app .topbar-landing .login-link:hover {
-  color: #ff7b8a !important;
+  color: #7eb0ff !important;
 }
 html.dark .landing-app .topbar-landing .brand {
   color: #f4f7fb !important;
@@ -110,7 +110,7 @@ html.dark .landing-app .landing-mobile-drawer a {
 }
 html.dark .landing-app .landing-mobile-drawer a:hover {
   background: #1a2740 !important;
-  color: #ff7b8a !important;
+  color: #7eb0ff !important;
 }
 
 /* Brand logos on dark landing header */
@@ -208,7 +208,7 @@ html.dark .auth-art-copy h1 {
   color: #f2f6fc !important;
 }
 html.dark .auth-art-copy h1 em {
-  color: #ff6b7c !important;
+  color: #5b9dff !important;
 }
 html.dark .auth-art-copy > p,
 html.dark .auth-art-foot {
@@ -264,7 +264,7 @@ html.dark .hero-copy h1 {
   color: #f4f7fb !important;
 }
 html.dark .hero-copy h1 em {
-  color: #ff6b7c !important;
+  color: #5b9dff !important;
 }
 html.dark .hero-description {
   color: #a9bbd0 !important;
@@ -290,7 +290,7 @@ html.dark .hero-feature-copy a {
   color: #9aabbf !important;
 }
 html.dark .hero-feature-copy a:hover {
-  color: #ff7b8a !important;
+  color: #7eb0ff !important;
 }
 
 /* Landing rebuild sections */
@@ -308,10 +308,10 @@ html.dark .landing-section-copy {
   color: #9aabbf !important;
 }
 html.dark .landing-section-kicker {
-  color: #ff6b7c !important;
+  color: #5b9dff !important;
 }
 html.dark .text-accent-brand {
-  color: #ff6b7c !important;
+  color: #5b9dff !important;
 }
 
 html.dark .logo-cloud-section {
@@ -383,7 +383,7 @@ html.dark .landing-footer-v2 span {
   color: #9aabbf !important;
 }
 html.dark .landing-footer-v2 a:hover {
-  color: #ff7b8a !important;
+  color: #7eb0ff !important;
 }
 html.dark .landing-footer-v2 p.text-xs,
 html.dark .landing-footer-v2 [class*='uppercase'] {
@@ -542,7 +542,7 @@ html.dark .directory-showcase-side > small {
   color: #b7c7db !important;
 }
 html.dark .directory-showcase-main > a {
-  border-color: #ff6b7c !important;
+  border-color: #5b9dff !important;
 }
 html.dark .directory-showcase-side .showcase-symbol {
   background-color: rgba(255, 255, 255, 0.08) !important;

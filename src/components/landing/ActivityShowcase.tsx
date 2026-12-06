@@ -14,25 +14,25 @@ const ITEMS = [
     icon: CheckCircle2,
     title: 'Proof of Work verified',
     body: 'Soren · +120 XP · +40 CP · Forge Masters',
-    tone: 'bg-[#e7f8ef] text-[#0f8a4b]',
+    tone: 'bg-[#eef5ff] text-[#1e5cb5]',
   },
   {
     icon: Trophy,
     title: 'Ascendancy rank up',
     body: 'Alex · Spartan → Vanguard',
-    tone: 'bg-[#fff3e8] text-[#c45a12]',
+    tone: 'bg-[#eef5ff] text-[#1e5cb5]',
   },
   {
     icon: MessageSquare,
     title: 'House discussion',
     body: 'Heralds · Workshop recap for Season 2 openers',
-    tone: 'bg-[#fdebee] text-[#c92e43]',
+    tone: 'bg-[#e8f0fb] text-[#1e5cb5]',
   },
   {
     icon: Rocket,
     title: 'New mission live',
     body: 'Artisans · Light-mode infographic system',
-    tone: 'bg-[#eef2ff] text-[#4338ca]',
+    tone: 'bg-[#eef5ff] text-[#1e5cb5]',
   },
 ]
 

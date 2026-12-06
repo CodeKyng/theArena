@@ -21,7 +21,7 @@ const features = [
     cta: 'Explore Houses',
     className: 'lg:col-span-2',
     background: (
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,#d8324622,transparent_55%),linear-gradient(145deg,#f8fbff,#eef4fc)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,#1e5cb522,transparent_55%),linear-gradient(145deg,#f8fbff,#eef4fc)]" />
     ),
   },
   {
@@ -54,7 +54,7 @@ const features = [
     cta: 'View ranks',
     className: 'lg:col-span-1',
     background: (
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,#f5c84d22,transparent_50%),#fafbff]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,#5b9dff22,transparent_50%),#fafbff]" />
     ),
   },
   {
@@ -107,10 +107,10 @@ export default function FeaturesBento() {
 
         <BlurFade delay={0.18} inView className="mt-8 flex justify-center">
           <div className="relative overflow-hidden rounded-2xl border border-[#d5e0ef] bg-white px-6 py-4 shadow-sm">
-            <ShineBorder shineColor={['#1e5cb5', '#d83246', '#1e5cb5']} duration={12} borderWidth={1} />
+            <ShineBorder shineColor={['#1e5cb5', '#1e5cb5', '#1e5cb5']} duration={12} borderWidth={1} />
             <p className="relative z-10 text-center text-sm text-[#4a607c]">
               Prefer a guided start?{' '}
-              <Link to="/register" className="font-semibold text-[#1e5cb5] hover:text-[#d83246]">
+              <Link to="/register" className="font-semibold text-[#1e5cb5] hover:text-[#1e5cb5]">
                 Create your Spartan account
               </Link>{' '}
               and pick a House in under two minutes.

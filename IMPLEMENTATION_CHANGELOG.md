@@ -4,6 +4,13 @@
 
 
 
+
+## Blue-and-white palette (2026-12-06)
+
+- Removed orange, amber, gold, crimson, and pink accents across theme CSS, landing sections, and tokens.
+- Unified brand/UI accents to Arena blue (`#1e5cb5` family) on white/light surfaces.
+- Recolored logo monogram accents from red to blue for consistency.
+
 ## Dark-mode hero background (2026-12-06)
 
 - Wired `src/assets/NexusHeroBgBlack.png` as the dark-mode landing hero background (light keeps `NexusHeroBg.jpg`).

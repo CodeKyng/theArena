@@ -73,7 +73,7 @@ export default function HousesOrbit() {
             {inner.map((house) => (
               <div
                 key={house.id}
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-[#f0d4da] bg-white text-xs font-bold text-[#d83246] shadow-md"
+                className="flex h-9 w-9 items-center justify-center rounded-full border border-[#d5e0ef] bg-white text-xs font-bold text-[#1e5cb5] shadow-md"
                 title={house.name}
               >
                 {house.glyph}

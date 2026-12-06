@@ -12,7 +12,7 @@ export default function FinalCTA() {
     <section className="landing-section final-cta-section">
       <div className="landing-section-inner">
         <BlurFade delay={0.05} inView>
-          <div className="relative overflow-hidden rounded-3xl border border-[#1e5cb5]/35 bg-gradient-to-br from-[#102d5b] via-[#1a4f96] to-[#d83246] px-8 py-14 text-center shadow-[0_24px_60px_rgba(16,45,91,0.28)] sm:px-12">
+          <div className="relative overflow-hidden rounded-3xl border border-[#1e5cb5]/35 bg-gradient-to-br from-[#102d5b] via-[#1a4f96] to-[#1e5cb5] px-8 py-14 text-center shadow-[0_24px_60px_rgba(16,45,91,0.28)] sm:px-12">
             <BorderBeam size={120} duration={9} colorFrom="#ffffff" colorTo="#ffb4bf" borderWidth={2} />
             <p className="relative z-10 font-mono text-[10px] tracking-[0.18em] text-white/75">
               SEASON 2 · 90-DAY CYCLE

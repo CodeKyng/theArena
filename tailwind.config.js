@@ -47,10 +47,10 @@ export default {
   				'100': '#e0eaff',
   				'200': '#c7d7fe',
   				'300': '#a5bafd',
-  				'400': '#818cf8',
-  				'500': '#6366f1',
-  				'600': '#4f46e5',
-  				'700': '#4338ca',
+  				'400': '#5b9dff',
+  				'500': '#1e5cb5',
+  				'600': '#174b99',
+  				'700': '#1e5cb5',
   				'800': '#3730a3',
   				'900': '#312e81',
   				'950': '#1e1b4b'
@@ -68,12 +68,12 @@ export default {
   				'900': '#164e63'
   			},
   			neon: {
-  				purple: '#8b5cf6',
+  				purple: '#2a6fd1',
   				blue: '#3b82f6',
   				cyan: '#06b6d4',
-  				green: '#10b981',
-  				pink: '#ec4899',
-  				orange: '#f97316'
+  				green: '#1e5cb5',
+  				pink: '#5b9dff',
+  				orange: '#1e5cb5'
   			},
   			surface: {
   				'1': '#0f0f1a',
@@ -103,7 +103,7 @@ export default {
   		backgroundImage: {
   			'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
   			'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
-  			'arena-gradient': 'linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #06b6d4 100%)',
+  			'arena-gradient': 'linear-gradient(135deg, #1e5cb5 0%, #8b5cf6 50%, #06b6d4 100%)',
   			'dark-gradient': 'linear-gradient(180deg, #0a0a0f 0%, #0f0f1a 100%)',
   			'card-gradient': 'linear-gradient(135deg, rgba(99,102,241,0.1) 0%, rgba(139,92,246,0.05) 100%)',
   			'hero-gradient': 'radial-gradient(ellipse 80% 80% at 50% -20%, rgba(99,102,241,0.3), transparent)'
