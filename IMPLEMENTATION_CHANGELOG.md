@@ -5,6 +5,12 @@
 
 
 
+
+## Blue/white text only (2026-12-06)
+
+- Scrubbed remaining warm red/pink/brown text colors from CSS.
+- Added `text-palette.css` so accents, kickers, badges, and muted copy use blue or cool blue-gray only (white/light in dark mode).
+
 ## Blue-and-white palette (2026-12-06)
 
 - Removed orange, amber, gold, crimson, and pink accents across theme CSS, landing sections, and tokens.

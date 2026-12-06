@@ -6,6 +6,7 @@ import './index.css'
 import './App.css'
 import './theme.css'
 import './dark-mode.css'
+import './text-palette.css'
 import './theme-transition.css'
 import App from './App.tsx'
 

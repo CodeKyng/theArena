@@ -131,7 +131,7 @@ body,.app,.landing-app{background:#f6f8fc;color:#172943}
 .guest-join{border-top:1px solid #345582;padding:14px 1px 3px}
 .guest-join p{font-size:10px;color:#c1cfe2;margin:0 0 10px}
 .guest-join .button{width:100%}
-.auth-error{border:1px solid #edb4ba;background:#fff0f1;color:#9b2431;border-radius:6px;padding:10px 12px;font-size:10px;line-height:1.5;margin:0 0 14px}
+.auth-error{border:1px solid #c5d8f0;background:#eef5ff;color:#1e5cb5;border-radius:6px;padding:10px 12px;font-size:10px;line-height:1.5;margin:0 0 14px}
 .role-picker{border:0;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .role-picker legend{font-size:10px;color:#4d6381;padding:0 0 7px}
 .role-choice{display:flex;align-items:center;gap:8px;text-align:left;border:1px solid #d4deeb;background:#f9fbfe;border-radius:6px;padding:9px;color:#5d718d;cursor:pointer}
@@ -163,10 +163,10 @@ body,.app,.landing-app{background:#f6f8fc;color:#172943}
 .directory-opportunities{background:linear-gradient(115deg,#123b78,#1c5bb0 68%,#3278d0)}
 .directory-projects{background:linear-gradient(115deg,#112f5d,#1d568b 68%,#4883b5)}
 .directory-services{background:linear-gradient(115deg,#13315c,#164c92 70%,#1e5cb5)}
-.directory-grants{background:linear-gradient(115deg,#17376a,#155c9c 65%,#a72c42)}
+.directory-grants{background:linear-gradient(115deg,#17376a,#155c9c 65%,#1e5cb5)}
 .directory-bounties{background:linear-gradient(115deg,#102b52,#144d8a 58%,#2a6fd1)}
 .directory-hackathons{background:linear-gradient(115deg,#0e2a56,#2056a0 68%,#2a6fd1)}
-.directory-events{background:linear-gradient(115deg,#143568,#1c589f 68%,#a82d45)}
+.directory-events{background:linear-gradient(115deg,#143568,#1c589f 68%,#1e5cb5)}
 .directory-discover{background:linear-gradient(115deg,#132e59,#2863aa 65%,#2a6fd1)}
 
 .community-banner,.organization-banner,.learning-hero,.resource-feature,.discussion-hero,.leaderboard-hero,.admin-banner,.org-banner,.applicant-highlight,.achievement-hero,.rep-hero,.service-callout,.application-banner{position:relative;overflow:hidden;border-radius:11px;padding:26px 29px;background:linear-gradient(115deg,#102e5d,#205c9e);color:#fff}
@@ -1005,11 +1005,11 @@ html.dark .directory-showcase-background-dark{display:block!important}
   margin:4px 6px;
 }
 .account-menu-logout{
-  color:#ffb4bd;
+  color:#a8c8f5;
 }
 .account-menu-logout:hover,
 .account-menu-logout:focus-visible{
-  background:#9b2431;
+  background:#1e5cb5;
   color:#fff;
 }
 .profile-identity-actions{
@@ -1120,12 +1120,12 @@ html.dark .directory-showcase-background-dark{display:block!important}
   background:#e5ecf6;
 }
 .account-menu-popover-topbar .account-menu-logout{
-  color:#a11e2f;
+  color:#1e5cb5;
 }
 .account-menu-popover-topbar .account-menu-logout:hover,
 .account-menu-popover-topbar .account-menu-logout:focus-visible{
   background:#e8f0fb;
-  color:#9b2431;
+  color:#1e5cb5;
 }
 
 /* Landing Mobile Nav Toggle & Drawer */
@@ -1171,8 +1171,8 @@ html.dark .directory-showcase-background-dark{display:block!important}
 }
 .button-danger{
   background:var(--arena-red-soft);
-  border-color:#efb8bf;
-  color:#a11e2f;
+  border-color:#a8c8f5;
+  color:#1e5cb5;
 }
 .button-danger:hover:not(:disabled){
   background:#fad6da;
@@ -1412,8 +1412,8 @@ html.dark .directory-showcase-background-dark{display:block!important}
   gap:10px;
 }
 .arena-notice-info{background:#eef5ff;border:1px solid #bfd6f6;color:#164078}
-.arena-notice-warn{background:#fff6ea;border:1px solid #f0cfa0;color:#82430e}
-.arena-notice-danger{background:#fff0f1;border:1px solid #edb4ba;color:#9b2431}
+.arena-notice-warn{background:#fff6ea;border:1px solid #f0cfa0;color:#1e5cb5}
+.arena-notice-danger{background:#fff0f1;border:1px solid #edb4ba;color:#1e5cb5}
 .arena-notice-success{background:#e8f0fb;border:1px solid #b3e5c7;color:#1e5cb5}
 
 /* Unobtrusive Demo Persona Simulation Strip (below fold on landing / slim utility bar in workspace) */
