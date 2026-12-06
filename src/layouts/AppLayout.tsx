@@ -7,11 +7,12 @@ import GlobalModals from '../components/GlobalModals'
 import Sidebar from '../components/Sidebar'
 import Topbar from '../components/Topbar'
 import { loadSidebarCollapsed, saveSidebarCollapsed } from '../services/arenaStore'
+import { isPublicDocsPath } from '../data/docsContent'
 
 export default function AppLayout({ children }: { children?: ReactNode }) {
   const { toast, currentMember, isAuthenticated } = useArena()
   const location = useLocation()
-  const landing = location.pathname === '/'
+  const landing = location.pathname === '/' || isPublicDocsPath(location.pathname)
   const [mobileOpen, setMobileOpen] = useState(false)
   const [collapsed, setCollapsed] = useState<boolean>(() => loadSidebarCollapsed())
   const personaKey = currentMember?.id ?? 'guest'

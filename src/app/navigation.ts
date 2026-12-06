@@ -102,6 +102,15 @@ export function resolveBreadcrumb(
   if (pathname.startsWith('/profile')) return { group: 'Personal', groupTo: '/profile', page: 'My Profile' }
   if (pathname.startsWith('/personalization')) return { group: 'Account', groupTo: '/profile', page: 'Personalization' }
   if (pathname.startsWith('/settings')) return { group: 'Account', groupTo: '/profile', page: 'Settings' }
+  if (pathname.startsWith('/about')) return { group: 'Docs', groupTo: '/about', page: 'About' }
+  if (pathname.startsWith('/getting-started')) return { group: 'Docs', groupTo: '/about', page: 'Getting Started' }
+  if (pathname.startsWith('/spartan-system')) return { group: 'Docs', groupTo: '/about', page: 'Spartan System' }
+  if (pathname.startsWith('/houses-guide')) return { group: 'Docs', groupTo: '/about', page: 'Houses' }
+  if (pathname.startsWith('/ascendancy')) return { group: 'Docs', groupTo: '/about', page: 'Ascendancy' }
+  if (pathname.startsWith('/academy-mission')) return { group: 'Docs', groupTo: '/about', page: 'Academy' }
+  if (pathname.startsWith('/contribute')) return { group: 'Docs', groupTo: '/about', page: 'Contribute' }
+  if (pathname.startsWith('/roadmap')) return { group: 'Docs', groupTo: '/about', page: 'Roadmap' }
+  if (pathname.startsWith('/brand')) return { group: 'Docs', groupTo: '/about', page: 'Brand' }
   if (pathname.startsWith('/help')) return { group: 'Arena', groupTo: '/dashboard', page: 'Help' }
   if (pathname.startsWith('/organisations')) return { group: 'Arena', groupTo: '/dashboard', page: 'Organisations' }
   if (pathname.startsWith('/stewardship')) return { group: 'Governance', groupTo: '/stewardship', page: 'Stewardship' }
@@ -110,9 +119,20 @@ export function resolveBreadcrumb(
 }
 
 export const LANDING_LINKS = [
-  { label: 'Houses', to: '/houses' },
+  { label: 'About', to: '/about' },
+  { label: 'Get started', to: '/getting-started' },
+  { label: 'Spartan System', to: '/spartan-system' },
+  { label: 'Houses', to: '/houses-guide' },
+  { label: 'Academy', to: '/academy-mission' },
+  { label: 'Ascendancy', to: '/ascendancy' },
+  { label: 'Contribute', to: '/contribute' },
+  { label: 'Roadmap', to: '/roadmap' },
+]
+
+/** Product surfaces (authenticated workspace destinations) */
+export const LANDING_PRODUCT_LINKS = [
   { label: 'Missions', to: '/missions' },
   { label: 'Explore', to: '/explore' },
-  { label: 'Academy', to: '/academy' },
   { label: 'Events', to: '/events' },
+  { label: 'Leaderboards', to: '/leaderboards' },
 ]

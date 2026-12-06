@@ -5,6 +5,7 @@ import RequireAuth from './components/RequireAuth'
 import { FEATURE_FLAGS } from './domain/constants'
 import AppLayout from './layouts/AppLayout'
 import LandingPage from './pages/public/LandingPage'
+import DocsPage from './pages/public/DocsPage'
 import AuthPage from './pages/auth/AuthPage'
 import HomePage from './pages/HomePage'
 import NotificationsPage from './pages/NotificationsPage'
@@ -54,6 +55,15 @@ export default function App() {
 
         <Route element={<AppLayout />}>
           <Route path="/" element={<LandingPage />} />
+          <Route path="/about" element={<DocsPage />} />
+          <Route path="/getting-started" element={<DocsPage />} />
+          <Route path="/spartan-system" element={<DocsPage />} />
+          <Route path="/houses-guide" element={<DocsPage />} />
+          <Route path="/ascendancy" element={<DocsPage />} />
+          <Route path="/academy-mission" element={<DocsPage />} />
+          <Route path="/contribute" element={<DocsPage />} />
+          <Route path="/roadmap" element={<DocsPage />} />
+          <Route path="/brand" element={<DocsPage />} />
         </Route>
 
         <Route

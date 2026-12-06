@@ -6,6 +6,14 @@
 
 
 
+
+## Public docs pages from GitBook (2026-12-06)
+
+- Added public documentation pages adapted from https://the-arena-1.gitbook.io/the-arena:
+  About, Getting Started, Spartan System, Houses guide, Ascendancy, Academy mission, Contribute, Roadmap, Brand.
+- Landing header/footer navigation routes to these public pages (no auth required).
+- Shared docs layout with side nav, prev/next, dark mode, and GitBook source links.
+
 ## Blue/white text only (2026-12-06)
 
 - Scrubbed remaining warm red/pink/brown text colors from CSS.
