@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { ArrowRight, ArrowUpRight, Compass, Flame, GraduationCap, Sparkles, Target, CalendarDays } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import nexusHeroBackground from '../../assets/NexusHeroBg.jpg'
+import nexusHeroBackgroundDark from '../../assets/NexusHeroBgBlack.png'
 import nexusHero from '../../assets/NexusHero.png'
 
 export interface DirectoryShowcaseProps {
@@ -40,8 +41,14 @@ export default function DirectoryShowcase({
   return (
     <section className={`directory-showcase directory-${variant}`}>
       <img
-        className="directory-showcase-background"
+        className="directory-showcase-background directory-showcase-background-light"
         src={nexusHeroBackground}
+        alt=""
+        aria-hidden="true"
+      />
+      <img
+        className="directory-showcase-background directory-showcase-background-dark"
+        src={nexusHeroBackgroundDark}
         alt=""
         aria-hidden="true"
       />

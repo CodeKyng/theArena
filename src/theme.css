@@ -563,6 +563,15 @@ svg{flex-shrink:0}
   object-fit:cover;
   object-position:center 43%;
 }
+
+/* Theme-specific hero backgrounds */
+.hero-background-dark{display:none!important}
+html.dark .hero-background-light{display:none!important}
+html.dark .hero-background-dark{display:block!important}
+
+.directory-showcase-background-dark{display:none!important}
+html.dark .directory-showcase-background-light{display:none!important}
+html.dark .directory-showcase-background-dark{display:block!important}
 .hero-background-wash{
   z-index:-2;
   inset:0;
@@ -790,7 +799,7 @@ svg{flex-shrink:0}
     padding:34px 18px 18px;
   }
   .hero-background{object-position:60% center}
-  .hero-background-wash{background-color:rgba(255,255,255,.48)!important}
+  html:not(.dark) .hero-background-wash{background-color:rgba(255,255,255,.48)!important}
   .hero-person{
     left:50%;
     bottom:145px;

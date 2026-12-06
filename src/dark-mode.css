@@ -243,8 +243,23 @@ html.dark .hero-section {
   background: #0b1220;
 }
 html.dark .hero-background-wash {
-  background-color: rgba(8, 14, 26, 0.55) !important;
+  /* Let NexusHeroBgBlack read through; soft vignette only */
+  background:
+    radial-gradient(ellipse at 30% 40%, rgba(11, 18, 32, 0.15), transparent 55%),
+    linear-gradient(90deg, rgba(11, 18, 32, 0.42) 0%, rgba(11, 18, 32, 0.18) 42%, rgba(11, 18, 32, 0.08) 100%) !important;
+  background-color: transparent !important;
 }
+html.dark .hero-section {
+  background: #0b1220;
+}
+html.dark .directory-showcase {
+  background: #0b1220;
+}
+html.dark .directory-showcase-background {
+  opacity: 1;
+  filter: none;
+}
+
 html.dark .hero-copy h1 {
   color: #f4f7fb !important;
 }
@@ -504,3 +519,36 @@ html.dark .logo-pill {
 
 html.dark .auth-main-top .back-home { color: #9aabbf !important; }
 
+
+/* Directory showcase uses the dark hero background in dark mode */
+html.dark .directory-showcase {
+  background-color: #0b1220 !important;
+}
+html.dark .directory-showcase::before {
+  background:
+    linear-gradient(100deg, rgba(11, 18, 32, 0.72) 0%, rgba(11, 18, 32, 0.35) 55%, rgba(11, 18, 32, 0.2) 100%) !important;
+  background-color: transparent !important;
+}
+html.dark .directory-showcase-main h2,
+html.dark .directory-showcase-main p,
+html.dark .directory-showcase-main .section-kicker,
+html.dark .directory-showcase-main > a,
+html.dark .directory-showcase-side > strong,
+html.dark .directory-showcase-side > small {
+  color: #f2f6fc !important;
+}
+html.dark .directory-showcase-main p,
+html.dark .directory-showcase-side > small {
+  color: #b7c7db !important;
+}
+html.dark .directory-showcase-main > a {
+  border-color: #ff6b7c !important;
+}
+html.dark .directory-showcase-side .showcase-symbol {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(255, 255, 255, 0.35) !important;
+  color: #fff !important;
+}
+html.dark .directory-showcase-side .showcase-symbol svg {
+  color: #fff !important;
+}

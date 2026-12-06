@@ -3,6 +3,13 @@
 
 
 
+
+## Dark-mode hero background (2026-12-06)
+
+- Wired `src/assets/NexusHeroBgBlack.png` as the dark-mode landing hero background (light keeps `NexusHeroBg.jpg`).
+- Applied the same dual-background treatment to public `DirectoryShowcase` banners.
+- Softened dark-mode wash overlays so the black hero art remains visible under copy.
+
 ## Light / dark mode with diagonal wipe (2026-12-05)
 
 - Added `ThemeProvider` (`arena.theme` in localStorage, system preference fallback) and FOUC-safe boot script in `index.html`.

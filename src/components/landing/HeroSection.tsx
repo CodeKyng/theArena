@@ -2,6 +2,7 @@ import { ArrowRight, ArrowUpRight, Flame, FolderKanban, Star, Target, UsersRound
 import { Link } from 'react-router-dom'
 import { useArena } from '../../app/arenaContext'
 import nexusHeroBackground from '../../assets/NexusHeroBg.jpg'
+import nexusHeroBackgroundDark from '../../assets/NexusHeroBgBlack.png'
 import nexusHero from '../../assets/NexusHero.png'
 
 export default function HeroSection() {
@@ -19,7 +20,18 @@ export default function HeroSection() {
 
   return (
     <section className="hero-section" id="explore">
-      <img className="hero-background" src={nexusHeroBackground} alt="" aria-hidden="true" />
+      <img
+        className="hero-background hero-background-light"
+        src={nexusHeroBackground}
+        alt=""
+        aria-hidden="true"
+      />
+      <img
+        className="hero-background hero-background-dark"
+        src={nexusHeroBackgroundDark}
+        alt=""
+        aria-hidden="true"
+      />
       <div className="hero-background-wash" aria-hidden="true" />
       <img className="hero-person" src={nexusHero} alt="A builder wearing a digital reality visor" />
 
@@ -35,7 +47,7 @@ export default function HeroSection() {
               <Star key={index} size={15} fill="currentColor" strokeWidth={1.7} aria-hidden="true" />
             ))}
           </span>
-          <span><b>Season 2 · 90-Day Cycle</b> · Open to Builders &amp; Learners</span>
+          <span><b>Season 2 · 90-Day Cycle</b> · Open to Builders & Learners</span>
         </div>
         <div className="hero-actions">
           <Link
