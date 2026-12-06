@@ -50,7 +50,9 @@ export default function HeroSection() {
       </div>
 
       <aside className="hero-feature-card">
-        <div className="hero-feature-icon">A</div>
+        <div className="hero-feature-icon" aria-hidden="true">
+          <img src="/logo-light.png" alt="" width={40} height={40} decoding="async" />
+        </div>
         <div className="hero-feature-copy">
           <span className="section-kicker">GET STARTED</span>
           <h2>Start as a<br />New Spartan.</h2>

@@ -4,6 +4,7 @@ import { ArrowRight, Info, ShieldCheck, UserPlus } from 'lucide-react'
 import { useArena } from '../../app/arenaContext'
 import { resolveSafeRedirect } from '../../app/authRedirect'
 import AuthBrandPanel from '../../components/auth/AuthBrandPanel'
+import ThemeToggle from '../../components/ThemeToggle'
 import { DEMO_PERSONAS } from '../../domain/constants'
 
 export default function AuthPage({ mode }: { mode: 'login' | 'register' }) {
@@ -51,7 +52,10 @@ export default function AuthPage({ mode }: { mode: 'login' | 'register' }) {
       <AuthBrandPanel />
 
       <section className="auth-main">
-        <Link className="back-home" to="/">← Back to the Arena</Link>
+        <div className="auth-main-top">
+          <Link className="back-home" to="/">← Back to the Arena</Link>
+          <ThemeToggle />
+        </div>
 
         <div className="auth-form-wrap">
           <div className="section-kicker">

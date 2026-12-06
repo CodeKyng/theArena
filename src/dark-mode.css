@@ -1,0 +1,506 @@
+/* ── Dark mode: CSS variables + product surface overrides ───────────────── */
+
+html.dark {
+  color-scheme: dark;
+  --background: 222 28% 8%;
+  --foreground: 210 30% 96%;
+  --card: 222 24% 11%;
+  --card-foreground: 210 30% 96%;
+  --popover: 222 24% 11%;
+  --popover-foreground: 210 30% 96%;
+  --primary: 214 72% 52%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 222 18% 16%;
+  --secondary-foreground: 210 25% 90%;
+  --muted: 222 16% 16%;
+  --muted-foreground: 215 14% 65%;
+  --accent: 352 72% 55%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 72% 50%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 222 16% 20%;
+  --input: 222 16% 20%;
+  --ring: 214 72% 52%;
+
+  --ink: #e8eef8;
+  --muted-ink: #9aabbf;
+  --line: #2a3548;
+  --surface: #121a28;
+  --page-bg: #0b1220;
+  --pink: #ff6b7c;
+  --violet: #5b9dff;
+}
+
+html.dark body,
+html.dark .app,
+html.dark .landing-app {
+  background: #0b1220 !important;
+  color: #e8eef8 !important;
+}
+
+html.dark body {
+  background-color: #0b1220 !important;
+  color: #e8eef8 !important;
+}
+
+/* Sidebar stays deep navy; tighten for dark page */
+html.dark .sidebar {
+  background: #08101c !important;
+  border-color: #1c2c45 !important;
+  color: #f2f6fc !important;
+}
+
+/* Workspace topbar */
+html.dark .topbar {
+  background: rgba(11, 18, 32, 0.92) !important;
+  border-color: #243347 !important;
+  color: #e8eef8 !important;
+}
+html.dark .breadcrumbs {
+  color: #8fa3bb !important;
+}
+html.dark .breadcrumbs b,
+html.dark .breadcrumb-link {
+  color: #e8eef8 !important;
+}
+html.dark .global-search,
+html.dark .discovery-search {
+  background: #121a28 !important;
+  border-color: #2a3a52 !important;
+  color: #9aabbf !important;
+}
+html.dark .global-search input,
+html.dark .discovery-search input {
+  color: #e8eef8 !important;
+}
+html.dark .icon-button {
+  color: #b7c7db !important;
+}
+html.dark .icon-button:hover {
+  background: #1a2740 !important;
+  color: #fff !important;
+}
+
+/* Landing header blend */
+html.dark .landing-app .topbar-landing {
+  color: #e8eef8 !important;
+}
+html.dark .landing-app .topbar-landing .landing-nav a,
+html.dark .landing-app .topbar-landing .login-link {
+  color: #c5d3e6 !important;
+}
+html.dark .landing-app .topbar-landing .landing-nav a:hover,
+html.dark .landing-app .topbar-landing .login-link:hover {
+  color: #ff7b8a !important;
+}
+html.dark .landing-app .topbar-landing .brand {
+  color: #f4f7fb !important;
+}
+html.dark .landing-app .topbar-landing-scrolled {
+  background: rgba(11, 18, 32, 0.86) !important;
+  border-bottom-color: rgba(42, 58, 82, 0.95) !important;
+  box-shadow: 0 10px 36px rgba(0, 0, 0, 0.35) !important;
+}
+html.dark .landing-app .landing-mobile-drawer {
+  background: rgba(11, 18, 32, 0.96) !important;
+  border-bottom-color: #243347 !important;
+}
+html.dark .landing-app .landing-mobile-drawer a {
+  color: #d5e0ef !important;
+}
+html.dark .landing-app .landing-mobile-drawer a:hover {
+  background: #1a2740 !important;
+  color: #ff7b8a !important;
+}
+
+/* Brand logos on dark landing header */
+html.dark .landing-app .topbar-landing .brand-logo-dark {
+  display: none !important;
+}
+html.dark .landing-app .topbar-landing .brand-logo-light {
+  display: block !important;
+}
+html.dark .landing-footer-v2 .brand-logo-dark {
+  display: none !important;
+}
+html.dark .landing-footer-v2 .brand-logo-light {
+  display: block !important;
+}
+
+/* Page chrome */
+html.dark .page-main,
+html.dark .landing-main {
+  color: #e8eef8 !important;
+}
+html.dark .page-intro p,
+html.dark .section-kicker {
+  color: #8fa3bb !important;
+}
+html.dark .page-intro h1,
+html.dark .not-found {
+  color: #f2f6fc !important;
+}
+
+/* Cards / panels */
+html.dark .listing-card,
+html.dark .dashboard-panel,
+html.dark .stat-card,
+html.dark .feed-card,
+html.dark .topic-panel,
+html.dark .form-panel,
+html.dark .rail-card,
+html.dark .organization-card {
+  background: #121a28 !important;
+  border-color: #2a3a52 !important;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.25) !important;
+  color: #e8eef8 !important;
+}
+html.dark .listing-card:hover {
+  border-color: #3d5a82 !important;
+  background: #152033 !important;
+}
+html.dark .listing-card h3,
+html.dark .topic-name b,
+html.dark .rail-card h3 {
+  color: #f2f6fc !important;
+}
+html.dark .listing-card > p,
+html.dark .topic-name small {
+  color: #9aabbf !important;
+}
+
+html.dark .button-quiet {
+  background: #121a28 !important;
+  border-color: #334863 !important;
+  color: #d5e0ef !important;
+}
+html.dark .button-quiet:hover {
+  background: #1a2740 !important;
+  border-color: #4a6a94 !important;
+}
+html.dark .button-bright {
+  background: #2a6fd1 !important;
+  border-color: #2a6fd1 !important;
+  color: #fff !important;
+}
+html.dark .button-bright:hover {
+  background: #1f5bb3 !important;
+  border-color: #1f5bb3 !important;
+}
+
+html.dark .toast {
+  border-color: #334863 !important;
+  background: #152033 !important;
+  color: #e8eef8 !important;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Auth */
+html.dark .auth-layout {
+  background: #0b1220 !important;
+}
+html.dark .auth-art {
+  background:
+    radial-gradient(ellipse at 73% 66%, #1e5cb528, transparent 46%),
+    linear-gradient(145deg, #0e1624, #0b1220 60%, #121a28) !important;
+}
+html.dark .auth-art-copy h1 {
+  color: #f2f6fc !important;
+}
+html.dark .auth-art-copy h1 em {
+  color: #ff6b7c !important;
+}
+html.dark .auth-art-copy > p,
+html.dark .auth-art-foot {
+  color: #9aabbf !important;
+}
+html.dark .auth-main {
+  background: #0b1220 !important;
+}
+html.dark .auth-form-wrap h2 {
+  color: #f2f6fc !important;
+}
+html.dark .auth-form-wrap > p,
+html.dark .auth-switch,
+html.dark .auth-terms {
+  color: #9aabbf !important;
+}
+html.dark .auth-terms {
+  border-color: #2a3a52 !important;
+}
+html.dark .back-home {
+  color: #9aabbf !important;
+}
+html.dark .auth-art .brand-logo-dark {
+  display: none !important;
+}
+html.dark .auth-art .brand-logo-light {
+  display: block !important;
+}
+
+/* Hero dark treatment */
+html.dark .hero-section {
+  background: #0b1220;
+}
+html.dark .hero-background-wash {
+  background-color: rgba(8, 14, 26, 0.55) !important;
+}
+html.dark .hero-copy h1 {
+  color: #f4f7fb !important;
+}
+html.dark .hero-copy h1 em {
+  color: #ff6b7c !important;
+}
+html.dark .hero-description {
+  color: #a9bbd0 !important;
+}
+html.dark .eyebrow {
+  color: #8fa3bb !important;
+}
+html.dark .hero-proof {
+  color: #8fa3bb !important;
+}
+html.dark .hero-proof b {
+  color: #e8eef8 !important;
+}
+html.dark .hero-feature-card {
+  background-color: rgba(18, 26, 40, 0.94) !important;
+  border-color: #334863 !important;
+}
+html.dark .hero-feature-copy h2 {
+  color: #f2f6fc !important;
+}
+html.dark .hero-feature-copy .section-kicker,
+html.dark .hero-feature-copy a {
+  color: #9aabbf !important;
+}
+html.dark .hero-feature-copy a:hover {
+  color: #ff7b8a !important;
+}
+
+/* Landing rebuild sections */
+html.dark .landing-page-rebuild {
+  background: #0b1220 !important;
+  color: #e8eef8 !important;
+}
+html.dark .landing-section {
+  border-color: #1e2c40 !important;
+}
+html.dark .landing-section-title {
+  color: #f2f6fc !important;
+}
+html.dark .landing-section-copy {
+  color: #9aabbf !important;
+}
+html.dark .landing-section-kicker {
+  color: #ff6b7c !important;
+}
+html.dark .text-accent-brand {
+  color: #ff6b7c !important;
+}
+
+html.dark .logo-cloud-section {
+  border-bottom-color: #1e2c40 !important;
+}
+html.dark .logo-cloud-section .pointer-events-none.from-\[\#f6f8fc\],
+html.dark .logo-cloud-section [class*='from-[#f6f8fc]'] {
+  /* handled via explicit rules below */
+}
+html.dark .logo-cloud-section > div > div.pointer-events-none {
+  background: linear-gradient(to right, #0b1220, transparent) !important;
+}
+html.dark .logo-cloud-section > div > div.pointer-events-none:last-of-type {
+  background: linear-gradient(to left, #0b1220, transparent) !important;
+}
+
+/* Partner pills & quote cards via generic borders */
+html.dark .logo-cloud-section [class*='rounded-full'] {
+  background: rgba(18, 26, 40, 0.9) !important;
+  border-color: #2a3a52 !important;
+  color: #d5e0ef !important;
+}
+
+html.dark .stat-tile,
+html.dark .how-it-works-section li,
+html.dark .activity-showcase-section [class*='rounded-xl'],
+html.dark .activity-showcase-section [class*='rounded-2xl'],
+html.dark .activity-showcase-section [class*='rounded-3xl'],
+html.dark .faq-section [data-state],
+html.dark .newsletter-section-v2 [class*='rounded-3xl'],
+html.dark .testimonials-section figure {
+  background: #121a28 !important;
+  border-color: #2a3a52 !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28) !important;
+  color: #e8eef8 !important;
+}
+
+html.dark .stat-tile p,
+html.dark .how-it-works-section li p,
+html.dark .testimonials-section figure blockquote,
+html.dark .testimonials-section figure p:last-child {
+  color: #9aabbf !important;
+}
+html.dark .stat-tile [class*='text-3xl'],
+html.dark .how-it-works-section li h3,
+html.dark .testimonials-section figure p:first-of-type,
+html.dark .activity-showcase-section p[class*='font-semibold'] {
+  color: #f2f6fc !important;
+}
+
+html.dark .features-bento-section [class*='rounded-xl'] {
+  background: #121a28 !important;
+  border-color: #2a3a52 !important;
+}
+html.dark .features-bento-section h3 {
+  color: #f2f6fc !important;
+}
+html.dark .features-bento-section p {
+  color: #9aabbf !important;
+}
+
+html.dark .landing-footer-v2 {
+  background: #08101c !important;
+  border-top-color: #1e2c40 !important;
+}
+html.dark .landing-footer-v2 p,
+html.dark .landing-footer-v2 a,
+html.dark .landing-footer-v2 span {
+  color: #9aabbf !important;
+}
+html.dark .landing-footer-v2 a:hover {
+  color: #ff7b8a !important;
+}
+html.dark .landing-footer-v2 p.text-xs,
+html.dark .landing-footer-v2 [class*='uppercase'] {
+  color: #d5e0ef !important;
+}
+
+html.dark .final-cta-section [class*='rounded-3xl'] {
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45) !important;
+}
+
+/* Forms / inputs */
+html.dark input,
+html.dark textarea,
+html.dark select {
+  background: #121a28 !important;
+  border-color: #2a3a52 !important;
+  color: #e8eef8 !important;
+}
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #7f93ab !important;
+}
+
+/* Popovers */
+html.dark .arena-popover {
+  background: #121a28 !important;
+  border-color: #2a3a52 !important;
+  color: #e8eef8 !important;
+}
+
+/* Demo persona bar */
+html.dark .demo-persona-bar,
+html.dark [class*='persona'] {
+  border-color: #2a3a52;
+}
+
+/* Accordion (shadcn) */
+html.dark [data-radix-collection-item],
+html.dark .faq-section .border {
+  border-color: #2a3a52 !important;
+}
+html.dark .faq-section button {
+  color: #f2f6fc !important;
+}
+
+/* Section borders shared */
+html.dark .stats-section,
+html.dark .features-bento-section,
+html.dark .how-it-works-section,
+html.dark .houses-orbit-section,
+html.dark .activity-showcase-section,
+html.dark .faq-section,
+html.dark .newsletter-section-v2,
+html.dark .final-cta-section,
+html.dark .testimonials-section {
+  border-bottom-color: #1e2c40 !important;
+}
+
+/* Fade masks for marquees */
+html.dark .testimonials-section .pointer-events-none {
+  background: linear-gradient(to right, #0b1220, transparent) !important;
+}
+html.dark .testimonials-section > div > div.pointer-events-none:last-of-type {
+  background: linear-gradient(to left, #0b1220, transparent) !important;
+}
+
+/* Number ticker force light text on dark */
+html.dark .stat-tile span {
+  color: #f2f6fc !important;
+}
+
+/* Discover / builder legacy sections on landing */
+html.dark .landing-page-rebuild .section-heading h2,
+html.dark .landing-page-rebuild .builder-intro h2 {
+  color: #f2f6fc !important;
+}
+html.dark .landing-page-rebuild .section-heading p,
+html.dark .landing-page-rebuild .builder-intro p {
+  color: #9aabbf !important;
+}
+html.dark .landing-page-rebuild .text-link {
+  color: #7eb0ff !important;
+}
+html.dark .landing-page-rebuild .topic-row {
+  border-color: #2a3a52 !important;
+  color: #e8eef8 !important;
+}
+html.dark .landing-page-rebuild .topic-row:hover {
+  background: #152033 !important;
+}
+
+/* Settings-ish surfaces */
+html.dark .filter-pills button {
+  color: #9aabbf !important;
+}
+html.dark .filter-pills button:hover,
+html.dark .filter-pills button.selected {
+  color: #e8eef8 !important;
+  background: #1a2740 !important;
+}
+
+/* Account menu */
+html.dark .account-menu-popover,
+html.dark .account-menu {
+  background: #121a28 !important;
+  border-color: #2a3a52 !important;
+  color: #e8eef8 !important;
+}
+
+/* Theme-aware marquee fades & pills */
+.logo-fade-left {
+  background: linear-gradient(to right, #f6f8fc, transparent);
+}
+.logo-fade-right {
+  background: linear-gradient(to left, #f6f8fc, transparent);
+}
+html.dark .logo-fade-left {
+  background: linear-gradient(to right, #0b1220, transparent) !important;
+}
+html.dark .logo-fade-right {
+  background: linear-gradient(to left, #0b1220, transparent) !important;
+}
+.logo-pill {
+  border-color: #d5e0ef;
+  background: rgba(255, 255, 255, 0.85);
+  color: #1e3d64;
+}
+html.dark .logo-pill {
+  border-color: #2a3a52 !important;
+  background: rgba(18, 26, 40, 0.92) !important;
+  color: #d5e0ef !important;
+}
+
+html.dark .auth-main-top .back-home { color: #9aabbf !important; }
+

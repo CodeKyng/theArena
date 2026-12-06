@@ -5,6 +5,7 @@ import { useArena } from '../app/arenaContext'
 import { LANDING_LINKS, resolveBreadcrumb } from '../app/navigation'
 import AccountMenu from './AccountMenu'
 import Brand from './Brand'
+import ThemeToggle from './ThemeToggle'
 
 export default function Topbar({
   landing = false,
@@ -33,6 +34,15 @@ export default function Topbar({
   const navigate = useNavigate()
   const [notifOpen, setNotifOpen] = useState(false)
   const [landingMenuOpen, setLandingMenuOpen] = useState(false)
+  const [landingScrolled, setLandingScrolled] = useState(false)
+
+  useEffect(() => {
+    if (!landing) return
+    const onScroll = () => setLandingScrolled(window.scrollY > 12)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [landing])
   const notifWrapRef = useRef<HTMLDivElement | null>(null)
 
   useEffect(() => {
@@ -66,7 +76,7 @@ export default function Topbar({
   if (landing) {
     return (
       <>
-        <header className="topbar topbar-landing">
+        <header className={`topbar topbar-landing${landingScrolled ? ' topbar-landing-scrolled' : ''}`}>
           <Brand to="/" />
           <nav className="landing-nav" aria-label="Landing navigation">
             {LANDING_LINKS.map((item) => (
@@ -95,6 +105,7 @@ export default function Topbar({
                 </Link>
               </>
             )}
+            <ThemeToggle className="theme-toggle-landing" />
             <button
               type="button"
               className="icon-button landing-mobile-toggle"
@@ -165,6 +176,7 @@ export default function Topbar({
       </div>
 
       <div className="topbar-actions">
+        <ThemeToggle />
         {sidebarCollapsed && (
           <button
             type="button"

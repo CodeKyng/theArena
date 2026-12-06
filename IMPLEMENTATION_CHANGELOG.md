@@ -1,5 +1,30 @@
 # Implementation Changelog
 
+
+
+
+## Light / dark mode with diagonal wipe (2026-12-05)
+
+- Added `ThemeProvider` (`arena.theme` in localStorage, system preference fallback) and FOUC-safe boot script in `index.html`.
+- Moon/Sun toggle in landing topbar, workspace topbar, and auth screen.
+- Theme switch uses the View Transitions API with a **diagonal clip-path wipe**; CSS fallback overlay when VT is unavailable; reduced-motion skips animation.
+- Comprehensive `dark-mode.css` surface overrides for app chrome, landing sections, hero, auth, cards, and marquees.
+
+## Landing rebuild with 21st.dev / Magic UI (2026-12-05)
+
+- Kept `HeroSection` unchanged; rebuilt the rest of the public landing around Magic UI + shadcn components (featured on 21st.dev).
+- Added sections: Logo marquee, live stats (NumberTicker), Features bento, How it works, Houses orbit, Activity stream (AnimatedList), Testimonials marquee, FAQ accordion, Newsletter, Final CTA (BorderBeam), richer footer.
+- Installed registry components: marquee, number-ticker, bento-grid, blur-fade, border-beam, shine-border, animated-list, orbiting-circles, plus shadcn button/accordion/card/badge/separator/avatar.
+- Landing header now sits *over* the hero (transparent) and glass-blurs on scroll so it blends into the hero background.
+
+## Logo brand integration (2026-12-05)
+
+- Wired `public/logo.png` (navy + crimson monogram) into the shared `Brand` component used by Sidebar, landing Topbar, LandingFooter, and AuthBrandPanel.
+- Added `public/logo-light.png` (white + crimson) for dark surfaces (sidebar / dark auth panel).
+- Replaced the CSS geometric brand-mark with the real logo images; CSS auto-selects dark vs light mark by context.
+- Hero “Get Started” feature card now uses the light monogram on the blue plate instead of a plain “A”.
+- Favicon set: `favicon-32.png`, `favicon-48.png`, full `logo.png`, plus `apple-touch-icon.png` and theme-color.
+
 ## Architectural Migration Summary
 Evolved the imported static community UI template (`P0lym4thPunk/theArena`) into a stateful, specification-compliant frontend prototype of **The Arena**.
 
