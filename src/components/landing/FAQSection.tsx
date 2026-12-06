@@ -1,3 +1,5 @@
+import { HelpCircle, MessageCircle } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import {
   Accordion,
   AccordionContent,
@@ -36,8 +38,8 @@ const FAQS = [
 export default function FAQSection() {
   return (
     <section className="landing-section faq-section" id="faq">
-      <div className="landing-section-inner grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-        <BlurFade delay={0.05} inView>
+      <div className="landing-section-inner faq-layout">
+        <BlurFade delay={0.05} inView className="faq-intro">
           <p className="landing-section-kicker">FAQ</p>
           <h2 className="landing-section-title">
             Answers before you <span className="text-accent-brand">step in.</span>
@@ -45,21 +47,43 @@ export default function FAQSection() {
           <p className="landing-section-copy mt-4 max-w-md">
             Still unsure? Enter as a guest, explore missions and Houses, then create an account when you are ready to ship.
           </p>
+          <div className="faq-intro-card">
+            <span className="faq-intro-icon" aria-hidden="true">
+              <HelpCircle size={20} strokeWidth={1.8} />
+            </span>
+            <div>
+              <strong>Need more detail?</strong>
+              <p>
+                Read the{' '}
+                <Link to="/getting-started">Getting Started</Link> guide or{' '}
+                <Link to="/about">About The Arena</Link>.
+              </p>
+            </div>
+          </div>
         </BlurFade>
 
-        <BlurFade delay={0.1} inView>
-          <Accordion type="single" collapsible className="rounded-2xl border border-[#d7e2f1] bg-white px-5 shadow-sm">
-            {FAQS.map((item, i) => (
-              <AccordionItem key={item.q} value={`item-${i}`}>
-                <AccordionTrigger className="text-left text-[15px] font-semibold text-[#173252] hover:no-underline">
-                  {item.q}
-                </AccordionTrigger>
-                <AccordionContent className="text-sm leading-relaxed text-[#5f738f]">
-                  {item.a}
-                </AccordionContent>
-              </AccordionItem>
-            ))}
-          </Accordion>
+        <BlurFade delay={0.1} inView className="faq-panel-wrap">
+          <div className="faq-panel">
+            <div className="faq-panel-head">
+              <MessageCircle size={16} strokeWidth={1.9} aria-hidden="true" />
+              <span>Common questions</span>
+            </div>
+            <Accordion type="single" collapsible className="faq-accordion" defaultValue="item-0">
+              {FAQS.map((item, i) => (
+                <AccordionItem key={item.q} value={`item-${i}`} className="faq-item">
+                  <AccordionTrigger className="faq-trigger">
+                    <span className="faq-q-index" aria-hidden="true">
+                      {String(i + 1).padStart(2, '0')}
+                    </span>
+                    <span className="faq-q-text">{item.q}</span>
+                  </AccordionTrigger>
+                  <AccordionContent className="faq-answer">
+                    {item.a}
+                  </AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </div>
         </BlurFade>
       </div>
     </section>

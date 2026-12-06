@@ -552,3 +552,41 @@ html.dark .directory-showcase-side .showcase-symbol {
 html.dark .directory-showcase-side .showcase-symbol svg {
   color: #fff !important;
 }
+
+
+/* FAQ panel — refined dark (overrides earlier generic rules) */
+html.dark .faq-section .faq-panel,
+html.dark .faq-section .faq-panel * {
+  /* keep cascade for children via dedicated rules in theme.css */
+}
+html.dark .faq-section .rounded-2xl,
+html.dark .faq-section [class*='rounded-2xl'] {
+  /* legacy class no longer primary shell */
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+html.dark .faq-section .faq-panel {
+  background:
+    radial-gradient(ellipse 80% 50% at 100% 0%, rgba(30,92,181,.16), transparent 55%),
+    linear-gradient(180deg,#152033 0%,#121a28 100%) !important;
+  border: 1px solid #2a3a52 !important;
+  box-shadow: 0 16px 40px rgba(0,0,0,.35) !important;
+  color: #e8eef8 !important;
+}
+html.dark .faq-section .faq-trigger {
+  color: #e8eef8 !important;
+}
+html.dark .faq-section .faq-trigger[data-state='open'] {
+  color: #7eb0ff !important;
+}
+html.dark .faq-section .faq-answer {
+  color: #a9bbd0 !important;
+}
+html.dark .faq-section .faq-item {
+  border-color: #243347 !important;
+  background: transparent !important;
+}
+html.dark .faq-section .faq-item[data-state='open'] {
+  background: linear-gradient(180deg, rgba(91,157,255,.08), transparent 75%) !important;
+}
