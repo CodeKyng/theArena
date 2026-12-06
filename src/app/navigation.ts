@@ -123,10 +123,6 @@ export const LANDING_LINKS = [
   { label: 'Get started', to: '/getting-started' },
   { label: 'Spartan System', to: '/spartan-system' },
   { label: 'Houses', to: '/houses-guide' },
-  { label: 'Academy', to: '/academy-mission' },
-  { label: 'Ascendancy', to: '/ascendancy' },
-  { label: 'Contribute', to: '/contribute' },
-  { label: 'Roadmap', to: '/roadmap' },
 ]
 
 /** Product surfaces (authenticated workspace destinations) */
