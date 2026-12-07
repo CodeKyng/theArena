@@ -109,7 +109,7 @@ export default function FeaturesBento() {
         </BlurFade>
 
         <BlurFade delay={0.2} inView className="mt-8 flex justify-center">
-          <div className="features-bottom-note relative overflow-hidden rounded-2xl border border-[#d5e0ef] bg-white px-6 py-4 shadow-sm">
+          <div className="features-bottom-note relative overflow-hidden rounded-2xl border border-[#d5e0ef] landing-border bg-white landing-surface px-6 py-4 shadow-sm">
             <ShineBorder shineColor={['#1e5cb5', '#5b9dff', '#1e5cb5']} duration={12} borderWidth={1} />
             <p className="relative z-10 text-center text-sm leading-relaxed text-[#4a607c]">
               Prefer a guided start?{' '}

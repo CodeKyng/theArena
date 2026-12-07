@@ -27,7 +27,7 @@ export default function FinalCTA() {
               <Button
                 asChild
                 size="lg"
-                className="bg-white text-[#163a6d] hover:bg-[#f0f5fc]"
+                className="bg-white landing-surface text-[#163a6d] hover:bg-[#f0f5fc]"
               >
                 <Link to={isAuthenticated ? '/dashboard' : '/register'}>
                   {isAuthenticated ? 'Open workspace' : 'Create your account'}
@@ -38,7 +38,7 @@ export default function FinalCTA() {
                 asChild
                 size="lg"
                 variant="outline"
-                className="border-white/40 bg-transparent text-white hover:bg-white/10 hover:text-white"
+                className="border-white/40 bg-transparent text-white hover:bg-white landing-surface/10 hover:text-white"
               >
                 <Link to="/missions">Explore missions</Link>
               </Button>

@@ -197,7 +197,7 @@ export default function ExplorePage() {
                     <span className="avatar avatar-small" style={{ width: 38, height: 38 }}>{m.avatarInitials}</span>
                     <div>
                       <div style={{ fontWeight: 700, fontSize: 15 }}>{m.displayName}</div>
-                      <div style={{ fontSize: 12, color: '#52647d' }}>@{m.username}</div>
+                      <div style={{ fontSize: 12, color: 'var(--dash-mute, #52647d)' }}>@{m.username}</div>
                     </div>
                     <span className="listing-kind" style={{ marginLeft: 'auto' }}>{m.ascendancyRank}</span>
                   </div>
@@ -304,7 +304,7 @@ export default function ExplorePage() {
                     <h3>Commission Service as Mission</h3>
                     <button type="button" className="button button-quiet button-small" onClick={() => setCommissionTargetId(null)}>Close</button>
                   </div>
-                  <p style={{ fontSize: 13.5, color: '#52647d', marginTop: 0 }}>
+                  <p style={{ fontSize: 13.5, color: 'var(--dash-mute, #52647d)', marginTop: 0 }}>
                     Commissioning reserves Spendable XP upfront for this mission (Your Spendable XP: <b>{xpBalance.spendableXp} XP</b>).
                   </p>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
@@ -384,7 +384,7 @@ export default function ExplorePage() {
                     <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6, flexWrap: 'wrap' }}>
                       <span className="listing-kind kind-featured">{disc.topicTag}</span>
                       {disc.houseId && <span className="tag">House {getHouseName(disc.houseId, state.houses)}</span>}
-                      <span style={{ fontSize: 12, color: '#52647d' }}>Started by <b>{author?.displayName ?? 'Spartan'}</b></span>
+                      <span style={{ fontSize: 12, color: 'var(--dash-mute, #52647d)' }}>Started by <b>{author?.displayName ?? 'Spartan'}</b></span>
                     </div>
                     <h3 style={{ margin: '0 0 6px' }}>{disc.title}</h3>
                     <p style={{ margin: '0 0 12px', fontSize: 13.5, color: '#344760' }}>{disc.body}</p>

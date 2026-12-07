@@ -47,7 +47,7 @@ export default function HowItWorks() {
             const Icon = step.icon
             return (
               <BlurFade key={step.title} delay={0.08 + i * 0.07} inView>
-                <li className="relative h-full rounded-2xl border border-[#d7e2f1] bg-white p-6 shadow-[0_8px_28px_rgba(22,55,100,0.05)]">
+                <li className="relative h-full rounded-2xl border border-[#d7e2f1] landing-border bg-white landing-surface p-6 shadow-[0_8px_28px_rgba(22,55,100,0.05)]">
                   <div className="mb-4 flex items-center justify-between">
                     <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#1e5cb5] text-white">
                       <Icon size={18} strokeWidth={1.9} />
@@ -56,7 +56,7 @@ export default function HowItWorks() {
                       0{i + 1}
                     </span>
                   </div>
-                  <h3 className="text-lg font-bold tracking-tight text-[#142b4b]">{step.title}</h3>
+                  <h3 className="text-lg font-bold tracking-tight text-[#142b4b] landing-ink">{step.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-[#5f738f]">{step.body}</p>
                 </li>
               </BlurFade>

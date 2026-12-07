@@ -49,7 +49,7 @@ function QuoteCard({
   return (
     <figure
       className={cn(
-        'relative w-[320px] overflow-hidden rounded-2xl border border-[#d7e2f1] bg-white p-5',
+        'relative w-[320px] overflow-hidden rounded-2xl border border-[#d7e2f1] landing-border bg-white landing-surface p-5',
         'shadow-[0_10px_28px_rgba(22,55,100,0.06)]',
       )}
     >
@@ -62,7 +62,7 @@ function QuoteCard({
             .join('')}
         </span>
         <div>
-          <p className="text-sm font-semibold text-[#173252]">{name}</p>
+          <p className="text-sm font-semibold text-[#173252] landing-ink">{name}</p>
           <p className="text-xs text-[#6b7f98]">{role}</p>
         </div>
       </figcaption>

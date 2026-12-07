@@ -8,7 +8,7 @@ const ITEMS = [
     icon: Rocket,
     title: 'Mission submitted',
     body: 'Maya · Accessibility colour tokens · under review',
-    tone: 'bg-[#e8f0fb] text-[#1e5cb5]',
+    tone: 'bg-[#e8f0fb] landing-soft text-[#1e5cb5]',
   },
   {
     icon: CheckCircle2,
@@ -26,7 +26,7 @@ const ITEMS = [
     icon: MessageSquare,
     title: 'House discussion',
     body: 'Heralds · Workshop recap for Season 2 openers',
-    tone: 'bg-[#e8f0fb] text-[#1e5cb5]',
+    tone: 'bg-[#e8f0fb] landing-soft text-[#1e5cb5]',
   },
   {
     icon: Rocket,
@@ -45,14 +45,14 @@ function ActivityRow({
   return (
     <div
       className={cn(
-        'flex w-full items-start gap-3 rounded-2xl border border-[#d7e2f1] bg-white/95 p-4 shadow-[0_8px_24px_rgba(22,55,100,0.06)] backdrop-blur',
+        'flex w-full items-start gap-3 rounded-2xl border border-[#d7e2f1] landing-border bg-white landing-surface/95 p-4 shadow-[0_8px_24px_rgba(22,55,100,0.06)] backdrop-blur',
       )}
     >
       <span className={cn('mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl', tone)}>
         <Icon size={17} strokeWidth={1.9} />
       </span>
       <div className="min-w-0">
-        <p className="text-sm font-semibold text-[#173252]">{title}</p>
+        <p className="text-sm font-semibold text-[#173252] landing-ink">{title}</p>
         <p className="mt-0.5 truncate text-xs text-[#6b7f98]">{body}</p>
       </div>
     </div>
@@ -78,8 +78,8 @@ export default function ActivityShowcase() {
               ['House signal', 'Craft communities in motion'],
               ['Season cadence', '90-day focused cycles'],
             ].map(([t, d]) => (
-              <div key={t} className="rounded-xl border border-[#d7e2f1] bg-white p-4">
-                <p className="text-sm font-semibold text-[#173252]">{t}</p>
+              <div key={t} className="rounded-xl border border-[#d7e2f1] landing-border bg-white landing-surface p-4">
+                <p className="text-sm font-semibold text-[#173252] landing-ink">{t}</p>
                 <p className="mt-1 text-xs text-[#6b7f98]">{d}</p>
               </div>
             ))}
@@ -87,7 +87,7 @@ export default function ActivityShowcase() {
         </BlurFade>
 
         <BlurFade delay={0.12} inView>
-          <div className="relative mx-auto h-[420px] max-w-md overflow-hidden rounded-3xl border border-[#d5e0ef] bg-gradient-to-b from-[#eef4fc] to-white p-5 shadow-[0_20px_50px_rgba(22,55,100,0.08)]">
+          <div className="relative mx-auto h-[420px] max-w-md overflow-hidden rounded-3xl border border-[#d5e0ef] landing-border bg-gradient-to-b from-[#eef4fc] to-white p-5 shadow-[0_20px_50px_rgba(22,55,100,0.08)]">
             <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10 h-24 bg-gradient-to-t from-white to-transparent" />
             <p className="mb-4 font-mono text-[10px] tracking-[0.16em] text-[#7a90ab]">ACTIVITY · DEMO STREAM</p>
             <AnimatedList delay={1600} className="h-full items-stretch gap-3 overflow-hidden">

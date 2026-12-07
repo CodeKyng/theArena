@@ -35,14 +35,14 @@ export default function StatsSection() {
             const Icon = ICONS[i]
             return (
               <BlurFade key={stat.label} delay={0.08 + i * 0.06} inView>
-                <div className="stat-tile group relative overflow-hidden rounded-2xl border border-[#d7e2f1] bg-white p-6 shadow-[0_10px_30px_rgba(22,55,100,0.06)]">
-                  <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-[#e8f0fb] text-[#1e5cb5]">
+                <div className="stat-tile group relative overflow-hidden rounded-2xl border border-[#d7e2f1] landing-border bg-white landing-surface p-6 shadow-[0_10px_30px_rgba(22,55,100,0.06)]">
+                  <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-[#e8f0fb] landing-soft text-[#1e5cb5]">
                     <Icon size={18} strokeWidth={1.9} />
                   </div>
                   <div className="flex items-baseline gap-1">
                     <NumberTicker
                       value={stat.value}
-                      className="text-3xl font-extrabold tracking-tight text-[#142b4b] !text-[#142b4b]"
+                      className="text-3xl font-extrabold tracking-tight text-[#142b4b] landing-ink !text-[#142b4b] landing-ink landing-ink"
                     />
                     {stat.suffix && (
                       <span className="text-2xl font-bold text-[#1e5cb5]">{stat.suffix}</span>

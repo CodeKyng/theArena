@@ -9,6 +9,7 @@ import './styles/dark-mode.css'
 import './styles/text-palette.css'
 import './styles/theme-transition.css'
 import './styles/dashboard-dark.css'
+import './styles/omega-dark.css'
 import App from './App.tsx'
 
 createRoot(document.getElementById('root')!).render(

@@ -51,7 +51,7 @@ export default function HousesPage() {
                 </span>
               )}
             </div>
-            <p style={{ margin: '0 0 12px', fontSize: 13, color: '#52647d' }}>
+            <p style={{ margin: '0 0 12px', fontSize: 13, color: 'var(--dash-mute, #52647d)' }}>
               Your Houses personalise mission and learning recommendations. Choosing or changing Houses awards 0 XP.
             </p>
             <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', alignItems: 'flex-end' }}>

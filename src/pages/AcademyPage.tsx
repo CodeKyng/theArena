@@ -98,7 +98,7 @@ export default function AcademyPage() {
               <div className="dashboard-panel" key={entry.term}>
                 <span className="tag" style={{ marginBottom: 6, display: 'inline-block' }}>{entry.category}</span>
                 <h3 style={{ margin: '6px 0 4px' }}>{entry.term}</h3>
-                <p style={{ margin: 0, fontSize: 13.5, color: '#52647d' }}>{entry.definition}</p>
+                <p style={{ margin: 0, fontSize: 13.5, color: 'var(--dash-mute, #52647d)' }}>{entry.definition}</p>
               </div>
             ))}
           </div>
@@ -137,7 +137,7 @@ export default function AcademyPage() {
                           )}
                         </div>
                         <h2>{path.title}</h2>
-                        <p style={{ margin: '4px 0 0', fontSize: 13.5, color: '#52647d' }}>{path.subtitle}</p>
+                        <p style={{ margin: '4px 0 0', fontSize: 13.5, color: 'var(--dash-mute, #52647d)' }}>{path.subtitle}</p>
                       </div>
                     </div>
 
@@ -149,7 +149,7 @@ export default function AcademyPage() {
                             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, marginBottom: 8, flexWrap: 'wrap' }}>
                               <div>
                                 <b style={{ fontSize: 14.5 }}>{mod.title}</b>
-                                <div style={{ fontSize: 12.5, color: '#52647d' }}>{mod.summary}</div>
+                                <div style={{ fontSize: 12.5, color: 'var(--dash-mute, #52647d)' }}>{mod.summary}</div>
                               </div>
                               <span className={`listing-kind ${modDone ? 'kind-success' : ''}`}>
                                 {modDone ? 'Module Completed (+20 XP / +5 CP)' : 'In Progress'}
@@ -176,7 +176,7 @@ export default function AcademyPage() {
                                       )}
                                     </div>
 
-                                    <p style={{ margin: '6px 0 10px', fontSize: 13, color: '#52647d' }}>{lesson.summary}</p>
+                                    <p style={{ margin: '6px 0 10px', fontSize: 13, color: 'var(--dash-mute, #52647d)' }}>{lesson.summary}</p>
 
                                     <div className="surface-card-soft" style={{ padding: 10 }}>
                                       <div style={{ fontSize: 12.5, fontWeight: 700, marginBottom: 6 }}>

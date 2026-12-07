@@ -1,0 +1,192 @@
+/* Omega landing — dark mode (variable swap + surface fixes) */
+html.dark .omega-landing {
+  --paper: #060b14;
+  --paper-deep: #0c1422;
+  --ink: #eef3fa;
+  --ink-2: #c5d2e4;
+  --blue: #5b9dff;
+  --blue-bright: #7eb0ff;
+  --blue-pale: #1a2740;
+  --line: rgba(126, 176, 255, 0.16);
+  --muted: #8fa3bb;
+  --white: #0f1826;
+  --night: #050a12;
+  --night-2: #0a1220;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+html.dark .omega-landing .site-header {
+  background: rgba(6, 11, 20, 0.88) !important;
+  border-bottom-color: rgba(126, 176, 255, 0.1) !important;
+  backdrop-filter: blur(18px);
+}
+html.dark .omega-landing .site-header.is-scrolled {
+  background: rgba(6, 11, 20, 0.96) !important;
+  border-color: rgba(126, 176, 255, 0.14) !important;
+}
+html.dark .omega-landing .nav-link {
+  color: #9aadc4 !important;
+}
+html.dark .omega-landing .nav-link:hover,
+html.dark .omega-landing .nav-link.is-active {
+  color: #f0f4fa !important;
+}
+html.dark .omega-landing .brand-name {
+  color: #f5f8fc !important;
+}
+html.dark .omega-landing .brand-mark {
+  mix-blend-mode: normal !important;
+  filter: brightness(1.05);
+}
+html.dark .omega-landing .menu-toggle {
+  border-color: rgba(126, 176, 255, 0.28) !important;
+  color: #eef3fa !important;
+}
+html.dark .omega-landing .menu-toggle:hover,
+html.dark .omega-landing .menu-toggle[aria-expanded='true'] {
+  background: #1a2740 !important;
+  color: #fff !important;
+  border-color: #3d6aa8 !important;
+}
+html.dark .omega-landing .mobile-nav {
+  background: rgba(8, 14, 24, 0.98) !important;
+  border-bottom-color: rgba(126, 176, 255, 0.12) !important;
+  box-shadow: 0 22px 40px rgba(0, 0, 0, 0.45) !important;
+}
+html.dark .omega-landing .mobile-nav a {
+  border-bottom-color: rgba(126, 176, 255, 0.1) !important;
+  color: #eef3fa !important;
+}
+html.dark .omega-landing .mobile-auth-signin {
+  border-color: rgba(126, 176, 255, 0.22) !important;
+  color: #eef3fa !important;
+}
+html.dark .omega-landing .mobile-auth-signup {
+  background: #2a6fd1 !important;
+  border-color: #2a6fd1 !important;
+  color: #fff !important;
+}
+
+/* Cards / panels */
+html.dark .omega-landing .house-card,
+html.dark .omega-landing .xp-panel,
+html.dark .omega-landing .pillar,
+html.dark .omega-landing .progress-item,
+html.dark .omega-landing .image-frame {
+  background: #0f1826 !important;
+  border-color: rgba(126, 176, 255, 0.14) !important;
+  color: var(--ink) !important;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35) !important;
+}
+html.dark .omega-landing .house-card h3,
+html.dark .omega-landing .pillar h3,
+html.dark .omega-landing .progress-item h3,
+html.dark .omega-landing .journey-step h3,
+html.dark .omega-landing .xp-panel-top h3 {
+  color: #f5f8fc !important;
+}
+html.dark .omega-landing .house-card p,
+html.dark .omega-landing .pillar p,
+html.dark .omega-landing .progress-item p,
+html.dark .omega-landing .journey-step p,
+html.dark .omega-landing .hero-description,
+html.dark .omega-landing .hero-detail,
+html.dark .omega-landing .intro-copy p,
+html.dark .omega-landing .about-right > p,
+html.dark .omega-landing .contribution-copy > p,
+html.dark .omega-landing .final-inner > p {
+  color: #9aadc4 !important;
+}
+html.dark .omega-landing h1,
+html.dark .omega-landing h2,
+html.dark .omega-landing .intro-heading,
+html.dark .omega-landing .section-heading h2,
+html.dark .omega-landing .discovery h2,
+html.dark .omega-landing .community-heading h2,
+html.dark .omega-landing .about-left h2,
+html.dark .omega-landing .contribution-copy h2,
+html.dark .omega-landing .final-inner h2,
+html.dark .omega-landing .progression h2 {
+  color: #f5f8fc !important;
+}
+html.dark .omega-landing .eyebrow,
+html.dark .omega-landing .eyebrow-light {
+  color: #7eb0ff !important;
+}
+html.dark .omega-landing .button-primary {
+  background: linear-gradient(180deg, #3d84e8, #2a6fd1) !important;
+  color: #fff !important;
+  border-color: transparent !important;
+}
+html.dark .omega-landing .button-text {
+  color: #c5d4e8 !important;
+}
+html.dark .omega-landing .header-join {
+  background: linear-gradient(180deg, #3d84e8, #2a6fd1) !important;
+  color: #fff !important;
+}
+html.dark .omega-landing .final-cta {
+  background:
+    radial-gradient(ellipse 70% 60% at 50% 0%, rgba(42, 111, 209, 0.25), transparent 60%),
+    #080e1a !important;
+}
+html.dark .omega-landing .site-footer,
+html.dark .omega-landing .footer-main,
+html.dark .omega-landing .footer-bottom {
+  background: #050a12 !important;
+  border-color: rgba(126, 176, 255, 0.1) !important;
+  color: #9aadc4 !important;
+}
+html.dark .omega-landing .footer-brand > p,
+html.dark .omega-landing .footer-statement,
+html.dark .omega-landing .footer-nav a,
+html.dark .omega-landing .footer-social > a {
+  color: #a9bbd0 !important;
+}
+html.dark .omega-landing .footer-nav a:hover,
+html.dark .omega-landing .footer-social > a:hover {
+  color: #7eb0ff !important;
+}
+html.dark .omega-landing .img-slot {
+  background: #121a28 !important;
+  border-color: rgba(126, 176, 255, 0.12) !important;
+}
+html.dark .omega-landing .watermark,
+html.dark .omega-landing .about-watermark img {
+  opacity: 0.08 !important;
+  mix-blend-mode: screen !important;
+}
+html.dark .omega-landing .hero-stamp,
+html.dark .omega-landing .final-aside {
+  background: rgba(15, 24, 38, 0.92) !important;
+  border-color: rgba(126, 176, 255, 0.16) !important;
+  color: #c5d4e8 !important;
+}
+html.dark .omega-landing .community-quote p,
+html.dark .omega-landing .manifesto-line p,
+html.dark .omega-landing .belief-line {
+  color: #e8eef8 !important;
+}
+html.dark .omega-landing .journey-track:before {
+  background: linear-gradient(180deg, #5b9dff, rgba(91, 157, 255, 0.12)) !important;
+}
+html.dark .omega-landing .step-node {
+  background: #0f1826 !important;
+  border-color: #5b9dff !important;
+}
+html.dark .omega-landing .skip-link {
+  background: #0f1826 !important;
+  border-color: rgba(126, 176, 255, 0.2) !important;
+  color: #eef3fa !important;
+}
+
+/* Force landing-app shell transparent so omega paper shows */
+html.dark .landing-app:has(.omega-landing) {
+  background: #060b14 !important;
+}
+html.dark .landing-app:has(.omega-landing) .page-main,
+html.dark .landing-app:has(.omega-landing) .landing-main,
+html.dark .landing-app:has(.omega-landing) .main-column {
+  background: transparent !important;
+}

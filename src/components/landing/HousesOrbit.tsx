@@ -28,13 +28,13 @@ export default function HousesOrbit() {
                 <li key={house.id}>
                   <Link
                     to={`/houses/${house.slug}`}
-                    className="group flex items-center gap-3 rounded-xl border border-transparent px-2 py-2 transition hover:border-[#d5e0ef] hover:bg-white"
+                    className="group flex items-center gap-3 rounded-xl border border-transparent px-2 py-2 transition hover:border-[#d5e0ef] landing-border hover:bg-white landing-surface"
                   >
-                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#e8f0fb] text-sm font-bold text-[#1e5cb5]">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#e8f0fb] landing-soft text-sm font-bold text-[#1e5cb5]">
                       {house.glyph}
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className="block text-sm font-semibold text-[#173252]">House {house.name}</span>
+                      <span className="block text-sm font-semibold text-[#173252] landing-ink">House {house.name}</span>
                       <span className="block truncate text-xs text-[#6b7f98]">{house.tagline}</span>
                     </span>
                     <ArrowRight
@@ -55,14 +55,14 @@ export default function HousesOrbit() {
 
         <BlurFade delay={0.12} inView className="relative mx-auto flex h-[380px] w-full max-w-[420px] items-center justify-center">
           <div className="absolute inset-0 rounded-full bg-[radial-gradient(circle,#1e5cb512,transparent_65%)]" />
-          <div className="relative z-10 flex h-20 w-20 items-center justify-center rounded-2xl border border-[#d5e0ef] bg-white shadow-lg">
+          <div className="relative z-10 flex h-20 w-20 items-center justify-center rounded-2xl border border-[#d5e0ef] landing-border bg-white landing-surface shadow-lg">
             <img src="/brand/logo.png" alt="The Arena" className="h-12 w-12 object-contain" />
           </div>
           <OrbitingCircles radius={130} iconSize={44} duration={28}>
             {outer.map((house) => (
               <div
                 key={house.id}
-                className="flex h-11 w-11 items-center justify-center rounded-full border border-[#d5e0ef] bg-white text-sm font-bold text-[#1e5cb5] shadow-md"
+                className="flex h-11 w-11 items-center justify-center rounded-full border border-[#d5e0ef] landing-border bg-white landing-surface text-sm font-bold text-[#1e5cb5] shadow-md"
                 title={house.name}
               >
                 {house.glyph}
@@ -73,7 +73,7 @@ export default function HousesOrbit() {
             {inner.map((house) => (
               <div
                 key={house.id}
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-[#d5e0ef] bg-white text-xs font-bold text-[#1e5cb5] shadow-md"
+                className="flex h-9 w-9 items-center justify-center rounded-full border border-[#d5e0ef] landing-border bg-white landing-surface text-xs font-bold text-[#1e5cb5] shadow-md"
                 title={house.name}
               >
                 {house.glyph}

@@ -43,14 +43,14 @@ export default function LandingFooter() {
         <div className="grid gap-10 md:grid-cols-[1.2fr_1fr_1fr_1fr]">
           <div>
             <Brand />
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#647790]">
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#647790] landing-mute">
               The Arena — Forge. Fight. Rise. A Base community where Spartans choose Houses, contribute, and ascend.
             </p>
             <p className="mt-3 font-mono text-[10px] tracking-widest text-[#8aa0ba]">DEMO MODE</p>
           </div>
           {COLS.map((col) => (
             <div key={col.title}>
-              <p className="text-xs font-semibold uppercase tracking-wider text-[#173252]">{col.title}</p>
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#173252] landing-ink">{col.title}</p>
               <ul className="mt-3 space-y-2">
                 {col.links.map((link) => (
                   <li key={link.to}>
@@ -59,12 +59,12 @@ export default function LandingFooter() {
                         href={link.to}
                         target="_blank"
                         rel="noreferrer"
-                        className="text-sm text-[#647790] transition hover:text-[#1e5cb5]"
+                        className="text-sm text-[#647790] landing-mute transition hover:text-[#1e5cb5]"
                       >
                         {link.label}
                       </a>
                     ) : (
-                      <Link to={link.to} className="text-sm text-[#647790] transition hover:text-[#1e5cb5]">
+                      <Link to={link.to} className="text-sm text-[#647790] landing-mute transition hover:text-[#1e5cb5]">
                         {link.label}
                       </Link>
                     )}

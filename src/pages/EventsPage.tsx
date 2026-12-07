@@ -117,7 +117,7 @@ export default function EventsPage() {
                 <h3>{ev.title}</h3>
                 <p>{ev.description}</p>
 
-                <div style={{ fontSize: 12.5, color: '#52647d', display: 'flex', flexDirection: 'column', gap: 4 }}>
+                <div style={{ fontSize: 12.5, color: 'var(--dash-mute, #52647d)', display: 'flex', flexDirection: 'column', gap: 4 }}>
                   <span><Clock size={13} style={{ verticalAlign: 'middle' }} /> {new Date(ev.startsAt).toLocaleString()} ({ev.durationMinutes} min)</span>
                   <span><Users size={13} style={{ verticalAlign: 'middle' }} /> Host: {host?.displayName ?? 'Arena'} · {rsvps.length} / {ev.capacity} registered · {ev.locationOrLink}</span>
                 </div>
@@ -149,7 +149,7 @@ export default function EventsPage() {
 
                       {canVerifyEvent && (
                         <div style={{ paddingTop: 10, borderTop: '1px solid #e6edf6', display: 'flex', flexDirection: 'column', gap: 6 }}>
-                          <div style={{ fontSize: 11.5, fontWeight: 700, color: '#52647d' }}>
+                          <div style={{ fontSize: 11.5, fontWeight: 700, color: 'var(--dash-mute, #52647d)' }}>
                             Steward Check-In (Simulated)
                           </div>
                           <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>

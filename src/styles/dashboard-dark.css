@@ -1388,3 +1388,32 @@ html.dark .landing-app .text-\[\#63758e\] {
 html.dark .landing-app .text-\[\#1e5cb5\] {
   color: #7eb0ff !important;
 }
+
+/* Legacy landing section cards (if still mounted) */
+html.dark .landing-surface {
+  background: #0f1826 !important;
+  color: #eef3fa !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3) !important;
+}
+html.dark .landing-border {
+  border-color: #243347 !important;
+}
+html.dark .landing-ink {
+  color: #f0f4fa !important;
+}
+html.dark .landing-mute {
+  color: #8fa3bb !important;
+}
+html.dark .landing-soft {
+  background: rgba(42, 111, 209, 0.14) !important;
+  color: #8ec0ff !important;
+}
+html.dark .landing-surface .landing-ink,
+html.dark .landing-surface .landing-mute {
+  /* inherit cascade */
+}
+/* Force NumberTicker dark ink */
+html.dark .stat-tile .landing-ink,
+html.dark .stat-tile [class*='text-3xl'] {
+  color: #f5f8fc !important;
+}
