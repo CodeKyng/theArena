@@ -1,9 +1,9 @@
 import { ArrowRight, ArrowUpRight, Flame, FolderKanban, Star, Target, UsersRound } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useArena } from '../../app/arenaContext'
-import nexusHeroBackground from '../../assets/NexusHeroBg.jpg'
-import nexusHeroBackgroundDark from '../../assets/NexusHeroBgBlack.png'
-import nexusHero from '../../assets/NexusHero.png'
+import nexusHeroBackground from '../../assets/images/hero/NexusHeroBg.jpg'
+import nexusHeroBackgroundDark from '../../assets/images/hero/NexusHeroBgBlack.png'
+import nexusHero from '../../assets/images/hero/NexusHero.png'
 
 export default function HeroSection() {
   const { state, isAuthenticated } = useArena()
@@ -63,7 +63,7 @@ export default function HeroSection() {
 
       <aside className="hero-feature-card">
         <div className="hero-feature-icon" aria-hidden="true">
-          <img src="/logo-light.png" alt="" width={40} height={40} decoding="async" />
+          <img src="/brand/logo-light.png" alt="" width={40} height={40} decoding="async" />
         </div>
         <div className="hero-feature-copy">
           <span className="section-kicker">GET STARTED</span>

@@ -1,9 +1,22 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import '../../omega-landing.css'
+import '../../styles/omega-landing.css'
+import { brand, images } from '../../assets/paths'
 
 /** Empty image location — fill later without changing layout */
-function ImgSlot({ className = '', alt = '' }: { className?: string; alt?: string }) {
+function ImgSlot({
+  className = '',
+  alt = '',
+  src,
+}: {
+  className?: string
+  alt?: string
+  /** When set, renders a real image; otherwise keeps an empty layout slot */
+  src?: string
+}) {
+  if (src) {
+    return <img className={className} src={src} alt={alt} decoding="async" />
+  }
   return <span className={['img-slot', className].filter(Boolean).join(' ')} role="img" aria-label={alt || undefined} />
 }
 
@@ -129,7 +142,7 @@ export default function LandingPage() {
       <header className={`site-header${scrolled ? ' is-scrolled' : ''}`} id="top">
         <div className="header-inner">
           <a className="brand" href="#top" aria-label="The Arena home" onClick={() => setActiveNav('top')}>
-            <ImgSlot className="brand-mark" alt="" />
+            <ImgSlot className="brand-mark" src={brand.logo} alt="The Arena" />
             <span className="brand-name">
               <span>THE</span> ARENA
             </span>
@@ -199,7 +212,7 @@ export default function LandingPage() {
       <main id="main">
         {/* HERO */}
         <section className="hero section-shell" aria-labelledby="hero-title">
-          <ImgSlot className="watermark watermark-hero" />
+          <ImgSlot className="watermark watermark-hero" src={brand.logo} alt="" />
           <div className="hero-copy reveal">
             <p className="eyebrow">
               <span className="eyebrow-line" /> A community for becoming
@@ -236,7 +249,7 @@ export default function LandingPage() {
           <div className="hero-visual reveal">
             <div className="image-frame">
               {/* Image location intentionally empty */}
-              <ImgSlot className="hero-image" alt="Hero community image placeholder" />
+              <ImgSlot className="hero-image" src={images.hero.arena} alt="The Arena community" />
               <div className="image-shade" />
               <div className="image-caption">
                 <span className="caption-index">01 / 06</span>
@@ -245,7 +258,7 @@ export default function LandingPage() {
               <span className="image-corner" aria-hidden="true" />
             </div>
             <div className="hero-stamp">
-              <ImgSlot />
+              <ImgSlot src={brand.logo} alt="" />
               <span>
                 Find your
                 <br />
@@ -311,7 +324,7 @@ export default function LandingPage() {
         {/* ABOUT */}
         <section className="about section-shell section-pad" id="about" aria-labelledby="about-title">
           <div className="about-watermark" aria-hidden="true">
-            <ImgSlot />
+            <ImgSlot src={brand.logo} alt="" />
           </div>
           <div className="about-left reveal">
             <p className="eyebrow eyebrow-light">02 — The idea</p>
@@ -631,7 +644,7 @@ export default function LandingPage() {
 
         {/* FINAL CTA */}
         <section className="final-cta section-shell section-pad" id="start" aria-labelledby="final-title">
-          <ImgSlot className="watermark watermark-final" />
+          <ImgSlot className="watermark watermark-final" src={brand.logo} alt="" />
           <div className="final-inner reveal">
             <p className="eyebrow">Your story, still unfolding</p>
             <h2 id="final-title">
@@ -650,7 +663,7 @@ export default function LandingPage() {
             </a>
           </div>
           <div className="final-aside">
-            <ImgSlot />
+            <ImgSlot src={brand.logo} alt="" />
             <span>
               LEARN TOGETHER.
               <br />
@@ -664,7 +677,7 @@ export default function LandingPage() {
         <div className="footer-main section-shell">
           <div className="footer-brand">
             <a className="brand brand-footer" href="#top">
-              <ImgSlot className="brand-mark" />
+              <ImgSlot className="brand-mark" src={brand.logo} alt="The Arena" />
               <span className="brand-name">
                 <span>THE</span> ARENA
               </span>

@@ -1,9 +1,9 @@
 import type { ReactNode } from 'react'
 import { ArrowRight, ArrowUpRight, Compass, Flame, GraduationCap, Sparkles, Target, CalendarDays } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import nexusHeroBackground from '../../assets/NexusHeroBg.jpg'
-import nexusHeroBackgroundDark from '../../assets/NexusHeroBgBlack.png'
-import nexusHero from '../../assets/NexusHero.png'
+import nexusHeroBackground from '../../assets/images/hero/NexusHeroBg.jpg'
+import nexusHeroBackgroundDark from '../../assets/images/hero/NexusHeroBgBlack.png'
+import nexusHero from '../../assets/images/hero/NexusHero.png'
 
 export interface DirectoryShowcaseProps {
   variant?: 'missions' | 'houses' | 'explore' | 'academy' | 'events'

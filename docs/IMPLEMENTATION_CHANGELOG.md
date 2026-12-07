@@ -8,6 +8,13 @@
 
 
 
+
+## Asset structure + hero image (2026-12-07)
+
+- Added `public/images/hero/arena-hero.jpg` to the Omega landing hero.
+- Reorganized assets: `public/brand`, `public/favicons`, `public/images/hero`, `src/assets/images/hero`, `src/styles`, `docs`.
+- Centralized public paths in `src/assets/paths.ts`.
+
 ## Omega landing rebuild (2026-12-07)
 
 - Rebuilt the public landing page to match https://the-arena-omega.vercel.app structure, copy, and styling.

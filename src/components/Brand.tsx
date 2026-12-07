@@ -1,3 +1,4 @@
+import { brand } from '../assets/paths'
 import { Link } from 'react-router-dom'
 
 type BrandProps = {
@@ -29,7 +30,7 @@ export default function Brand({
       <span className="brand-mark" aria-hidden="true">
         <img
           className="brand-logo brand-logo-dark"
-          src="/logo.png"
+          src={brand.logo}
           alt=""
           width={28}
           height={28}
@@ -37,7 +38,7 @@ export default function Brand({
         />
         <img
           className="brand-logo brand-logo-light"
-          src="/logo-light.png"
+          src={brand.logoLight}
           alt=""
           width={28}
           height={28}

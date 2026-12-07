@@ -84,3 +84,39 @@ body:has(.omega-landing),
   background: #f7f6f1;
   mix-blend-mode: normal;
 }
+
+/* Real hero photo fill */
+.omega-landing .image-frame > .hero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 48%;
+  display: block;
+}
+.omega-landing .brand-mark {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  border-radius: 50%;
+  mix-blend-mode: multiply;
+}
+.omega-landing .hero-stamp img,
+.omega-landing .final-aside img {
+  width: 37px;
+  height: 37px;
+  object-fit: contain;
+  border-radius: 50%;
+  mix-blend-mode: multiply;
+}
+.omega-landing .watermark {
+  object-fit: contain;
+}
+.omega-landing .about-watermark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0.12;
+  mix-blend-mode: multiply;
+}

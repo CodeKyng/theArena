@@ -56,7 +56,7 @@ export default function HousesOrbit() {
         <BlurFade delay={0.12} inView className="relative mx-auto flex h-[380px] w-full max-w-[420px] items-center justify-center">
           <div className="absolute inset-0 rounded-full bg-[radial-gradient(circle,#1e5cb512,transparent_65%)]" />
           <div className="relative z-10 flex h-20 w-20 items-center justify-center rounded-2xl border border-[#d5e0ef] bg-white shadow-lg">
-            <img src="/logo.png" alt="The Arena" className="h-12 w-12 object-contain" />
+            <img src="/brand/logo.png" alt="The Arena" className="h-12 w-12 object-contain" />
           </div>
           <OrbitingCircles radius={130} iconSize={44} duration={28}>
             {outer.map((house) => (

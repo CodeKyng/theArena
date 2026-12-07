@@ -30,3 +30,25 @@ If you are developing a production application, we recommend enabling type-aware
 ```
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+
+## Project structure
+
+```
+public/
+  brand/          # logos
+  favicons/       # site icons
+  images/hero/    # landing hero photography
+src/
+  assets/         # bundled images + path constants
+    images/hero/
+    paths.ts
+  styles/         # global CSS (App, theme, omega landing, dark mode)
+  components/     # UI, landing, auth, domain widgets
+  pages/          # route pages (public/, auth/, app)
+  app/            # providers, navigation, context
+  domain/         # types, progression, constants
+  services/       # data/store layer
+  layouts/        # shell layouts
+docs/             # product & implementation docs
+```
+
