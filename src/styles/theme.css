@@ -2475,3 +2475,33 @@ html.dark .faq-item[data-state='open']{
 .section-kicker-accent{ color:#1e5cb5; }
 
 b.onboard-step-title, .onboard-step-title { display:block; font-size:13.5px; font-weight:600; color:#0f172a; }
+
+/* Dashboard mini cards (theme-aware) */
+.dash-mini-card{
+  display:block;
+  padding:10px 12px;
+  border:1px solid #e3ebf5;
+  border-radius:10px;
+  background:#fff;
+  color:inherit;
+  transition:border-color .15s, background .15s, box-shadow .15s;
+}
+.dash-mini-card:hover{
+  border-color:#b7cce8;
+  background:#f8fbff;
+}
+.dash-mini-title{
+  font-size:13.5px;
+  font-weight:700;
+  color:#080d16;
+}
+.dash-mini-meta{
+  font-size:12px;
+  color:#52647d;
+  margin-top:2px;
+}
+.dash-empty{
+  font-size:13px;
+  color:#52647d;
+}
+.dash-icon-blue { color: #1e5cb5; flex-shrink: 0; }

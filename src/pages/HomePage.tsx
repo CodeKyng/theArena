@@ -403,12 +403,12 @@ export default function HomePage() {
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
                 {recentContribs.length === 0 ? (
-                  <div style={{ fontSize: 13, color: 'var(--dash-muted, #52647d)' }}>No public contributions to display yet.</div>
+                  <div className="dash-empty">No public contributions to display yet.</div>
                 ) : (
                   recentContribs.map((cr) => {
                     const author = state.members.find((m) => m.id === cr.memberId)
                     return (
-                      <div key={cr.id} style={{ display: 'flex', gap: 10, paddingTop: 8, borderTop: '1px solid #edf2f8' }}>
+                      <div key={cr.id} style={{ display: 'flex', gap: 10, paddingTop: 8, borderTop: '1px solid var(--dash-line, #edf2f8)' }}>
                         <span className="avatar avatar-small">{author?.avatarInitials ?? 'SP'}</span>
                         <div style={{ minWidth: 0 }}>
                           <div style={{ fontSize: 13 }}>
@@ -437,10 +437,10 @@ export default function HomePage() {
                   <Link
                     key={disc.id}
                     to="/explore?tab=discussions"
-                    style={{ padding: '9px 11px', border: '1px solid var(--dash-border, #e3ebf5)', borderRadius: 8, display: 'block' }}
+                    className="dash-mini-card"
                   >
-                    <div style={{ fontSize: 13.5, fontWeight: 700, color: 'var(--dash-text, #080d16)' }}>{disc.title}</div>
-                    <div style={{ fontSize: 12, color: 'var(--dash-muted, #52647d)', marginTop: 2 }}>
+                    <div className="dash-mini-title">{disc.title}</div>
+                    <div className="dash-mini-meta">
                       #{disc.topicTag} · {disc.replies.length} {disc.replies.length === 1 ? 'reply' : 'replies'}
                     </div>
                   </Link>
@@ -459,7 +459,7 @@ export default function HomePage() {
                 <Link className="text-link" to="/notifications">View all <ArrowRight size={14} /></Link>
               </div>
               {personalNotifications.length === 0 ? (
-                <div style={{ fontSize: 13, color: 'var(--dash-muted, #52647d)' }}>
+                <div className="dash-empty">
                   No personal alerts right now. <Link className="text-link" to="/missions">Browse missions</Link>.
                 </div>
               ) : (
@@ -496,7 +496,7 @@ export default function HomePage() {
                 <Link className="text-link" to="/notifications">All updates <ArrowRight size={14} /></Link>
               </div>
               {communityAnnouncements.length === 0 ? (
-                <div style={{ fontSize: 13, color: 'var(--dash-muted, #52647d)' }}>
+                <div className="dash-empty">
                   No community announcements right now.
                 </div>
               ) : (
@@ -546,10 +546,10 @@ export default function HomePage() {
                       borderRadius: 8,
                     }}
                   >
-                    <Calendar size={15} color="#1e5cb5" />
+                    <Calendar size={15} className="dash-icon-blue" color="currentColor" />
                     <div style={{ minWidth: 0 }}>
-                      <div style={{ fontSize: 13, fontWeight: 700, color: 'var(--dash-text, #080d16)' }}>{ev.title}</div>
-                      <div style={{ fontSize: 11.5, color: 'var(--dash-muted, #52647d)' }}>
+                      <div className="dash-mini-title">{ev.title}</div>
+                      <div className="dash-mini-meta">
                         {ev.kind} · {new Date(ev.startsAt).toLocaleDateString()}
                       </div>
                     </div>
@@ -568,10 +568,10 @@ export default function HomePage() {
                       borderRadius: 8,
                     }}
                   >
-                    <BookOpen size={15} color="#1e5cb5" />
+                    <BookOpen size={15} className="dash-icon-blue" color="currentColor" />
                     <div style={{ minWidth: 0 }}>
-                      <div style={{ fontSize: 13, fontWeight: 700, color: 'var(--dash-text, #080d16)' }}>{p.title}</div>
-                      <div style={{ fontSize: 11.5, color: 'var(--dash-muted, #52647d)' }}>{p.modules.length} module(s) · {p.track}</div>
+                      <div className="dash-mini-title">{p.title}</div>
+                      <div className="dash-mini-meta">{p.modules.length} module(s) · {p.track}</div>
                     </div>
                   </Link>
                 ))}

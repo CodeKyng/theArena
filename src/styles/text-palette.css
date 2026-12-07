@@ -1,30 +1,57 @@
-/* Force text palette: blue + white (cool blue-grays only) */
+/* Force text palette: blue + white (cool blue-grays only)
+   Light rules scoped so they never fight html.dark dashboard styles. */
 
 /* Accent / emphasis text never warm */
-em, .text-accent-brand, .brand-accent, .intro-period,
-.section-kicker, .landing-section-kicker,
-.hero-copy h1 em, .section-heading h2 em, .builder-intro h2 em,
-.text-link, .login-link:hover, .landing-nav a:hover,
-.panel-title > a, .feed-footer button, .tiny-rail button,
-.progress-copy b, .empty-state > span, .stat-top > span,
-.kind-featured, .kind-amber, .kind-success, .listing-kind.kind-amber {
+html:not(.dark) em,
+html:not(.dark) .text-accent-brand,
+html:not(.dark) .brand-accent,
+html:not(.dark) .intro-period,
+html:not(.dark) .section-kicker,
+html:not(.dark) .landing-section-kicker,
+html:not(.dark) .hero-copy h1 em,
+html:not(.dark) .section-heading h2 em,
+html:not(.dark) .builder-intro h2 em,
+html:not(.dark) .text-link,
+html:not(.dark) .login-link:hover,
+html:not(.dark) .landing-nav a:hover,
+html:not(.dark) .panel-title > a,
+html:not(.dark) .feed-footer button,
+html:not(.dark) .tiny-rail button,
+html:not(.dark) .progress-copy b,
+html:not(.dark) .empty-state > span,
+html:not(.dark) .stat-top > span,
+html:not(.dark) .kind-featured,
+html:not(.dark) .kind-amber,
+html:not(.dark) .kind-success,
+html:not(.dark) .listing-kind.kind-amber {
   color: #1e5cb5 !important;
 }
 
-.kind-amber, .kind-success, .kind-featured {
+html:not(.dark) .kind-amber,
+html:not(.dark) .kind-success,
+html:not(.dark) .kind-featured {
   background: #e8f0fb !important;
 }
 
 /* Muted copy → cool blue-gray, never warm gray/brown */
-.hero-description, .landing-section-copy, .page-intro p,
-.listing-card > p, .auth-form-wrap > p, .auth-switch, .auth-terms,
-.topic-name small, .feed-card-top small {
+html:not(.dark) .hero-description,
+html:not(.dark) .landing-section-copy,
+html:not(.dark) .page-intro p,
+html:not(.dark) .listing-card > p,
+html:not(.dark) .auth-form-wrap > p,
+html:not(.dark) .auth-switch,
+html:not(.dark) .auth-terms,
+html:not(.dark) .topic-name small,
+html:not(.dark) .feed-card-top small {
   color: #5a7190 !important;
 }
 
 /* Primary headings stay deep navy (blue family) */
-.hero-copy h1, .landing-section-title, .page-intro h1,
-.listing-card h3, .auth-form-wrap h2 {
+html:not(.dark) .hero-copy h1,
+html:not(.dark) .landing-section-title,
+html:not(.dark) .page-intro h1,
+html:not(.dark) .listing-card h3,
+html:not(.dark) .auth-form-wrap h2 {
   color: #142b4b !important;
 }
 

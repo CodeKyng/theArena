@@ -1,0 +1,691 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   Arena workspace dark mode — final pass (load after text-palette)
+   Cool navy / blue / white only. Premium depth, no purple-gray mud.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+html.dark {
+  color-scheme: dark;
+  --dash-bg: #050a12;
+  --dash-bg-2: #0a1220;
+  --dash-card: #0f1826;
+  --dash-card-2: #131e2e;
+  --dash-elev: #172536;
+  --dash-line: #243347;
+  --dash-line-2: #35516f;
+  --dash-ink: #f3f6fb;
+  --dash-ink-2: #c8d4e6;
+  --dash-mute: #8fa3bb;
+  --dash-soft: #6a7f97;
+  --dash-blue: #5b9dff;
+  --dash-blue-2: #8ec0ff;
+  --dash-blue-3: #2a6fd1;
+  --dash-glow: rgba(42, 111, 209, 0.2);
+}
+
+/* Kill residual warm/purple App.css undertones on the product shell */
+html.dark body,
+html.dark .app:not(.landing-app) {
+  background:
+    radial-gradient(1200px 600px at -10% -20%, rgba(42, 111, 209, 0.16), transparent 55%),
+    radial-gradient(900px 500px at 110% 0%, rgba(91, 157, 255, 0.08), transparent 50%),
+    var(--dash-bg) !important;
+  color: var(--dash-ink) !important;
+}
+
+html.dark .main-column {
+  background: transparent !important;
+  min-height: 100vh;
+}
+
+html.dark .page-main {
+  background: transparent !important;
+  color: var(--dash-ink) !important;
+}
+
+/* ─── Sidebar ───────────────────────────────────────────────────────────── */
+html.dark .sidebar {
+  background: linear-gradient(180deg, #0b1422 0%, #070e18 100%) !important;
+  border-right: 1px solid #152033 !important;
+  box-shadow: 12px 0 48px rgba(0, 0, 0, 0.45) !important;
+  color: var(--dash-ink) !important;
+  scrollbar-color: #243347 transparent;
+}
+html.dark .sidebar-top {
+  border-bottom: 1px solid #152033;
+  padding-bottom: 18px;
+  margin-bottom: 8px;
+}
+html.dark .sidebar .brand,
+html.dark .sidebar .brand span {
+  color: #f5f8fc !important;
+}
+html.dark .sidebar .brand-accent {
+  color: var(--dash-blue) !important;
+}
+/* Always prefer light logo mark on dark chrome */
+html.dark .sidebar .brand-logo-dark,
+html.dark .topbar .brand-logo-dark {
+  display: none !important;
+}
+html.dark .sidebar .brand-logo-light,
+html.dark .topbar .brand-logo-light {
+  display: block !important;
+}
+
+html.dark .side-label {
+  color: #5a7088 !important;
+  letter-spacing: 0.16em !important;
+}
+html.dark .sidebar-link {
+  color: #9aadc4 !important;
+  border-radius: 9px !important;
+}
+html.dark .sidebar-link svg {
+  color: #647a92 !important;
+}
+html.dark .sidebar-link:hover {
+  background: rgba(91, 157, 255, 0.1) !important;
+  color: #f5f8fc !important;
+}
+html.dark .sidebar-link:hover svg {
+  color: var(--dash-blue) !important;
+}
+html.dark .sidebar-link.active {
+  background: linear-gradient(90deg, rgba(42, 111, 209, 0.34), rgba(42, 111, 209, 0.05)) !important;
+  color: #eef5ff !important;
+  box-shadow: inset 3px 0 0 #4d8fef !important;
+}
+html.dark .sidebar-link.active svg {
+  color: #9ec5ff !important;
+}
+html.dark .nav-count {
+  background: var(--dash-blue-3) !important;
+  color: #fff !important;
+  box-shadow: 0 0 12px rgba(42, 111, 209, 0.55);
+}
+
+html.dark .workspace-switch {
+  background: var(--dash-card) !important;
+  border: 1px solid var(--dash-line) !important;
+  border-radius: 10px !important;
+}
+html.dark .workspace-switch:hover {
+  border-color: var(--dash-line-2) !important;
+  background: var(--dash-card-2) !important;
+}
+html.dark .workspace-avatar {
+  background: linear-gradient(145deg, #1e5cb5, #3a7fe0) !important;
+  color: #fff !important;
+}
+html.dark .workspace-copy b {
+  color: var(--dash-ink) !important;
+}
+html.dark .workspace-copy small {
+  color: var(--dash-mute) !important;
+}
+html.dark .workspace-switch > svg,
+html.dark .workspace-switch-chevron {
+  color: var(--dash-soft) !important;
+}
+
+html.dark .xp-card {
+  background:
+    linear-gradient(150deg, rgba(42, 111, 209, 0.18), transparent 55%),
+    var(--dash-card-2) !important;
+  border: 1px solid #2a3d58 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3) !important;
+}
+html.dark .xp-heading,
+html.dark .xp-heading > b,
+html.dark .xp-heading > span {
+  color: #a9bbd0 !important;
+}
+html.dark .xp-heading svg {
+  color: var(--dash-blue) !important;
+}
+html.dark .xp-card > strong {
+  color: #f7faff !important;
+}
+html.dark .xp-card > small {
+  color: var(--dash-soft) !important;
+}
+html.dark .xp-card > small span {
+  color: var(--dash-blue) !important;
+}
+html.dark .xp-bar,
+html.dark .progress-track {
+  background: #1a2740 !important;
+}
+html.dark .xp-bar i,
+html.dark .progress-track i {
+  background: linear-gradient(90deg, #1e5cb5, #5b9dff) !important;
+}
+
+html.dark .profile-mini {
+  border-top-color: #1a273a !important;
+}
+html.dark .profile-mini b {
+  color: var(--dash-ink) !important;
+}
+html.dark .profile-mini small,
+html.dark .profile-mini > svg {
+  color: var(--dash-mute) !important;
+}
+html.dark .sidebar-collapse-btn,
+html.dark .sidebar .icon-button {
+  color: var(--dash-mute) !important;
+  border-color: var(--dash-line) !important;
+  background: transparent !important;
+}
+html.dark .sidebar-collapse-btn:hover,
+html.dark .sidebar .icon-button:hover {
+  background: var(--dash-elev) !important;
+  color: #fff !important;
+}
+
+/* ─── Topbar ────────────────────────────────────────────────────────────── */
+html.dark .topbar {
+  background: rgba(5, 10, 18, 0.88) !important;
+  border-bottom: 1px solid #152033 !important;
+  backdrop-filter: blur(18px) saturate(1.2);
+  box-shadow: 0 1px 0 rgba(91, 157, 255, 0.06), 0 10px 30px rgba(0, 0, 0, 0.25);
+  color: var(--dash-ink) !important;
+}
+html.dark .breadcrumbs {
+  color: var(--dash-soft) !important;
+}
+html.dark .breadcrumbs b,
+html.dark .breadcrumb-link {
+  color: var(--dash-ink-2) !important;
+}
+html.dark .breadcrumb-link:hover {
+  color: var(--dash-blue-2) !important;
+}
+html.dark .global-search,
+html.dark .discovery-search {
+  background: var(--dash-card) !important;
+  border: 1px solid var(--dash-line) !important;
+  color: var(--dash-mute) !important;
+  border-radius: 10px !important;
+}
+html.dark .global-search input,
+html.dark .discovery-search input {
+  color: var(--dash-ink) !important;
+}
+html.dark .global-search:focus-within,
+html.dark .discovery-search:focus-within {
+  border-color: #3d6aa8 !important;
+  box-shadow: 0 0 0 3px rgba(91, 157, 255, 0.2) !important;
+}
+html.dark .global-search kbd {
+  background: #1a2740 !important;
+  border-color: #2a3d58 !important;
+  color: var(--dash-soft) !important;
+}
+html.dark .icon-button,
+html.dark .notification-button {
+  color: var(--dash-mute) !important;
+  border-radius: 9px !important;
+}
+html.dark .icon-button:hover,
+html.dark .notification-button:hover {
+  background: var(--dash-elev) !important;
+  color: #fff !important;
+}
+
+/* ─── Page header ───────────────────────────────────────────────────────── */
+html.dark .page-intro h1,
+html.dark .inner-page h1,
+html.dark .page-header h1 {
+  color: #f7faff !important;
+}
+html.dark .page-intro p,
+html.dark .page-header p {
+  color: var(--dash-mute) !important;
+}
+html.dark .section-kicker,
+html.dark .panel-title .section-kicker,
+html.dark .side-label {
+  color: var(--dash-blue) !important;
+}
+html.dark .section-kicker-accent {
+  color: var(--dash-blue-2) !important;
+}
+html.dark .intro-period {
+  color: var(--dash-blue) !important;
+}
+
+/* ─── Stats ─────────────────────────────────────────────────────────────── */
+html.dark .stat-card {
+  background:
+    linear-gradient(165deg, rgba(91, 157, 255, 0.12) 0%, transparent 50%),
+    var(--dash-card) !important;
+  border: 1px solid var(--dash-line) !important;
+  border-radius: 14px !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.04),
+    0 14px 32px rgba(0, 0, 0, 0.32) !important;
+  color: var(--dash-ink) !important;
+}
+html.dark .stat-card:hover {
+  border-color: var(--dash-line-2) !important;
+  background:
+    linear-gradient(165deg, rgba(91, 157, 255, 0.18) 0%, transparent 52%),
+    var(--dash-card-2) !important;
+  transform: translateY(-1px);
+}
+html.dark .stat-top {
+  color: var(--dash-mute) !important;
+}
+html.dark .stat-top > span,
+html.dark .stat-top svg {
+  color: var(--dash-blue) !important;
+}
+html.dark .stat-card > strong {
+  color: #f7faff !important;
+}
+html.dark .stat-card > small {
+  color: var(--dash-soft) !important;
+}
+html.dark .stat-card > small i {
+  background: var(--dash-blue) !important;
+  box-shadow: 0 0 10px rgba(91, 157, 255, 0.55);
+}
+
+/* ─── Panels / cards ────────────────────────────────────────────────────── */
+html.dark .dashboard-panel,
+html.dark .listing-card,
+html.dark .feed-card,
+html.dark .topic-panel,
+html.dark .form-panel,
+html.dark .rail-card,
+html.dark .organization-card,
+html.dark .project-card,
+html.dark .service-card,
+html.dark .application-card,
+html.dark .notification-row,
+html.dark .achievement-card,
+html.dark .profile-hero-card,
+html.dark .report-card,
+html.dark .org-action-row,
+html.dark .docs-section-card {
+  background: var(--dash-card) !important;
+  border: 1px solid var(--dash-line) !important;
+  border-radius: 14px !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.03),
+    0 14px 36px rgba(0, 0, 0, 0.28) !important;
+  color: var(--dash-ink) !important;
+}
+html.dark .dashboard-panel-accent {
+  background:
+    linear-gradient(125deg, rgba(42, 111, 209, 0.22), transparent 55%),
+    var(--dash-card-2) !important;
+  border: 1px solid #2f4a6e !important;
+  border-left: 4px solid #4d8fef !important;
+}
+html.dark .rail-card {
+  background:
+    linear-gradient(150deg, rgba(91, 157, 255, 0.1), transparent 55%),
+    var(--dash-card) !important;
+}
+html.dark .panel-title h2,
+html.dark .dashboard-panel h2,
+html.dark .listing-card h3,
+html.dark .form-panel h2,
+html.dark .rail-card h3,
+html.dark .topic-panel-head h3 {
+  color: #f5f8fc !important;
+}
+html.dark .panel-title > a,
+html.dark .text-link,
+html.dark a.text-link {
+  color: var(--dash-blue-2) !important;
+}
+html.dark .panel-title > a:hover,
+html.dark .text-link:hover {
+  color: #c2dbff !important;
+}
+html.dark .listing-card > p,
+html.dark .dashboard-panel p,
+html.dark .compact-listing small,
+html.dark .rail-card p,
+html.dark .feed-card > p {
+  color: var(--dash-mute) !important;
+}
+html.dark .listing-reward {
+  color: var(--dash-blue-2) !important;
+}
+html.dark .listing-bottom,
+html.dark .compact-listing {
+  border-color: #1a273a !important;
+}
+html.dark .compact-listing b {
+  color: #eef3fa !important;
+}
+html.dark .listing-card:hover {
+  border-color: var(--dash-line-2) !important;
+  background: var(--dash-card-2) !important;
+}
+html.dark .dashboard-panel:hover {
+  border-color: #2f4664 !important;
+}
+
+/* Dashboard mini rows (discussions / events) */
+html.dark .dash-mini-card {
+  display: block;
+  padding: 10px 12px;
+  border: 1px solid var(--dash-line) !important;
+  border-radius: 10px;
+  background: var(--dash-card-2) !important;
+  color: inherit;
+  transition: border-color 0.15s, background 0.15s;
+}
+html.dark .dash-mini-card:hover {
+  border-color: var(--dash-line-2) !important;
+  background: var(--dash-elev) !important;
+}
+html.dark .dash-mini-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #f0f4fa !important;
+}
+html.dark .dash-mini-meta {
+  font-size: 12px;
+  color: var(--dash-mute) !important;
+  margin-top: 2px;
+}
+html.dark .dash-empty {
+  font-size: 13px;
+  color: var(--dash-mute) !important;
+}
+
+/* Onboarding */
+html.dark .onboard-step-card {
+  background: var(--dash-card-2) !important;
+  border: 1px solid var(--dash-line) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+}
+html.dark .onboard-step-title {
+  color: #eef3fa !important;
+}
+html.dark .onboard-step-copy {
+  color: var(--dash-mute) !important;
+}
+html.dark .onboard-icon-done {
+  color: var(--dash-blue) !important;
+}
+html.dark .onboard-icon-todo {
+  color: #5a6f88 !important;
+}
+
+/* Tags */
+html.dark .tag {
+  border-color: #2f425c !important;
+  background: #152033 !important;
+  color: #a9bbd0 !important;
+}
+html.dark .listing-kind {
+  background: #1a2740 !important;
+  color: #a9bbd0 !important;
+  border: 1px solid #2a3d58;
+}
+html.dark .kind-featured,
+html.dark .kind-amber,
+html.dark .kind-success {
+  background: rgba(42, 111, 209, 0.22) !important;
+  color: #a8cfff !important;
+  border-color: rgba(91, 157, 255, 0.25);
+}
+
+/* Buttons */
+html.dark .button-quiet {
+  background: #0c1420 !important;
+  border: 1px solid #334863 !important;
+  color: #dce6f4 !important;
+  border-radius: 8px;
+}
+html.dark .button-quiet:hover {
+  background: var(--dash-elev) !important;
+  border-color: #4a6a94 !important;
+  color: #fff !important;
+}
+html.dark .button-bright {
+  background: linear-gradient(180deg, #3d84e8, #2a6fd1) !important;
+  border: 1px solid transparent !important;
+  color: #fff !important;
+  box-shadow: 0 8px 22px rgba(42, 111, 209, 0.4) !important;
+  border-radius: 8px;
+}
+html.dark .button-bright:hover {
+  background: linear-gradient(180deg, #4d94f5, #1f5bb3) !important;
+}
+html.dark .button-bright:disabled,
+html.dark .button-quiet:disabled {
+  opacity: 0.5;
+  box-shadow: none !important;
+}
+
+/* Forms */
+html.dark input,
+html.dark select,
+html.dark textarea,
+html.dark .form-grid input,
+html.dark .form-grid select,
+html.dark .form-grid textarea {
+  background: #0a1220 !important;
+  border: 1px solid var(--dash-line) !important;
+  color: var(--dash-ink) !important;
+  border-radius: 8px;
+}
+html.dark input:focus,
+html.dark select:focus,
+html.dark textarea:focus {
+  border-color: #3d6aa8 !important;
+  box-shadow: 0 0 0 3px rgba(91, 157, 255, 0.2) !important;
+  outline: none !important;
+}
+html.dark label,
+html.dark .form-grid label {
+  color: var(--dash-mute) !important;
+}
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #5a6f88 !important;
+}
+
+/* Avatars / marks */
+html.dark .avatar,
+html.dark .avatar-small {
+  background: linear-gradient(145deg, #1e5cb5, #3a7fe0) !important;
+  color: #fff !important;
+  border: 1px solid rgba(126, 176, 255, 0.28);
+}
+html.dark .org-mark,
+html.dark .org-mark.blue,
+html.dark .org-mark.red,
+html.dark .org-mark.purple,
+html.dark .org-mark.violet {
+  background: rgba(42, 111, 209, 0.2) !important;
+  color: #8ec0ff !important;
+  border: 1px solid #2a3d58;
+}
+
+/* Persona bar */
+html.dark .demo-persona-bar,
+html.dark .demo-persona-bar-workspace {
+  background: rgba(8, 14, 24, 0.96) !important;
+  border-color: #152033 !important;
+  color: var(--dash-mute) !important;
+}
+html.dark .demo-persona-select {
+  background: var(--dash-card) !important;
+  border-color: var(--dash-line) !important;
+  color: var(--dash-ink) !important;
+}
+
+/* Menus / modals */
+html.dark .account-menu-popover,
+html.dark .account-menu,
+html.dark .arena-popover,
+html.dark .arena-modal {
+  background: var(--dash-card-2) !important;
+  border: 1px solid var(--dash-line-2) !important;
+  box-shadow: 0 22px 56px rgba(0, 0, 0, 0.55) !important;
+  color: var(--dash-ink) !important;
+}
+html.dark .account-menu-item {
+  color: var(--dash-ink-2) !important;
+}
+html.dark .account-menu-item:hover {
+  background: rgba(91, 157, 255, 0.12) !important;
+  color: #fff !important;
+}
+html.dark .arena-modal-backdrop {
+  background: rgba(3, 6, 12, 0.75) !important;
+  backdrop-filter: blur(8px);
+}
+
+/* Filters / discovery */
+html.dark .discovery-toolbar {
+  border-color: #1a273a !important;
+}
+html.dark .filter-pills button {
+  color: var(--dash-mute) !important;
+}
+html.dark .filter-pills button:hover,
+html.dark .filter-pills button.selected {
+  background: rgba(42, 111, 209, 0.22) !important;
+  color: #dceeff !important;
+}
+
+/* Empty */
+html.dark .empty-state {
+  border: 1px dashed #2a3a52 !important;
+  background: rgba(15, 24, 38, 0.6) !important;
+}
+html.dark .empty-state h3 {
+  color: #f2f6fc !important;
+}
+html.dark .empty-state p {
+  color: var(--dash-mute) !important;
+}
+html.dark .empty-state > span {
+  color: var(--dash-blue) !important;
+}
+
+/* Workspace lists */
+html.dark .rank-row,
+html.dark .discussion-row,
+html.dark .resource-row,
+html.dark .application-row,
+html.dark .course-row,
+html.dark .applicant-row {
+  border-color: #1a273a !important;
+}
+html.dark .rank-row:hover,
+html.dark .discussion-row:hover,
+html.dark .resource-row:hover {
+  background: rgba(91, 157, 255, 0.06) !important;
+}
+html.dark .resource-stamp,
+html.dark .stamp-1,
+html.dark .stamp-3 {
+  background: #1a2740 !important;
+  color: var(--dash-blue) !important;
+}
+html.dark .resource-row h3,
+html.dark .discussion-copy h3,
+html.dark .applicant-row b {
+  color: #eef3fa !important;
+}
+html.dark .resource-row p,
+html.dark .discussion-copy p,
+html.dark .applicant-row small {
+  color: var(--dash-mute) !important;
+}
+
+/* Analytics tiles */
+html.dark .analytics-metrics > div {
+  background: var(--dash-card) !important;
+  border-color: var(--dash-line) !important;
+}
+html.dark .analytics-metrics b {
+  color: #f5f8fc !important;
+}
+html.dark .analytics-metrics span,
+html.dark .analytics-metrics small {
+  color: var(--dash-mute) !important;
+}
+html.dark .analytics-metrics small {
+  color: var(--dash-blue) !important;
+}
+html.dark .analytics-plot {
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 46px,
+    #1a273a 47px,
+    #1a273a 48px
+  ) !important;
+}
+
+/* Toast */
+html.dark .toast {
+  background: var(--dash-card-2) !important;
+  border-color: var(--dash-line-2) !important;
+  color: var(--dash-ink) !important;
+}
+
+/* Override text-palette light !important leftovers that still fight dark */
+html.dark .section-kicker,
+html.dark .panel-title > a,
+html.dark .feed-footer button,
+html.dark .tiny-rail button,
+html.dark .progress-copy b,
+html.dark .empty-state > span,
+html.dark .stat-top > span,
+html.dark .text-link,
+html.dark .login-link:hover {
+  color: var(--dash-blue-2) !important;
+}
+html.dark .kind-featured,
+html.dark .kind-amber,
+html.dark .kind-success,
+html.dark .listing-kind.kind-amber {
+  color: #a8cfff !important;
+  background: rgba(42, 111, 209, 0.22) !important;
+}
+html.dark .page-intro h1,
+html.dark .listing-card h3 {
+  color: #f4f7fb !important;
+}
+html.dark .page-intro p,
+html.dark .listing-card > p,
+html.dark .topic-name small,
+html.dark .feed-card-top small {
+  color: var(--dash-mute) !important;
+}
+html.dark .topic-name b,
+html.dark .feed-card-top b {
+  color: #eef3fa !important;
+}
+html.dark .topic-row {
+  border-color: #1a273a !important;
+}
+html.dark .topic-row:hover .topic-name b {
+  color: var(--dash-blue) !important;
+}
+html.dark .topic-icon.violet,
+html.dark .topic-icon.cyan,
+html.dark .topic-icon.orange {
+  background: #1a2740 !important;
+  color: var(--dash-blue) !important;
+}
+html.dark .dash-icon-blue { color: #5b9dff !important; }
+/* flex mini cards used with dash-mini-card + flex */
+html.dark a.dash-mini-card[style*="display"] {
+  background: var(--dash-card-2) !important;
+}
