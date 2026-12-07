@@ -12,7 +12,8 @@ import { isPublicDocsPath } from '../data/docsContent'
 export default function AppLayout({ children }: { children?: ReactNode }) {
   const { toast, currentMember, isAuthenticated } = useArena()
   const location = useLocation()
-  const landing = location.pathname === '/' || isPublicDocsPath(location.pathname)
+  const isHomeLanding = location.pathname === '/'
+  const landing = isHomeLanding || isPublicDocsPath(location.pathname)
   const [mobileOpen, setMobileOpen] = useState(false)
   const [collapsed, setCollapsed] = useState<boolean>(() => loadSidebarCollapsed())
   const personaKey = currentMember?.id ?? 'guest'
@@ -59,14 +60,16 @@ export default function AppLayout({ children }: { children?: ReactNode }) {
       )}
 
       <div className="main-column">
-        <Topbar
-          landing={landing}
-          sidebarCollapsed={collapsed}
-          onExpandSidebar={() => setSidebarCollapsed(false)}
-          onOpenMobileMenu={() => setMobileOpen(true)}
-        />
+        {!isHomeLanding && (
+          <Topbar
+            landing={landing}
+            sidebarCollapsed={collapsed}
+            onExpandSidebar={() => setSidebarCollapsed(false)}
+            onOpenMobileMenu={() => setMobileOpen(true)}
+          />
+        )}
         {!landing && isAuthenticated && <DemoPersonaBar variant="workspace" />}
-        <main className={landing ? 'landing-main' : 'page-main'}>
+        <main className={isHomeLanding ? 'landing-main landing-main-flush' : landing ? 'landing-main' : 'page-main'}>
           <div key={personaKey} style={{ display: 'contents' }}>
             {children ?? <Outlet />}
           </div>

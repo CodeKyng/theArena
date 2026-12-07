@@ -2412,3 +2412,14 @@ html.dark .faq-answer{color:#a9bbd0 !important}
 html.dark .faq-item[data-state='open']{
   background:linear-gradient(180deg, rgba(91,157,255,.08), transparent 75%);
 }
+
+.landing-main-flush{
+  padding:0 !important;
+  max-width:none !important;
+  width:100% !important;
+}
+.landing-app .landing-main-flush{
+  padding:0 !important;
+}
+.landing-app:has(.omega-landing) .topbar,
+.landing-app:has(.omega-landing) .topbar-landing{display:none}

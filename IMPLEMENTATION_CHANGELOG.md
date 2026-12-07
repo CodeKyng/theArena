@@ -7,6 +7,13 @@
 
 
 
+
+## Omega landing rebuild (2026-12-07)
+
+- Rebuilt the public landing page to match https://the-arena-omega.vercel.app structure, copy, and styling.
+- Image slots left empty (placeholder surfaces only) per request.
+- Home route uses the omega header (App Topbar hidden on `/`).
+
 ## Public docs pages from GitBook (2026-12-06)
 
 - Added public documentation pages adapted from https://the-arena-1.gitbook.io/the-arena:
