@@ -164,19 +164,24 @@ export default function LandingPage() {
               Community
             </a>
           </nav>
-          <button
-            className="menu-toggle"
-            type="button"
-            aria-expanded={menuOpen}
-            aria-controls="mobile-nav"
-            onClick={() => setMenuOpen((v) => !v)}
-          >
-            <span className="menu-icon" aria-hidden="true">
-              <i />
-              <i />
-            </span>
-            <span className="menu-label">Menu</span>
-          </button>
+          <div className="header-actions">
+            <Link className="header-join button button-primary" to="/login">
+              Join <span className="button-arrow" aria-hidden="true">↗</span>
+            </Link>
+            <button
+              className="menu-toggle"
+              type="button"
+              aria-expanded={menuOpen}
+              aria-controls="mobile-nav"
+              onClick={() => setMenuOpen((v) => !v)}
+            >
+              <span className="menu-icon" aria-hidden="true">
+                <i />
+                <i />
+              </span>
+              <span className="menu-label">Menu</span>
+            </button>
+          </div>
         </div>
         <nav className="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden={!menuOpen}>
           <a href="#top" onClick={closeMenu}>
@@ -194,6 +199,14 @@ export default function LandingPage() {
           <a href="#community" onClick={closeMenu}>
             Community <span>05</span>
           </a>
+          <div className="mobile-auth">
+            <Link className="mobile-auth-btn mobile-auth-signin" to="/login" onClick={closeMenu}>
+              Sign in <span aria-hidden="true">↗</span>
+            </Link>
+            <Link className="mobile-auth-btn mobile-auth-signup" to="/register" onClick={closeMenu}>
+              Sign up <span aria-hidden="true">↗</span>
+            </Link>
+          </div>
           <p>
             Learn. Discover. Build. Contribute. Grow.
             <br />

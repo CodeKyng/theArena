@@ -120,3 +120,123 @@ body:has(.omega-landing),
   opacity: 0.12;
   mix-blend-mode: multiply;
 }
+
+/* Header: Join on desktop, Menu only on small screens */
+.omega-landing .header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+}
+.omega-landing .header-join {
+  min-height: 42px;
+  padding: 0 16px;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  gap: 10px;
+}
+.omega-landing .header-join .button-arrow {
+  font-size: 15px;
+}
+/* Desktop default: show Join, hide Menu */
+.omega-landing .menu-toggle {
+  display: none;
+}
+.omega-landing .header-join {
+  display: inline-flex;
+}
+
+/* Mobile auth inside menu drawer */
+.omega-landing .mobile-auth {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 18px;
+  padding-top: 4px;
+}
+.omega-landing .mobile-auth-btn {
+  display: inline-flex !important;
+  justify-content: center !important;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 14px !important;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  font-family: var(--font-display) !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--line) !important;
+}
+.omega-landing .mobile-auth-signin {
+  background: transparent;
+  color: var(--ink) !important;
+}
+.omega-landing .mobile-auth-signup {
+  background: var(--blue);
+  color: #fff !important;
+  border-color: var(--blue) !important;
+}
+.omega-landing .mobile-auth-btn span {
+  font-size: 14px !important;
+  letter-spacing: 0 !important;
+  color: inherit !important;
+}
+
+/* Small screens: Menu visible, Join hidden */
+@media (max-width: 760px) {
+  .omega-landing .menu-toggle {
+    display: flex;
+  }
+  .omega-landing .header-join {
+    display: none !important;
+  }
+}
+
+/* Responsive buttons — fit text, never clip */
+.omega-landing .button {
+  box-sizing: border-box;
+  width: auto;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 clamp(14px, 3vw, 22px);
+  white-space: nowrap;
+  text-align: center;
+  line-height: 1.2;
+  gap: clamp(8px, 2vw, 16px);
+}
+.omega-landing .button-text {
+  white-space: nowrap;
+  min-height: 42px;
+  padding-inline: 0;
+  max-width: 100%;
+}
+.omega-landing .hero-actions {
+  width: 100%;
+}
+.omega-landing .hero-actions .button {
+  flex: 0 1 auto;
+}
+@media (max-width: 520px) {
+  .omega-landing .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .omega-landing .hero-actions .button-primary,
+  .omega-landing .hero-actions .button-text {
+    width: 100%;
+    justify-content: center;
+  }
+  .omega-landing .mobile-auth {
+    grid-template-columns: 1fr;
+  }
+  .omega-landing .button {
+    min-height: 46px;
+    font-size: 10px;
+    padding-inline: 14px;
+  }
+}
