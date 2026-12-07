@@ -1330,3 +1330,61 @@ html.dark {
   --dash-muted: #8fa3bb;
   --dash-mute: #8fa3bb;
 }
+/* Landing activity tones */
+.activity-tone {
+  background: #eef5ff;
+  color: #1e5cb5;
+}
+html.dark .activity-tone {
+  background: rgba(42, 111, 209, 0.16) !important;
+  color: #8ec0ff !important;
+}
+
+/* Landing newsletter input dark (if tailwind dark: classes miss) */
+html.dark .newsletter-section-v2 input,
+html.dark .newsletter-section input {
+  background: #0a1220 !important;
+  border-color: #2a3d58 !important;
+  color: #e8eef8 !important;
+}
+html.dark .newsletter-section-v2 input::placeholder,
+html.dark .newsletter-section input::placeholder {
+  color: #6a7f97 !important;
+}
+
+/* Omega / tailwind landing cards generic */
+html.dark .landing-app [class*='bg-white'],
+html.dark .landing-app [class*='bg-[#fff'],
+html.dark .landing-app [class*='bg-[#f'] {
+  /* too broad - skip */
+}
+html.dark .landing-app .rounded-xl,
+html.dark .landing-app .rounded-2xl,
+html.dark .landing-app .rounded-3xl {
+  /* don't force all - only when they look like cards via border */
+}
+html.dark .landing-app .border-\[\#d7e2f1\],
+html.dark .landing-app .border-\[\#dce4ef\],
+html.dark .landing-app .border-\[\#cfdced\],
+html.dark .landing-app .border-\[\#e3ebf5\] {
+  border-color: #243347 !important;
+}
+html.dark .landing-app .bg-\[\#f8faff\],
+html.dark .landing-app .bg-\[\#f6f8fc\],
+html.dark .landing-app .bg-\[\#eef5ff\],
+html.dark .landing-app .bg-\[\#f9fbfe\] {
+  background: #131e2e !important;
+}
+html.dark .landing-app .text-\[\#173252\],
+html.dark .landing-app .text-\[\#142b4b\],
+html.dark .landing-app .text-\[\#18365e\] {
+  color: #f0f4fa !important;
+}
+html.dark .landing-app .text-\[\#5a7190\],
+html.dark .landing-app .text-\[\#8aa0ba\],
+html.dark .landing-app .text-\[\#63758e\] {
+  color: #8fa3bb !important;
+}
+html.dark .landing-app .text-\[\#1e5cb5\] {
+  color: #7eb0ff !important;
+}

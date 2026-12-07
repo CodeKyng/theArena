@@ -121,7 +121,7 @@ export default function PersonalizationPage() {
                       key={item}
                       type="button"
                       className="tag"
-                      style={{ cursor: 'pointer', background: '#eef5ff' }}
+                      style={{ cursor: 'pointer', background: 'var(--surface-active, #eef5ff)' }}
                       onClick={() => toggleInterest(item)}
                       title={`Remove ${item}`}
                     >

@@ -14,13 +14,13 @@ const ITEMS = [
     icon: CheckCircle2,
     title: 'Proof of Work verified',
     body: 'Soren · +120 XP · +40 CP · Forge Masters',
-    tone: 'bg-[#eef5ff] text-[#1e5cb5]',
+    tone: 'activity-tone',
   },
   {
     icon: Trophy,
     title: 'Ascendancy rank up',
     body: 'Alex · Spartan → Vanguard',
-    tone: 'bg-[#eef5ff] text-[#1e5cb5]',
+    tone: 'activity-tone',
   },
   {
     icon: MessageSquare,
@@ -32,7 +32,7 @@ const ITEMS = [
     icon: Rocket,
     title: 'New mission live',
     body: 'Artisans · Light-mode infographic system',
-    tone: 'bg-[#eef5ff] text-[#1e5cb5]',
+    tone: 'activity-tone',
   },
 ]
 
