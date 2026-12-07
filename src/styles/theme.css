@@ -2423,3 +2423,44 @@ html.dark .faq-item[data-state='open']{
 }
 .landing-app:has(.omega-landing) .topbar,
 .landing-app:has(.omega-landing) .topbar-landing{display:none}
+
+/* Onboarding checklist cards */
+.onboard-step-card{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  padding:11px 12px;
+  background:#fff;
+  border:1px solid #d7e2f1;
+  border-radius:10px;
+}
+.onboard-step-card-stack{
+  flex-direction:column;
+  align-items:stretch;
+  justify-content:flex-start;
+}
+.onboard-step-row{
+  display:flex;
+  align-items:center;
+  gap:9px;
+}
+.onboard-step-title{
+  font-size:13px;
+  font-weight:600;
+  color:#0f172a;
+}
+.onboard-step-copy{
+  font-size:12px;
+  color:#64748b;
+  line-height:1.45;
+}
+.onboard-icon-done{ color:#166534; flex-shrink:0; }
+.onboard-icon-todo{ color:#94a3b8; flex-shrink:0; }
+.dashboard-panel-accent{
+  border-left:4px solid #1e5cb5;
+  background:linear-gradient(135deg,#f4f8ff,#fff 55%);
+}
+.section-kicker-accent{ color:#1e5cb5; }
+
+b.onboard-step-title, .onboard-step-title { display:block; font-size:13.5px; font-weight:600; color:#0f172a; }

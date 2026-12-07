@@ -155,13 +155,12 @@ export default function HomePage() {
 
         {showOnboarding && currentMember && (
           <section
-            className="dashboard-panel"
-            style={{ borderLeft: '4px solid #1e5cb5', background: '#f8fbff' }}
+            className="dashboard-panel dashboard-panel-accent"
             aria-label="New Spartan Onboarding Checklist"
           >
             <div className="panel-title">
               <div>
-                <span className="section-kicker" style={{ color: '#1e5cb5' }}>
+                <span className="section-kicker section-kicker-accent">
                   GETTING STARTED
                 </span>
                 <h2>Your First Steps</h2>
@@ -173,16 +172,16 @@ export default function HomePage() {
 
             <div className="arena-grid-2" style={{ alignItems: 'start' }}>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10, padding: 11, background: '#fff', border: '1px solid #d7e2f1', borderRadius: 8 }}>
+                <div className="onboard-step-card">
                   <div style={{ display: 'flex', alignItems: 'center', gap: 9 }}>
                     {currentMember.onboardingChecklist.orientationCompleted && currentMember.onboardingChecklist.rulesChecked ? (
-                      <CheckCircle2 size={18} color="#166534" />
+                      <CheckCircle2 size={18} className="onboard-icon-done" />
                     ) : (
-                      <Circle size={18} color="#70829a" />
+                      <Circle size={18} className="onboard-icon-todo" />
                     )}
                     <div>
-                      <b style={{ fontSize: 13.5 }}>1. Orientation &amp; Rules Check</b>
-                      <div style={{ fontSize: 12, color: '#52647d' }}>
+                      <b className="onboard-step-title">1. Orientation &amp; Rules Check</b>
+                      <div className="onboard-step-copy">
                         Proof of Work &amp; fair play (+{state.config.systemXpValues.orientationOnce} XP once)
                       </div>
                     </div>
@@ -203,14 +202,14 @@ export default function HomePage() {
                   </button>
                 </div>
 
-                <div style={{ padding: 12, background: '#fff', border: '1px solid #d7e2f1', borderRadius: 8 }}>
+                <div className="onboard-step-card onboard-step-card-stack">
                   <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
                     {currentMember.onboardingChecklist.housesSelected ? (
-                      <CheckCircle2 size={18} color="#166534" />
+                      <CheckCircle2 size={18} className="onboard-icon-done" />
                     ) : (
-                      <Circle size={18} color="#70829a" />
+                      <Circle size={18} className="onboard-icon-todo" />
                     )}
-                    <b style={{ fontSize: 13.5 }}>2. Choose Your Houses (0 XP)</b>
+                    <b className="onboard-step-title">2. Choose Your Houses (0 XP)</b>
                   </div>
                   <div className="form-grid" style={{ gap: 10 }}>
                     <label>
@@ -265,46 +264,46 @@ export default function HomePage() {
               </div>
 
               <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10, padding: 11, background: '#fff', border: '1px solid #d7e2f1', borderRadius: 8 }}>
+                <div className="onboard-step-card">
                   <div style={{ display: 'flex', alignItems: 'center', gap: 9 }}>
                     {currentMember.onboardingChecklist.profileGuided ? (
-                      <CheckCircle2 size={18} color="#166534" />
+                      <CheckCircle2 size={18} className="onboard-icon-done" />
                     ) : (
-                      <Circle size={18} color="#70829a" />
+                      <Circle size={18} className="onboard-icon-todo" />
                     )}
                     <div>
-                      <b style={{ fontSize: 13.5 }}>3. Complete Your Profile</b>
-                      <div style={{ fontSize: 12, color: '#52647d' }}>Add your headline, bio, skills, and links</div>
+                      <b className="onboard-step-title">3. Complete Your Profile</b>
+                      <div className="onboard-step-copy">Add your headline, bio, skills, and links</div>
                     </div>
                   </div>
                   <Link className="button button-quiet button-small" to="/profile">Complete Profile</Link>
                 </div>
 
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10, padding: 11, background: '#fff', border: '1px solid #d7e2f1', borderRadius: 8 }}>
+                <div className="onboard-step-card">
                   <div style={{ display: 'flex', alignItems: 'center', gap: 9 }}>
                     {currentMember.onboardingChecklist.academyStarted ? (
-                      <CheckCircle2 size={18} color="#166534" />
+                      <CheckCircle2 size={18} className="onboard-icon-done" />
                     ) : (
-                      <Circle size={18} color="#70829a" />
+                      <Circle size={18} className="onboard-icon-todo" />
                     )}
                     <div>
-                      <b style={{ fontSize: 13.5 }}>4. Start in the Academy</b>
-                      <div style={{ fontSize: 12, color: '#52647d' }}>Pass your first lesson (+5 XP, +1 CP)</div>
+                      <b className="onboard-step-title">4. Start in the Academy</b>
+                      <div className="onboard-step-copy">Pass your first lesson (+5 XP, +1 CP)</div>
                     </div>
                   </div>
                   <Link className="button button-quiet button-small" to="/academy">Open Academy</Link>
                 </div>
 
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10, padding: 11, background: '#fff', border: '1px solid #d7e2f1', borderRadius: 8 }}>
+                <div className="onboard-step-card">
                   <div style={{ display: 'flex', alignItems: 'center', gap: 9 }}>
                     {currentMember.onboardingChecklist.introMissionJoined ? (
-                      <CheckCircle2 size={18} color="#166534" />
+                      <CheckCircle2 size={18} className="onboard-icon-done" />
                     ) : (
-                      <Circle size={18} color="#70829a" />
+                      <Circle size={18} className="onboard-icon-todo" />
                     )}
                     <div>
-                      <b style={{ fontSize: 13.5 }}>5. Join the Intro Mission</b>
-                      <div style={{ fontSize: 12, color: '#52647d' }}>Submit your first House Case Study (+60 XP)</div>
+                      <b className="onboard-step-title">5. Join the Intro Mission</b>
+                      <div className="onboard-step-copy">Submit your first House Case Study (+60 XP)</div>
                     </div>
                   </div>
                   <Link className="button button-quiet button-small" to="/missions/mis-intro">Open Intro</Link>
@@ -404,7 +403,7 @@ export default function HomePage() {
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
                 {recentContribs.length === 0 ? (
-                  <div style={{ fontSize: 13, color: '#52647d' }}>No public contributions to display yet.</div>
+                  <div style={{ fontSize: 13,  }}>No public contributions to display yet.</div>
                 ) : (
                   recentContribs.map((cr) => {
                     const author = state.members.find((m) => m.id === cr.memberId)
@@ -416,7 +415,7 @@ export default function HomePage() {
                             <b>{author?.displayName ?? 'Spartan'}</b> · {cr.title}{' '}
                             <span className="tag">House {getHouseName(cr.houseId, state.houses)}</span>
                           </div>
-                          <div style={{ fontSize: 12, color: '#52647d' }}>{cr.deliverableSummary}</div>
+                          <div className="onboard-step-copy">{cr.deliverableSummary}</div>
                         </div>
                       </div>
                     )
@@ -441,7 +440,7 @@ export default function HomePage() {
                     style={{ padding: '9px 11px', border: '1px solid #e3ebf5', borderRadius: 8, display: 'block' }}
                   >
                     <div style={{ fontSize: 13.5, fontWeight: 700, color: '#080d16' }}>{disc.title}</div>
-                    <div style={{ fontSize: 12, color: '#52647d', marginTop: 2 }}>
+                    <div style={{ fontSize: 12, , marginTop: 2 }}>
                       #{disc.topicTag} · {disc.replies.length} {disc.replies.length === 1 ? 'reply' : 'replies'}
                     </div>
                   </Link>
@@ -460,7 +459,7 @@ export default function HomePage() {
                 <Link className="text-link" to="/notifications">View all <ArrowRight size={14} /></Link>
               </div>
               {personalNotifications.length === 0 ? (
-                <div style={{ fontSize: 13, color: '#52647d' }}>
+                <div style={{ fontSize: 13,  }}>
                   No personal alerts right now. <Link className="text-link" to="/missions">Browse missions</Link>.
                 </div>
               ) : (
@@ -497,7 +496,7 @@ export default function HomePage() {
                 <Link className="text-link" to="/notifications">All updates <ArrowRight size={14} /></Link>
               </div>
               {communityAnnouncements.length === 0 ? (
-                <div style={{ fontSize: 13, color: '#52647d' }}>
+                <div style={{ fontSize: 13,  }}>
                   No community announcements right now.
                 </div>
               ) : (
@@ -550,7 +549,7 @@ export default function HomePage() {
                     <Calendar size={15} color="#1e5cb5" />
                     <div style={{ minWidth: 0 }}>
                       <div style={{ fontSize: 13, fontWeight: 700, color: '#080d16' }}>{ev.title}</div>
-                      <div style={{ fontSize: 11.5, color: '#52647d' }}>
+                      <div style={{ fontSize: 11.5,  }}>
                         {ev.kind} · {new Date(ev.startsAt).toLocaleDateString()}
                       </div>
                     </div>
@@ -572,7 +571,7 @@ export default function HomePage() {
                     <BookOpen size={15} color="#1e5cb5" />
                     <div style={{ minWidth: 0 }}>
                       <div style={{ fontSize: 13, fontWeight: 700, color: '#080d16' }}>{p.title}</div>
-                      <div style={{ fontSize: 11.5, color: '#52647d' }}>{p.modules.length} module(s) · {p.track}</div>
+                      <div style={{ fontSize: 11.5,  }}>{p.modules.length} module(s) · {p.track}</div>
                     </div>
                   </Link>
                 ))}

@@ -590,3 +590,488 @@ html.dark .faq-section .faq-item {
 html.dark .faq-section .faq-item[data-state='open'] {
   background: linear-gradient(180deg, rgba(91,157,255,.08), transparent 75%) !important;
 }
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   Arena Dashboard / workspace dark mode polish
+   Layered navy surfaces, clearer hierarchy, soft blue accents, readable type
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+html.dark {
+  --dash-bg: #070d18;
+  --dash-bg-elevated: #0c1422;
+  --dash-surface: #111a2a;
+  --dash-surface-2: #152033;
+  --dash-surface-hover: #1a2740;
+  --dash-border: #243447;
+  --dash-border-strong: #334e6f;
+  --dash-text: #eef3fa;
+  --dash-text-muted: #93a6bd;
+  --dash-text-soft: #6f849c;
+  --dash-accent: #5b9dff;
+  --dash-accent-strong: #7eb0ff;
+  --dash-accent-dim: rgba(91, 157, 255, 0.14);
+  --dash-glow: rgba(30, 92, 181, 0.18);
+}
+
+/* Shell */
+html.dark .app:not(.landing-app) {
+  background:
+    radial-gradient(ellipse 80% 50% at 10% -10%, rgba(30, 92, 181, 0.12), transparent 50%),
+    radial-gradient(ellipse 60% 40% at 100% 0%, rgba(91, 157, 255, 0.06), transparent 45%),
+    var(--dash-bg) !important;
+  color: var(--dash-text) !important;
+}
+html.dark .main-column {
+  background: transparent !important;
+  color: var(--dash-text) !important;
+}
+html.dark .page-main {
+  background: transparent !important;
+  color: var(--dash-text) !important;
+}
+html.dark .inner-page {
+  color: var(--dash-text);
+}
+
+/* Sidebar: richer, clearer active states */
+html.dark .sidebar {
+  background:
+    linear-gradient(180deg, #0a1220 0%, #070e18 100%) !important;
+  border-color: #1a283c !important;
+  box-shadow: 4px 0 32px rgba(0, 0, 0, 0.35);
+}
+html.dark .sidebar-link {
+  color: #9aadc4 !important;
+}
+html.dark .sidebar-link svg {
+  color: #6f849c !important;
+}
+html.dark .sidebar-link:hover {
+  background: rgba(91, 157, 255, 0.08) !important;
+  color: #f2f6fc !important;
+}
+html.dark .sidebar-link:hover svg {
+  color: var(--dash-accent) !important;
+}
+html.dark .sidebar-link.active {
+  background: linear-gradient(90deg, rgba(42, 111, 209, 0.28), rgba(42, 111, 209, 0.08)) !important;
+  color: #eef5ff !important;
+  box-shadow: inset 3px 0 0 #3d8aef !important;
+}
+html.dark .sidebar-link.active svg {
+  color: #8ec0ff !important;
+}
+html.dark .side-label {
+  color: #6a7f97 !important;
+}
+html.dark .xp-card {
+  background: linear-gradient(145deg, #152033, #0f1826) !important;
+  border-color: #2a3d58 !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3) !important;
+}
+html.dark .xp-heading,
+html.dark .xp-heading > b {
+  color: #a9bbd0 !important;
+}
+html.dark .xp-bar,
+html.dark .progress-track {
+  background: #1a2740 !important;
+}
+html.dark .workspace-switch {
+  background: #121c2c !important;
+  border-color: #2a3d58 !important;
+}
+html.dark .workspace-copy b {
+  color: #eef3fa !important;
+}
+html.dark .workspace-copy small {
+  color: #8fa3bb !important;
+}
+
+/* Topbar */
+html.dark .topbar {
+  background: rgba(7, 13, 24, 0.88) !important;
+  border-color: #1e2c40 !important;
+  backdrop-filter: blur(16px) saturate(1.2);
+  box-shadow: 0 1px 0 rgba(91, 157, 255, 0.06);
+}
+html.dark .global-search,
+html.dark .discovery-search {
+  background: var(--dash-surface) !important;
+  border-color: var(--dash-border) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+html.dark .global-search:focus-within,
+html.dark .discovery-search:focus-within {
+  border-color: #3d6aa8 !important;
+  box-shadow: 0 0 0 3px rgba(91, 157, 255, 0.15);
+}
+html.dark .icon-button {
+  color: #a9bbd0 !important;
+  border-color: transparent;
+}
+html.dark .icon-button:hover {
+  background: var(--dash-surface-hover) !important;
+  color: #fff !important;
+}
+
+/* Page header */
+html.dark .page-intro h1,
+html.dark .inner-page h1,
+html.dark .page-header h1 {
+  color: var(--dash-text) !important;
+  letter-spacing: -0.03em;
+}
+html.dark .page-intro p,
+html.dark .page-header p {
+  color: var(--dash-text-muted) !important;
+}
+html.dark .section-kicker,
+html.dark .panel-title .section-kicker {
+  color: var(--dash-accent) !important;
+  letter-spacing: 0.12em;
+}
+html.dark .section-kicker-accent {
+  color: var(--dash-accent-strong) !important;
+}
+
+/* Metric strip / stats */
+html.dark .stats-row .stat-card,
+html.dark .dashboard-metrics-strip .stat-card,
+html.dark .stat-card {
+  background:
+    linear-gradient(165deg, rgba(91, 157, 255, 0.07), transparent 42%),
+    var(--dash-surface) !important;
+  border: 1px solid var(--dash-border) !important;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.04) inset,
+    0 10px 28px rgba(0, 0, 0, 0.28) !important;
+  border-radius: 12px !important;
+}
+html.dark .stat-card:hover {
+  border-color: var(--dash-border-strong) !important;
+  background:
+    linear-gradient(165deg, rgba(91, 157, 255, 0.12), transparent 45%),
+    var(--dash-surface-2) !important;
+}
+html.dark .stat-top {
+  color: var(--dash-text-muted) !important;
+}
+html.dark .stat-top > span {
+  color: var(--dash-accent) !important;
+}
+html.dark .stat-card > strong {
+  color: #f5f8fc !important;
+}
+html.dark .stat-card > small {
+  color: var(--dash-text-soft) !important;
+}
+html.dark .stat-card > small i {
+  background: var(--dash-accent) !important;
+  box-shadow: 0 0 8px rgba(91, 157, 255, 0.5);
+}
+
+/* Panels */
+html.dark .dashboard-panel,
+html.dark .listing-card,
+html.dark .feed-card,
+html.dark .topic-panel,
+html.dark .form-panel,
+html.dark .rail-card,
+html.dark .organization-card {
+  background: var(--dash-surface) !important;
+  border: 1px solid var(--dash-border) !important;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.035) inset,
+    0 12px 32px rgba(0, 0, 0, 0.28) !important;
+  border-radius: 12px !important;
+  color: var(--dash-text) !important;
+}
+html.dark .dashboard-panel-accent {
+  background:
+    linear-gradient(135deg, rgba(30, 92, 181, 0.16), transparent 55%),
+    var(--dash-surface-2) !important;
+  border-color: #2f4d73 !important;
+  border-left: 4px solid #3d8aef !important;
+  box-shadow:
+    0 0 0 1px rgba(61, 138, 239, 0.08),
+    0 14px 36px rgba(0, 0, 0, 0.3) !important;
+}
+html.dark .panel-title h2,
+html.dark .dashboard-panel h2,
+html.dark .listing-card h3 {
+  color: #f5f8fc !important;
+}
+html.dark .panel-title > a,
+html.dark .text-link {
+  color: var(--dash-accent-strong) !important;
+}
+html.dark .text-link:hover {
+  color: #a8cfff !important;
+}
+html.dark .listing-card > p,
+html.dark .compact-listing small,
+html.dark .dashboard-panel p {
+  color: var(--dash-text-muted) !important;
+}
+
+/* Compact rows */
+html.dark .compact-listing {
+  border-top-color: #1e2c40 !important;
+}
+html.dark .compact-listing b {
+  color: #eef3fa !important;
+}
+html.dark .compact-listing > button {
+  border-color: var(--dash-border) !important;
+  color: #a9bbd0 !important;
+  background: transparent !important;
+}
+html.dark .compact-listing > button:hover {
+  background: var(--dash-surface-hover) !important;
+  color: #fff !important;
+  border-color: var(--dash-border-strong) !important;
+}
+
+/* Tags & kinds */
+html.dark .tag {
+  border-color: #2f425c !important;
+  background: rgba(18, 26, 40, 0.8) !important;
+  color: #a9bbd0 !important;
+}
+html.dark .listing-kind {
+  background: #1a2740 !important;
+  color: #a9bbd0 !important;
+}
+html.dark .kind-featured {
+  background: rgba(42, 111, 209, 0.22) !important;
+  color: #9ec5ff !important;
+}
+html.dark .kind-success {
+  background: rgba(34, 140, 90, 0.2) !important;
+  color: #7ddea8 !important;
+}
+html.dark .kind-amber {
+  background: rgba(91, 157, 255, 0.18) !important;
+  color: #9ec5ff !important;
+}
+
+/* Avatars / org marks */
+html.dark .avatar,
+html.dark .avatar-small {
+  background: linear-gradient(145deg, #1e5cb5, #2a6fd1) !important;
+  color: #fff !important;
+  border: 1px solid rgba(126, 176, 255, 0.25);
+}
+html.dark .org-mark {
+  background: #1a2740 !important;
+  color: var(--dash-accent) !important;
+  border: 1px solid #2a3d58;
+}
+html.dark .org-mark.blue {
+  background: rgba(42, 111, 209, 0.2) !important;
+  color: #8ec0ff !important;
+}
+html.dark .org-mark.red {
+  background: rgba(91, 157, 255, 0.16) !important;
+  color: #9ec5ff !important;
+}
+
+/* Checklist / onboarding rows */
+html.dark .onboarding-row,
+html.dark .checklist-row,
+html.dark .dashboard-panel-accent .arena-grid-2 > div {
+  color: var(--dash-text);
+}
+html.dark .dashboard-panel-accent li,
+html.dark .dashboard-panel-accent p,
+html.dark .dashboard-panel-accent small {
+  color: var(--dash-text-muted) !important;
+}
+
+/* Buttons already set — refine focus */
+html.dark .button-quiet {
+  background: rgba(18, 26, 40, 0.9) !important;
+  border-color: #334863 !important;
+  color: #dce6f4 !important;
+}
+html.dark .button-quiet:hover {
+  background: var(--dash-surface-hover) !important;
+  border-color: #4a6a94 !important;
+  color: #fff !important;
+}
+html.dark .button-bright {
+  background: linear-gradient(180deg, #3a7fe0, #2a6fd1) !important;
+  border-color: #2a6fd1 !important;
+  box-shadow: 0 6px 18px rgba(42, 111, 209, 0.35) !important;
+}
+html.dark .button-bright:hover {
+  background: linear-gradient(180deg, #4a8ff0, #1f5bb3) !important;
+  box-shadow: 0 8px 22px rgba(42, 111, 209, 0.45) !important;
+}
+
+/* Forms on dashboard */
+html.dark select,
+html.dark input,
+html.dark textarea {
+  background: #0e1624 !important;
+  border-color: var(--dash-border) !important;
+  color: var(--dash-text) !important;
+}
+html.dark select:focus,
+html.dark input:focus,
+html.dark textarea:focus {
+  border-color: #3d6aa8 !important;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(91, 157, 255, 0.18) !important;
+}
+html.dark label {
+  color: var(--dash-text-muted) !important;
+}
+
+/* Demo persona bar */
+html.dark .demo-persona-bar,
+html.dark .demo-persona-bar-workspace {
+  background: rgba(12, 20, 34, 0.95) !important;
+  border-color: #1e2c40 !important;
+  color: var(--dash-text-muted) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+html.dark .demo-persona-select {
+  background: var(--dash-surface) !important;
+  border-color: var(--dash-border) !important;
+  color: var(--dash-text) !important;
+}
+html.dark .demo-persona-label,
+html.dark .demo-persona-helper {
+  color: var(--dash-text-soft) !important;
+}
+
+/* Empty / helper */
+html.dark .empty-state {
+  border-color: #2a3a52 !important;
+  background: rgba(17, 26, 42, 0.5) !important;
+}
+html.dark .empty-state h3 {
+  color: #f2f6fc !important;
+}
+html.dark .empty-state p {
+  color: var(--dash-text-muted) !important;
+}
+
+/* Quick actions strip */
+html.dark .dashboard-quick-actions .button {
+  min-height: 40px;
+}
+html.dark .dashboard-quick-actions .button-quiet {
+  background: #0e1624 !important;
+}
+
+/* Tables / rank rows if present */
+html.dark .rank-row,
+html.dark .discussion-row,
+html.dark .resource-row,
+html.dark .application-row {
+  border-color: #1e2c40 !important;
+  color: var(--dash-text) !important;
+}
+html.dark .rank-row:hover,
+html.dark .discussion-row:hover {
+  background: rgba(91, 157, 255, 0.06) !important;
+}
+
+/* Scrollbar polish for workspace */
+html.dark .sidebar,
+html.dark .page-main,
+html.dark .main-column {
+  scrollbar-color: #2a3d58 transparent;
+}
+html.dark .sidebar::-webkit-scrollbar-thumb,
+html.dark .page-main::-webkit-scrollbar-thumb {
+  background: #2a3d58;
+  border-radius: 8px;
+}
+
+/* Listing hover lift */
+html.dark .listing-card:hover,
+html.dark .dashboard-panel:hover {
+  border-color: #35506f !important;
+}
+html.dark .dashboard-panel:hover {
+  /* subtle only — avoid heavy shift on large panels */
+  border-color: #2f4664 !important;
+}
+html.dark .dashboard-panel-accent:hover {
+  border-left-color: #5b9dff !important;
+}
+
+/* Notification dots */
+html.dark .nav-count {
+  background: #2a6fd1 !important;
+  color: #fff !important;
+  box-shadow: 0 0 10px rgba(42, 111, 209, 0.45);
+}
+
+/* Light-mode accent panel (so class works in both themes) */
+.dashboard-panel-accent {
+  border-left: 4px solid #1e5cb5;
+  background: linear-gradient(135deg, #f4f8ff, #fff 55%);
+}
+.section-kicker-accent {
+  color: #1e5cb5;
+}
+
+/* Onboarding cards dark */
+html.dark .onboard-step-card {
+  background: #0e1624 !important;
+  border-color: #2a3d58 !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+html.dark .onboard-step-title {
+  color: #eef3fa !important;
+}
+html.dark .onboard-step-copy {
+  color: #93a6bd !important;
+}
+html.dark .onboard-icon-done {
+  color: #5b9dff !important;
+}
+html.dark .onboard-icon-todo {
+  color: #5a7088 !important;
+}
+html.dark .dashboard-panel-accent {
+  border-left: 4px solid #3d8aef !important;
+  background:
+    linear-gradient(135deg, rgba(30, 92, 181, 0.16), transparent 55%),
+    #152033 !important;
+}
+html.dark .section-kicker-accent {
+  color: #7eb0ff !important;
+}
+
+/* Catch residual light inline surfaces inside dashboard panels */
+html.dark .dashboard-panel [style*="background: rgb(255"],
+html.dark .dashboard-panel [style*="background:#fff"],
+html.dark .dashboard-panel [style*="background: #fff"],
+html.dark .dashboard-panel [style*="background: white"] {
+  background: #0e1624 !important;
+  border-color: #2a3d58 !important;
+  color: #eef3fa !important;
+}
+html.dark .dashboard-panel [style*="color: #080d16"],
+html.dark .dashboard-panel [style*="color:#080d16"],
+html.dark .dashboard-panel [style*="color: #0f172a"] {
+  color: #eef3fa !important;
+}
+html.dark .dashboard-panel [style*="color: #52647d"],
+html.dark .dashboard-panel [style*="color:#52647d"],
+html.dark .dashboard-panel [style*="color: #64748b"] {
+  color: #93a6bd !important;
+}
+html.dark .dashboard-panel [style*="border: 1px solid #d7e2f1"],
+html.dark .dashboard-panel [style*="border:1px solid #d7e2f1"] {
+  border-color: #2a3d58 !important;
+}
+
+html.dark b.onboard-step-title,
+html.dark .onboard-step-title { color:#eef3fa !important; }
