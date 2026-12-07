@@ -1417,3 +1417,119 @@ html.dark .stat-tile .landing-ink,
 html.dark .stat-tile [class*='text-3xl'] {
   color: #f5f8fc !important;
 }
+
+/* ── Leaderboards dark mode ─────────────────────────────────────────────── */
+html.dark .leaderboard-hero {
+  background:
+    radial-gradient(ellipse 70% 80% at 100% 0%, rgba(91, 157, 255, 0.22), transparent 55%),
+    linear-gradient(115deg, #0a1628 0%, #122a4a 50%, #1a3d6e 100%) !important;
+  border: 1px solid #243347;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+html.dark .leaderboard-hero .section-kicker {
+  color: #8ec0ff !important;
+}
+html.dark .leaderboard-hero h2 {
+  color: #f5f8fc !important;
+}
+html.dark .leaderboard-hero p {
+  color: #a9bbd0 !important;
+}
+html.dark .leaderboard-hero .button-quiet {
+  background: rgba(15, 24, 38, 0.55) !important;
+  border-color: rgba(126, 176, 255, 0.28) !important;
+  color: #dce6f4 !important;
+}
+html.dark .leaderboard-hero .button-quiet:hover {
+  background: rgba(26, 39, 64, 0.9) !important;
+  color: #fff !important;
+}
+html.dark .leaderboard-hero .button-bright {
+  background: linear-gradient(180deg, #3d84e8, #2a6fd1) !important;
+  border-color: transparent !important;
+  color: #fff !important;
+  box-shadow: 0 8px 22px rgba(42, 111, 209, 0.4) !important;
+}
+
+html.dark .podium-person {
+  background: rgba(15, 24, 38, 0.45) !important;
+  border-color: rgba(126, 176, 255, 0.22) !important;
+  color: #f0f4fa !important;
+}
+html.dark .podium-first {
+  background: rgba(42, 111, 209, 0.22) !important;
+}
+html.dark .podium-person > span {
+  background: #1a2740 !important;
+  border-color: #7eb0ff !important;
+  color: #9ec5ff !important;
+}
+html.dark .podium-person > b {
+  color: #f5f8fc !important;
+}
+html.dark .podium-person > small {
+  color: #a9bbd0 !important;
+}
+html.dark .podium-person > i {
+  color: #8ec0ff !important;
+}
+
+html.dark .leaderboard-tabs {
+  background: var(--dash-card, #0f1826) !important;
+  border: 1px solid var(--dash-line, #243347) !important;
+}
+html.dark .leaderboard-house-filters .button-quiet {
+  background: #0c1420 !important;
+}
+
+html.dark .rank-list {
+  background: var(--dash-card, #0f1826) !important;
+  border-color: var(--dash-line, #243347) !important;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.3) !important;
+}
+html.dark .rank-empty {
+  color: var(--dash-mute, #8fa3bb) !important;
+}
+html.dark .rank-row {
+  border-bottom-color: #1a273a !important;
+  background: transparent !important;
+}
+html.dark .rank-row:hover {
+  background: rgba(91, 157, 255, 0.06) !important;
+}
+html.dark .rank-you {
+  background: linear-gradient(90deg, rgba(42, 111, 209, 0.18), rgba(42, 111, 209, 0.04)) !important;
+  box-shadow: inset 3px 0 0 #4d8fef !important;
+}
+html.dark .rank-number {
+  color: #8fa3bb !important;
+}
+html.dark .rank-person > b {
+  color: #f0f4fa !important;
+}
+html.dark .rank-person > small {
+  color: #8fa3bb !important;
+}
+html.dark .rank-person > small svg {
+  color: #5b9dff !important;
+}
+html.dark .rank-meter {
+  background: #1a2740 !important;
+}
+html.dark .rank-meter i {
+  background: linear-gradient(90deg, #1e5cb5, #5b9dff) !important;
+}
+html.dark .rank-score {
+  color: #8ec0ff !important;
+}
+html.dark .rank-you-tag {
+  background: rgba(42, 111, 209, 0.25) !important;
+  color: #a8cfff !important;
+  border-color: rgba(91, 157, 255, 0.3) !important;
+}
+html.dark .rank-row .avatar-small,
+html.dark .rank-avatar {
+  background: linear-gradient(145deg, #1e5cb5, #3a7fe0) !important;
+  color: #fff !important;
+  border: 1px solid rgba(126, 176, 255, 0.25);
+}

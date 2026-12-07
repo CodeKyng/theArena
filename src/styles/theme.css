@@ -2516,3 +2516,298 @@ b.onboard-step-title, .onboard-step-title { display:block; font-size:13.5px; fon
   color:#52647d;
 }
 .dash-icon-blue { color: #1e5cb5; flex-shrink: 0; }
+
+/* ── Leaderboards: layout, padding, hierarchy ───────────────────────────── */
+.leaderboard-experience{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+.leaderboard-hero{
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(220px,0.85fr);
+  align-items:stretch;
+  gap:20px 28px;
+  min-height:0;
+  padding:28px 30px;
+  border-radius:16px;
+  background:
+    radial-gradient(ellipse 70% 80% at 100% 0%, rgba(126,176,255,0.22), transparent 55%),
+    linear-gradient(115deg,#102d59 0%,#1d5a9e 55%,#1e5cb5 100%);
+  color:#fff;
+  overflow:hidden;
+}
+.leaderboard-hero-copy{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:0;
+  min-width:0;
+  padding:4px 0;
+}
+.leaderboard-hero .section-kicker{
+  color:#b8d0f0 !important;
+  margin-bottom:10px;
+}
+.leaderboard-hero h2{
+  font:700 clamp(24px,3vw,34px)/1.15 Manrope,sans-serif;
+  letter-spacing:-0.03em;
+  margin:0 0 10px;
+  color:#fff;
+}
+.leaderboard-hero p{
+  font-size:13.5px;
+  line-height:1.55;
+  color:#d4e2f4;
+  margin:0;
+  max-width:46ch;
+}
+.leaderboard-period-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:18px;
+}
+.leaderboard-hero .button-quiet{
+  background:rgba(255,255,255,0.1) !important;
+  border-color:rgba(255,255,255,0.28) !important;
+  color:#e8f0fa !important;
+}
+.leaderboard-hero .button-bright{
+  background:#fff !important;
+  border-color:#fff !important;
+  color:#1a4a7a !important;
+  box-shadow:0 6px 18px rgba(0,0,0,0.15) !important;
+}
+
+.podium{
+  height:auto;
+  min-height:180px;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  gap:10px;
+  padding:12px 8px 0;
+}
+.podium-person{
+  width:min(100px,28%);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:12px 8px 14px;
+  border:1px solid rgba(255,255,255,0.28);
+  border-bottom:0;
+  border-radius:12px 12px 0 0;
+  background:rgba(255,255,255,0.1);
+  color:#fff;
+  text-align:center;
+}
+.podium-person>span{
+  width:40px;
+  height:40px;
+  display:grid;
+  place-items:center;
+  border:2px solid rgba(255,255,255,0.75);
+  border-radius:50%;
+  background:#dbe8f8;
+  color:#1d4d83;
+  font-size:12px;
+  font-weight:700;
+}
+.podium-person>b{
+  font:600 12px/1.25 Manrope,sans-serif;
+  margin-top:8px;
+  max-width:100%;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+.podium-person>small{
+  font:500 11px/1.3 "DM Sans",sans-serif;
+  color:#d4e1f1;
+  margin:4px 0 8px;
+}
+.podium-person>i{
+  font:700 14px/1 Manrope,sans-serif;
+  font-style:normal;
+  color:#fff;
+}
+.podium-first{
+  min-height:168px;
+  background:rgba(255,255,255,0.18);
+  order:2;
+}
+.podium-second{
+  min-height:140px;
+  order:1;
+}
+.podium-third{
+  min-height:120px;
+  order:3;
+}
+.podium-first>span{
+  width:46px;
+  height:46px;
+  border-color:#9ec5ff;
+  background:#e8f2ff;
+}
+
+.leaderboard-toolbar{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.leaderboard-tabs{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  padding:6px !important;
+}
+.leaderboard-tabs .arena-tab{
+  min-height:40px;
+  padding:8px 14px;
+  font-size:12.5px;
+  gap:8px;
+  white-space:nowrap;
+}
+.leaderboard-house-filters{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.rank-list{
+  margin-top:0;
+  border:1px solid #d7e2f1;
+  border-radius:14px;
+  background:#fff;
+  overflow:hidden;
+  box-shadow:0 8px 24px rgba(22,55,100,0.05);
+}
+.rank-empty{
+  padding:36px 24px;
+  text-align:center;
+  color:#5a7190;
+  font-size:14px;
+}
+.rank-row{
+  min-height:64px;
+  display:grid;
+  grid-template-columns:48px 40px minmax(0,1.4fr) minmax(80px,1fr) 88px;
+  gap:12px 14px;
+  align-items:center;
+  padding:14px 18px;
+  border-bottom:1px solid #e6ebf3;
+}
+.rank-row:last-child{border-bottom:0}
+.rank-row:hover{background:#f7faff}
+.rank-you{
+  background:linear-gradient(90deg,#eef5ff,#f8fbff);
+  box-shadow:inset 3px 0 0 #2a6fd1;
+}
+.rank-number{
+  font:600 13px/1 "DM Mono",monospace;
+  color:#5a7190;
+  letter-spacing:0.02em;
+}
+.rank-avatar,
+.rank-row .avatar-small{
+  width:36px;
+  height:36px;
+  font-size:12px;
+  flex-shrink:0;
+}
+.rank-person{
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  min-width:0;
+}
+.rank-person>b{
+  font:600 14px/1.3 Manrope,sans-serif;
+  color:#142b4b;
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:6px;
+}
+.rank-you-tag{
+  margin-left:0 !important;
+  font-size:10px !important;
+}
+.rank-person>small{
+  font-size:12px;
+  line-height:1.4;
+  color:#5a7190;
+  display:flex;
+  align-items:center;
+  gap:5px;
+  flex-wrap:wrap;
+}
+.rank-person>small svg{
+  color:#1e5cb5;
+  flex-shrink:0;
+}
+.rank-meter{
+  height:8px;
+  background:#e8eef6;
+  border-radius:999px;
+  overflow:hidden;
+  min-width:0;
+}
+.rank-meter i{
+  display:block;
+  height:100%;
+  background:linear-gradient(90deg,#1e5cb5,#5b9dff);
+  border-radius:999px;
+  min-width:4px;
+}
+.rank-score{
+  font:700 13px/1 "DM Mono",monospace;
+  color:#1a4a7a;
+  text-align:right;
+  white-space:nowrap;
+}
+
+@media (max-width:900px){
+  .leaderboard-hero{
+    grid-template-columns:1fr;
+    padding:24px 22px;
+    gap:18px;
+  }
+  .podium{
+    min-height:150px;
+    padding-top:4px;
+  }
+  .rank-row{
+    grid-template-columns:40px 36px minmax(0,1fr) 72px;
+    gap:10px 12px;
+    padding:12px 14px;
+  }
+  .rank-meter{display:none}
+}
+@media (max-width:560px){
+  .leaderboard-hero{
+    padding:20px 16px;
+  }
+  .leaderboard-hero h2{font-size:22px}
+  .leaderboard-hero p{font-size:13px}
+  .podium-person{width:30%;padding:10px 4px 12px}
+  .podium-person>b{font-size:11px}
+  .podium-person>small{font-size:10px}
+  .podium-person>i{font-size:12px}
+  .rank-row{
+    grid-template-columns:36px 32px minmax(0,1fr);
+    padding:12px;
+  }
+  .rank-score{
+    grid-column:3;
+    text-align:left;
+    margin-top:-4px;
+  }
+  .rank-person>small{font-size:11px}
+  .leaderboard-tabs .arena-tab{
+    font-size:12px;
+    padding:8px 10px;
+  }
+}
