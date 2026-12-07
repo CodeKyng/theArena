@@ -3037,3 +3037,138 @@ b.onboard-step-title, .onboard-step-title { display:block; font-size:13.5px; fon
 }
 .app:not(.landing-app) .not-found-topbar{display:none}
 .app:not(.landing-app) .not-found-main{padding-top:24px;padding-bottom:40px}
+
+/* ── Sidebar brand lockup ───────────────────────────────────────────────── */
+.sidebar-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  padding:4px 4px 18px;
+  margin-bottom:4px;
+  border-bottom:1px solid rgba(255,255,255,0.08);
+}
+.sidebar-brand.brand,
+.sidebar .brand{
+  display:inline-flex;
+  align-items:center;
+  gap:11px;
+  min-width:0;
+  text-decoration:none;
+  color:#f4f7fb;
+}
+.sidebar .brand-mark,
+.brand-size-lg .brand-mark{
+  width:40px;
+  height:40px;
+  border-radius:12px;
+  overflow:hidden;
+  display:inline-grid;
+  place-items:center;
+  background:
+    linear-gradient(145deg, rgba(91,157,255,0.18), rgba(30,92,181,0.08));
+  border:1px solid rgba(126,176,255,0.22);
+  box-shadow:
+    0 1px 0 rgba(255,255,255,0.08) inset,
+    0 8px 18px rgba(0,0,0,0.22);
+  flex-shrink:0;
+}
+.sidebar .brand-logo,
+.brand-size-lg .brand-logo{
+  width:28px;
+  height:28px;
+  object-fit:contain;
+}
+.sidebar .brand-text,
+.brand-size-lg .brand-text{
+  display:inline-flex;
+  align-items:baseline;
+  gap:0;
+  line-height:1;
+  white-space:nowrap;
+  min-width:0;
+}
+.sidebar .brand-text-the,
+.brand-text-the{
+  font:600 13px/1 Manrope,sans-serif;
+  letter-spacing:0.02em;
+  color:#9eb4cf;
+  text-transform:lowercase;
+  margin-right:1px;
+}
+.sidebar .brand-text-arena,
+.brand-text-arena{
+  font:800 20px/1 Manrope,sans-serif;
+  letter-spacing:-0.04em;
+  color:#f5f8fc;
+  background:linear-gradient(180deg,#ffffff 10%,#c5d9f5 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+/* Fallback if clip unsupported */
+@supports not (background-clip:text){
+  .sidebar .brand-text-arena,
+  .brand-text-arena{color:#f5f8fc}
+}
+.sidebar .brand:hover .brand-mark{
+  border-color:rgba(126,176,255,0.4);
+  box-shadow:
+    0 1px 0 rgba(255,255,255,0.1) inset,
+    0 10px 22px rgba(30,92,181,0.25);
+}
+.sidebar .brand:hover .brand-text-the{
+  color:#c5d6ea;
+}
+
+/* Global brand text (non-sidebar) keeps readable dark navy on light pages */
+.brand-text{
+  display:inline-flex;
+  align-items:baseline;
+  white-space:nowrap;
+}
+.brand:not(.sidebar-brand) .brand-text-the{
+  font:700 0.92em/1 Manrope,sans-serif;
+  letter-spacing:-0.02em;
+  color:inherit;
+  opacity:0.72;
+}
+.brand:not(.sidebar-brand) .brand-text-arena{
+  font:800 1em/1 Manrope,sans-serif;
+  letter-spacing:-0.04em;
+  color:inherit;
+  background:none;
+  -webkit-background-clip:unset;
+  background-clip:unset;
+}
+.brand:not(.sidebar-brand) .brand-text-arena{
+  color:inherit;
+}
+.brand .brand-accent,
+.brand-text-arena{
+  /* arena emphasis on light surfaces via primary when no gradient */
+}
+.brand:not(.sidebar-brand){
+  font-family:Manrope,sans-serif;
+  font-weight:800;
+  letter-spacing:-0.04em;
+}
+
+/* Light-mode sidebar still uses navy chrome from App.css — keep logo light mark */
+.sidebar-top .brand-logo-dark{display:none !important}
+.sidebar-top .brand-logo-light{display:block !important}
+.sidebar-top .brand.brand-light .brand-logo-dark{display:none !important}
+.sidebar-top .brand.brand-light .brand-logo-light{display:block !important}
+
+/* Compact top actions next to brand */
+.sidebar-top-actions{
+  display:flex;
+  align-items:center;
+  gap:4px;
+  flex-shrink:0;
+}
+.sidebar-top .sidebar-collapse-btn{
+  width:30px;
+  height:30px;
+  border-radius:8px;
+}

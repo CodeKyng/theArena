@@ -122,7 +122,7 @@ export default function Sidebar({
       )}
       <aside className={`sidebar ${open ? 'sidebar-open' : ''}`} aria-label="Primary Arena navigation">
         <div className="sidebar-top">
-          <Brand to="/dashboard" />
+          <Brand to="/dashboard" size="lg" className="sidebar-brand" variant="light" />
           <div className="sidebar-top-actions">
             <button
               type="button"

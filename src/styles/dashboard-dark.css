@@ -1610,3 +1610,30 @@ html.dark .not-found-topbar .brand,
 html.dark .not-found-topbar .brand span {
   color: #f5f8fc !important;
 }
+
+/* Sidebar brand lockup — dark */
+html.dark .sidebar-top {
+  border-bottom-color: #152033 !important;
+  padding-bottom: 16px !important;
+  margin-bottom: 6px;
+}
+html.dark .sidebar .brand-mark,
+html.dark .brand-size-lg .brand-mark {
+  background: linear-gradient(145deg, rgba(91, 157, 255, 0.2), rgba(15, 24, 38, 0.9)) !important;
+  border-color: rgba(126, 176, 255, 0.28) !important;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.06) inset,
+    0 10px 22px rgba(0, 0, 0, 0.35) !important;
+}
+html.dark .sidebar .brand-text-the {
+  color: #8fa3bb !important;
+}
+html.dark .sidebar .brand-text-arena {
+  background: linear-gradient(180deg, #ffffff 0%, #9ec5ff 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+html.dark .sidebar .brand:hover .brand-text-the {
+  color: #b7c9de !important;
+}

@@ -8,11 +8,13 @@ type BrandProps = {
   /** Force light or dark mark; auto picks based on context classes when omitted */
   variant?: 'auto' | 'dark' | 'light'
   className?: string
+  /** Larger mark + refined wordmark for primary chrome (sidebar) */
+  size?: 'sm' | 'md' | 'lg'
 }
 
 /**
  * The Arena wordmark + monogram logo.
- * - `dark` mark (default logo.png): navy + crimson — for light backgrounds
+ * - `dark` mark (logo.png): navy + crimson — for light backgrounds
  * - `light` mark (logo-light.png): white + crimson — for dark backgrounds (sidebar, dark auth)
  */
 export default function Brand({
@@ -20,10 +22,18 @@ export default function Brand({
   markOnly = false,
   variant = 'auto',
   className = '',
+  size = 'md',
 }: BrandProps) {
-  const classes = ['brand', variant !== 'auto' ? `brand-${variant}` : '', className]
+  const classes = [
+    'brand',
+    size !== 'md' ? `brand-size-${size}` : '',
+    variant !== 'auto' ? `brand-${variant}` : '',
+    className,
+  ]
     .filter(Boolean)
     .join(' ')
+
+  const dim = size === 'lg' ? 36 : size === 'sm' ? 22 : 28
 
   return (
     <Link className={classes} to={to} aria-label="The Arena home">
@@ -32,22 +42,23 @@ export default function Brand({
           className="brand-logo brand-logo-dark"
           src={brand.logo}
           alt=""
-          width={28}
-          height={28}
+          width={dim}
+          height={dim}
           decoding="async"
         />
         <img
           className="brand-logo brand-logo-light"
           src={brand.logoLight}
           alt=""
-          width={28}
-          height={28}
+          width={dim}
+          height={dim}
           decoding="async"
         />
       </span>
       {!markOnly && (
         <span className="brand-text">
-          the<span className="brand-accent">arena</span>
+          <span className="brand-text-the">the</span>
+          <span className="brand-text-arena">Arena</span>
         </span>
       )}
     </Link>
