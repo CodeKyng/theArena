@@ -393,7 +393,7 @@ export default function ExplorePage() {
                       {disc.replies.map((rep) => {
                         const repAuthor = state.members.find((m) => m.id === rep.authorMemberId)
                         return (
-                          <div key={rep.id} style={{ padding: '8px 11px', background: '#f8faff', borderRadius: 7, fontSize: 13 }}>
+                          <div key={rep.id} className="surface-card-soft" style={{ padding: "8px 11px", fontSize: 13 }}>
                             <b>{repAuthor?.displayName ?? 'Spartan'}:</b> {rep.body}
                           </div>
                         )

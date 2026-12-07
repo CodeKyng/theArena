@@ -412,7 +412,7 @@ export default function GlobalModals() {
 
             {quickCreateKind === 'mission' ? (
               <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-                <p style={{ margin: 0, fontSize: 13.5, color: '#52647d' }}>
+                <p style={{ margin: 0, fontSize: 13.5, color: 'var(--dash-mute, #52647d)' }}>
                   Missions use a guided 7-step setup with Spendable XP rewards and review criteria.
                 </p>
                 {can('mission.create') ? (

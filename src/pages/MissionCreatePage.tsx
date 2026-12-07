@@ -378,7 +378,7 @@ export default function MissionCreatePage() {
                           padding: 9,
                           border: '1px solid var(--arena-line)',
                           borderRadius: 7,
-                          background: requiredEvidenceTypes.includes(evKey) ? '#eef5ff' : '#fff',
+                          background: requiredEvidenceTypes.includes(evKey) ? 'var(--surface-active, #eef5ff)' : 'var(--surface-card, #fff)',
                         }}
                       >
                         <input

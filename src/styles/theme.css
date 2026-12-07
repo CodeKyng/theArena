@@ -1,3 +1,14 @@
+/* Theme surface tokens */
+:root, html:not(.dark) {
+  --surface-card: #ffffff;
+  --surface-active: #eef5ff;
+  --arena-line: #dce4ef;
+}
+html.dark {
+  --surface-card: #131e2e;
+  --surface-active: rgba(42, 111, 209, 0.16);
+  --arena-line: #243347;
+}
 
 /* Dashboard theme tokens (light defaults; dark overrides in dark-mode.css) */
 :root, html:not(.dark) {

@@ -80,7 +80,7 @@ export default function OrganisationsPage() {
                   {memberOrganisations.map((org) => {
                     const isActive = activeOrganisation?.id === org.id
                     return (
-                      <div key={org.id} style={{ padding: 13, border: '1px solid var(--arena-line)', borderRadius: 9, background: isActive ? '#eef5ff' : '#fff' }}>
+                      <div key={org.id} style={{ padding: 13, border: '1px solid var(--arena-line)', borderRadius: 9, background: isActive ? 'var(--surface-active, #eef5ff)' : 'var(--surface-card, #fff)' }}>
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
                           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                             <Building2 size={16} color="#1e5cb5" />

@@ -125,7 +125,7 @@ export default function StewardshipPage() {
                           <div style={{ fontSize: 12.5, color: 'var(--arena-muted)', marginBottom: 6 }}>
                             Opened by <b>{opener?.displayName}</b>: {d.reason}
                           </div>
-                          <div style={{ fontSize: 12, background: '#fff', padding: 8, borderRadius: 6, border: '1px solid var(--arena-line)', marginBottom: 8 }}>
+                          <div className="surface-card" style={{ fontSize: 12, padding: 8, marginBottom: 8 }}>
                             <b>Preserved Evidence Snapshot:</b>
                             {d.preservedEvidenceSnapshot.map((ev) => (
                               <div key={ev.id}>• {ev.label}: {ev.value}</div>

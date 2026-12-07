@@ -74,7 +74,7 @@ export default function LandingFooter() {
             </div>
           ))}
         </div>
-        <Separator className="my-8 bg-[#dce4ef]" />
+        <Separator className="my-8 bg-[var(--dash-line,#dce4ef)]" />
         <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-[#7a90ab]">
           <span>© {new Date().getFullYear()} The Arena. Functional prototype.</span>
           <span>Season 2 · Built for builders & learners</span>

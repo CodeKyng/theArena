@@ -689,3 +689,644 @@ html.dark .dash-icon-blue { color: #5b9dff !important; }
 html.dark a.dash-mini-card[style*="display"] {
   background: var(--dash-card-2) !important;
 }
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   FULL APP dark mode — every product surface, docs, auth polish, utilities
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* Global page / shell already covered. Extend to every product experience. */
+
+/* Arena UI primitives */
+html.dark .arena-tabs {
+  background: var(--dash-card) !important;
+  border: 1px solid var(--dash-line) !important;
+  border-radius: 10px;
+  padding: 4px;
+}
+html.dark .arena-tab {
+  color: var(--dash-mute) !important;
+  border-radius: 8px;
+  background: transparent !important;
+}
+html.dark .arena-tab:hover {
+  color: var(--dash-ink) !important;
+  background: rgba(91, 157, 255, 0.08) !important;
+}
+html.dark .arena-tab.active {
+  background: rgba(42, 111, 209, 0.22) !important;
+  color: #e8f1ff !important;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+}
+html.dark .arena-input,
+html.dark .arena-select,
+html.dark .arena-textarea,
+html.dark .filter-select,
+html.dark .filter-search input {
+  background: #0a1220 !important;
+  border: 1px solid var(--dash-line) !important;
+  color: var(--dash-ink) !important;
+  border-radius: 8px;
+}
+html.dark .arena-input:focus,
+html.dark .arena-select:focus,
+html.dark .arena-textarea:focus,
+html.dark .filter-select:focus {
+  border-color: #3d6aa8 !important;
+  box-shadow: 0 0 0 3px rgba(91, 157, 255, 0.2) !important;
+  outline: none !important;
+}
+html.dark .arena-field label {
+  color: var(--dash-mute) !important;
+}
+html.dark .arena-table-wrap {
+  border: 1px solid var(--dash-line) !important;
+  border-radius: 12px;
+  background: var(--dash-card) !important;
+  overflow: hidden;
+}
+html.dark .arena-table {
+  width: 100%;
+  color: var(--dash-ink);
+}
+html.dark .arena-table th {
+  background: var(--dash-card-2) !important;
+  color: var(--dash-mute) !important;
+  border-bottom: 1px solid var(--dash-line) !important;
+}
+html.dark .arena-table td {
+  border-bottom: 1px solid #1a273a !important;
+  color: var(--dash-ink-2) !important;
+}
+html.dark .arena-table tr:hover td {
+  background: rgba(91, 157, 255, 0.05) !important;
+}
+
+/* Notices */
+html.dark .arena-notice,
+html.dark .arena-notice-info {
+  background: rgba(42, 111, 209, 0.12) !important;
+  border: 1px solid #2a4a70 !important;
+  color: var(--dash-ink-2) !important;
+  border-radius: 10px;
+}
+html.dark .arena-notice-warn {
+  background: rgba(91, 157, 255, 0.1) !important;
+  border-color: #35516f !important;
+  color: #c5d4e8 !important;
+}
+html.dark .arena-notice-danger {
+  background: rgba(180, 60, 80, 0.12) !important;
+  border-color: #5a3040 !important;
+  color: #f0c0c8 !important;
+}
+
+/* Section shells */
+html.dark .section-shell,
+html.dark .section-pad {
+  color: var(--dash-ink);
+}
+html.dark .belief-line {
+  color: var(--dash-mute) !important;
+  border-color: #1a273a !important;
+}
+
+/* Filters */
+html.dark .filter-bar {
+  background: var(--dash-card) !important;
+  border: 1px solid var(--dash-line) !important;
+  border-radius: 12px;
+}
+html.dark .filter-search {
+  background: #0a1220 !important;
+  border-color: var(--dash-line) !important;
+  color: var(--dash-ink) !important;
+}
+
+/* Buttons */
+html.dark .button-primary {
+  background: linear-gradient(180deg, #3d84e8, #2a6fd1) !important;
+  color: #fff !important;
+  border-color: transparent !important;
+}
+html.dark .button-danger {
+  background: rgba(160, 50, 70, 0.2) !important;
+  border-color: #6a3040 !important;
+  color: #f0b8c0 !important;
+}
+html.dark .button-danger:hover:not(:disabled) {
+  background: rgba(180, 60, 80, 0.3) !important;
+  color: #fff !important;
+}
+html.dark .button-arrow {
+  color: var(--dash-blue) !important;
+}
+
+/* Surface card utility (theme-aware replacements for white boxes) */
+.surface-card {
+  background: #fff;
+  border: 1px solid #e3ebf5;
+  border-radius: 10px;
+  padding: 12px;
+}
+.surface-card-soft {
+  background: #f8faff;
+  border: 1px solid #e3ebf5;
+  border-radius: 10px;
+  padding: 12px;
+}
+.surface-card-active {
+  background: #eef5ff;
+  border: 1px solid #c3d7f2;
+  border-radius: 10px;
+  padding: 12px;
+}
+html.dark .surface-card {
+  background: var(--dash-card-2) !important;
+  border-color: var(--dash-line) !important;
+  color: var(--dash-ink) !important;
+}
+html.dark .surface-card-soft {
+  background: rgba(42, 111, 209, 0.08) !important;
+  border-color: #2a3d58 !important;
+  color: var(--dash-ink) !important;
+}
+html.dark .surface-card-active {
+  background: rgba(42, 111, 209, 0.16) !important;
+  border-color: #35516f !important;
+  color: var(--dash-ink) !important;
+}
+
+/* Notification dropdown items */
+.notif-item {
+  text-align: left;
+  border: 1px solid #d7e2f1;
+  background: #fff;
+  border-radius: 8px;
+  padding: 8px 10px;
+  cursor: pointer;
+  width: 100%;
+}
+.notif-item-unread {
+  background: #eff6ff;
+  border-color: #c8dcf6;
+}
+.notif-item-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #080d16;
+}
+.notif-item-body {
+  font-size: 11.5px;
+  color: #52647d;
+  margin-top: 2px;
+}
+html.dark .notif-item {
+  background: var(--dash-card) !important;
+  border-color: var(--dash-line) !important;
+}
+html.dark .notif-item-unread {
+  background: rgba(42, 111, 209, 0.14) !important;
+  border-color: #2f4a6e !important;
+}
+html.dark .notif-item-title {
+  color: #f0f4fa !important;
+}
+html.dark .notif-item-body {
+  color: var(--dash-mute) !important;
+}
+html.dark .notif-popover,
+html.dark .topbar-notif-panel {
+  background: var(--dash-card-2) !important;
+  border: 1px solid var(--dash-line-2) !important;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5) !important;
+  color: var(--dash-ink) !important;
+}
+
+/* Profile */
+html.dark .profile-hero-card {
+  background: var(--dash-card) !important;
+  border-color: var(--dash-line) !important;
+}
+html.dark .profile-avatar {
+  border-color: var(--dash-bg) !important;
+}
+html.dark .profile-identity h2 {
+  color: #f5f8fc !important;
+}
+html.dark .profile-identity p {
+  color: var(--dash-mute) !important;
+}
+html.dark .profile-stats {
+  border-color: #1a273a !important;
+}
+html.dark .profile-stats > span {
+  border-color: #1a273a !important;
+}
+html.dark .profile-stats b {
+  color: #f5f8fc !important;
+}
+html.dark .profile-stats small {
+  color: var(--dash-soft) !important;
+}
+html.dark .profile-about h2 {
+  color: #f0f4fa !important;
+}
+html.dark .profile-about p {
+  color: var(--dash-mute) !important;
+}
+html.dark .profile-milestone {
+  border-color: #1a273a !important;
+}
+html.dark .profile-milestone b {
+  color: #eef3fa !important;
+}
+html.dark .profile-milestone small {
+  color: var(--dash-mute) !important;
+}
+html.dark .milestone-icon,
+html.dark .milestone-red {
+  background: #1a2740 !important;
+  color: var(--dash-blue) !important;
+}
+
+/* Community / org cards */
+html.dark .community-card,
+html.dark .organization-card {
+  background: var(--dash-card) !important;
+  border-color: var(--dash-line) !important;
+}
+html.dark .community-card > h3,
+html.dark .organization-card h3 {
+  color: #f0f4fa !important;
+}
+html.dark .community-card > p,
+html.dark .organization-card p {
+  color: var(--dash-mute) !important;
+}
+html.dark .community-card-foot {
+  border-color: #1a273a !important;
+  color: var(--dash-mute) !important;
+}
+html.dark .community-card-foot > a {
+  color: var(--dash-blue-2) !important;
+}
+html.dark .public-toolbar,
+html.dark .resource-toolbar {
+  color: var(--dash-soft) !important;
+}
+html.dark .public-toolbar button,
+html.dark .resource-toolbar button {
+  background: var(--dash-card) !important;
+  border-color: var(--dash-line) !important;
+  color: var(--dash-ink-2) !important;
+}
+
+/* Notifications page */
+html.dark .notification-row {
+  background: var(--dash-card) !important;
+  border-color: var(--dash-line) !important;
+}
+html.dark .notification-unread {
+  background: rgba(42, 111, 209, 0.12) !important;
+  border-color: #2f4a6e !important;
+}
+html.dark .notification-row b {
+  color: #f0f4fa !important;
+}
+html.dark .notification-row p {
+  color: var(--dash-mute) !important;
+}
+html.dark .notification-row small {
+  color: var(--dash-soft) !important;
+}
+html.dark .alert-icon,
+html.dark .alert-red,
+html.dark .alert-gold {
+  background: #1a2740 !important;
+  color: var(--dash-blue) !important;
+}
+html.dark .notification-hero .button {
+  background: #fff !important;
+  color: #1d4f84 !important;
+}
+
+/* Achievements / rep */
+html.dark .achievement-card {
+  background: var(--dash-card) !important;
+  border-color: var(--dash-line) !important;
+}
+html.dark .achievement-card h3 {
+  color: #f0f4fa !important;
+}
+html.dark .achievement-card p {
+  color: var(--dash-mute) !important;
+}
+
+/* Projects / services / applications */
+html.dark .project-card,
+html.dark .service-card,
+html.dark .application-card,
+html.dark .application-row {
+  background: var(--dash-card) !important;
+  border-color: var(--dash-line) !important;
+}
+html.dark .project-summary h2,
+html.dark .application-copy h3 {
+  color: #f0f4fa !important;
+}
+html.dark .project-summary p,
+html.dark .application-copy p {
+  color: var(--dash-mute) !important;
+}
+
+/* Learning / resources / discussions */
+html.dark .course-row,
+html.dark .resource-row,
+html.dark .discussion-row {
+  border-color: #1a273a !important;
+}
+html.dark .course-row h3,
+html.dark .resource-row h3,
+html.dark .discussion-copy h3 {
+  color: #eef3fa !important;
+}
+html.dark .course-row p,
+html.dark .resource-row p,
+html.dark .discussion-copy p {
+  color: var(--dash-mute) !important;
+}
+html.dark .course-row > button,
+html.dark .resource-row > button {
+  background: var(--dash-card) !important;
+  border-color: var(--dash-line) !important;
+  color: var(--dash-blue) !important;
+}
+html.dark .resource-toolbar {
+  border-color: #1a273a !important;
+}
+
+/* Leaderboards */
+html.dark .rank-row {
+  border-color: #1a273a !important;
+}
+html.dark .rank-person > b {
+  color: #eef3fa !important;
+}
+html.dark .rank-change {
+  color: var(--dash-blue) !important;
+}
+
+/* Admin / control room / analytics */
+html.dark .admin-uptime,
+html.dark .org-action-row,
+html.dark .report-card {
+  background: var(--dash-card) !important;
+  border-color: var(--dash-line) !important;
+}
+html.dark .admin-uptime > .section-kicker {
+  color: var(--dash-blue) !important;
+}
+html.dark .report-content h3 {
+  color: #f0f4fa !important;
+}
+html.dark .report-content p {
+  color: var(--dash-mute) !important;
+}
+html.dark .report-severity {
+  background: rgba(42, 111, 209, 0.18) !important;
+  color: #9ec5ff !important;
+}
+html.dark .moderation-teaser {
+  border-color: #1a273a !important;
+}
+
+/* Messages / chat (if present) */
+html.dark .inbox-list {
+  border-color: #1a273a !important;
+  background: var(--dash-card) !important;
+}
+html.dark .conversation {
+  background: var(--dash-card-2) !important;
+  border-color: var(--dash-line) !important;
+}
+html.dark .chat-window,
+html.dark .chat-content {
+  background: var(--dash-card) !important;
+  color: var(--dash-ink) !important;
+}
+
+/* Docs public pages — refined */
+html.dark .docs-shell {
+  background:
+    radial-gradient(ellipse 80% 40% at 50% 0%, rgba(42, 111, 209, 0.12), transparent 55%),
+    var(--dash-bg) !important;
+  color: var(--dash-ink) !important;
+}
+html.dark .docs-side-nav,
+html.dark .docs-hero,
+html.dark .docs-section-card {
+  background: var(--dash-card) !important;
+  border: 1px solid var(--dash-line) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.03),
+    0 14px 36px rgba(0, 0, 0, 0.28) !important;
+  border-radius: 14px !important;
+}
+html.dark .docs-side-head,
+html.dark .docs-hero h1,
+html.dark .docs-section-card h2,
+html.dark .docs-missing h1 {
+  color: #f5f8fc !important;
+}
+html.dark .docs-side-link {
+  color: var(--dash-mute) !important;
+  border-radius: 8px;
+}
+html.dark .docs-side-link:hover,
+html.dark .docs-side-link.active {
+  background: rgba(42, 111, 209, 0.16) !important;
+  color: #9ec5ff !important;
+}
+html.dark .docs-hero p,
+html.dark .docs-section-card p,
+html.dark .docs-section-card li,
+html.dark .docs-missing p {
+  color: var(--dash-mute) !important;
+}
+html.dark .docs-section-card h3,
+html.dark .docs-side-external,
+html.dark .docs-pager-link {
+  color: var(--dash-blue-2) !important;
+}
+html.dark .docs-subsection,
+html.dark .docs-pager,
+html.dark .docs-side-external {
+  border-color: #1a273a !important;
+}
+
+/* Landing — ensure full polish under html.dark .landing-app */
+html.dark .landing-app {
+  background: var(--dash-bg) !important;
+  color: var(--dash-ink) !important;
+}
+html.dark .landing-app .landing-section,
+html.dark .landing-app .features-bento-section,
+html.dark .landing-app .how-it-works-section,
+html.dark .landing-app .faq-section,
+html.dark .landing-app .testimonials-section,
+html.dark .landing-app .stats-section,
+html.dark .landing-app .newsletter-section-v2,
+html.dark .landing-app .final-cta-section {
+  border-color: #152033 !important;
+}
+html.dark .landing-app .landing-section-title,
+html.dark .landing-app h2,
+html.dark .landing-app h3 {
+  color: #f5f8fc !important;
+}
+html.dark .landing-app .landing-section-copy,
+html.dark .landing-app p {
+  color: var(--dash-mute);
+}
+html.dark .landing-footer-v2 {
+  background: #060b14 !important;
+  border-top-color: #152033 !important;
+}
+html.dark .landing-footer-v2 a:hover {
+  color: var(--dash-blue-2) !important;
+}
+html.dark .landing-app .Separator,
+html.dark .landing-app [data-orientation='horizontal'] {
+  background: #1a273a !important;
+}
+
+/* Auth */
+html.dark .auth-layout,
+html.dark .auth-main {
+  background: var(--dash-bg) !important;
+}
+html.dark .auth-form-wrap h2 {
+  color: #f5f8fc !important;
+}
+html.dark .auth-form-wrap > p,
+html.dark .auth-switch,
+html.dark .auth-terms {
+  color: var(--dash-mute) !important;
+}
+html.dark .auth-form-wrap input,
+html.dark .auth-form-wrap select {
+  background: #0a1220 !important;
+  border-color: var(--dash-line) !important;
+  color: var(--dash-ink) !important;
+}
+html.dark .auth-art {
+  background:
+    radial-gradient(ellipse at 70% 60%, rgba(42, 111, 209, 0.18), transparent 50%),
+    linear-gradient(145deg, #0c1524, #060b14 60%, #0f1826) !important;
+}
+html.dark .forgot-link {
+  color: var(--dash-blue-2) !important;
+}
+
+/* Not found */
+html.dark .not-found h1 {
+  color: #f5f8fc !important;
+}
+html.dark .not-found p {
+  color: var(--dash-mute) !important;
+}
+
+/* Settings / personalization panels */
+html.dark .settings-row,
+html.dark .settings-group,
+html.dark .toggle-row {
+  border-color: #1a273a !important;
+  color: var(--dash-ink);
+}
+html.dark .settings-row b,
+html.dark .settings-group h3 {
+  color: #f0f4fa !important;
+}
+html.dark .settings-row p,
+html.dark .settings-group p {
+  color: var(--dash-mute) !important;
+}
+
+/* Catch-all: white-looking panels inside workspace that use light defaults */
+html.dark .app:not(.landing-app) .dashboard-panel [style*='background: #fff'],
+html.dark .app:not(.landing-app) .dashboard-panel [style*='background:#fff'],
+html.dark .app:not(.landing-app) .dashboard-panel [style*="background: '#fff'"],
+html.dark .app:not(.landing-app) .form-panel [style*='background: #fff'],
+html.dark .app:not(.landing-app) .form-panel [style*="background: '#fff'"] {
+  background: var(--dash-card-2) !important;
+  border-color: var(--dash-line) !important;
+  color: var(--dash-ink) !important;
+}
+html.dark .app:not(.landing-app) [style*='background: #f8faff'],
+html.dark .app:not(.landing-app) [style*='background: #f9fbfe'],
+html.dark .app:not(.landing-app) [style*='background: #f7faff'],
+html.dark .app:not(.landing-app) [style*='background: #eff6ff'],
+html.dark .app:not(.landing-app) [style*='background: #eef5ff'] {
+  background: rgba(42, 111, 209, 0.1) !important;
+  border-color: #2a3d58 !important;
+  color: var(--dash-ink) !important;
+}
+html.dark .app:not(.landing-app) [style*='color: #080d16'],
+html.dark .app:not(.landing-app) [style*="color: '#080d16'"],
+html.dark .app:not(.landing-app) [style*='color: #0f172a'],
+html.dark .app:not(.landing-app) [style*='color: #142b4b'],
+html.dark .app:not(.landing-app) [style*='color: #18365e'],
+html.dark .app:not(.landing-app) [style*='color: #193c68'] {
+  color: #f0f4fa !important;
+}
+html.dark .app:not(.landing-app) [style*='color: #52647d'],
+html.dark .app:not(.landing-app) [style*="color: '#52647d'"],
+html.dark .app:not(.landing-app) [style*='color: #647790'],
+html.dark .app:not(.landing-app) [style*='color: #5a7190'],
+html.dark .app:not(.landing-app) [style*='color: #63758e'],
+html.dark .app:not(.landing-app) [style*='color: #667990'] {
+  color: var(--dash-mute) !important;
+}
+html.dark .app:not(.landing-app) [style*='border: 1px solid #d7e2f1'],
+html.dark .app:not(.landing-app) [style*='border: 1px solid #dce4ef'],
+html.dark .app:not(.landing-app) [style*='border: 1px solid #e1e9f4'],
+html.dark .app:not(.landing-app) [style*='border: 1px solid #e3ebf5'],
+html.dark .app:not(.landing-app) [style*='border: 1px solid #e3ecf7'],
+html.dark .app:not(.landing-app) [style*='border: 1px solid #c3d7f2'] {
+  border-color: var(--dash-line) !important;
+}
+
+/* shadcn / radix remnants */
+html.dark [data-radix-popper-content-wrapper] > div,
+html.dark [role='dialog'],
+html.dark [role='menu'] {
+  color: var(--dash-ink);
+}
+html.dark .border,
+html.dark [class*='border-border'] {
+  border-color: var(--dash-line) !important;
+}
+
+/* Footer separator on landing */
+html.dark .landing-footer-v2 .bg-\[\#dce4ef\],
+html.dark .landing-footer-v2 [class*='bg-[#dce4ef]'] {
+  background: #1a273a !important;
+}
+html.dark .landing-footer-sep {
+  background: #1a273a !important;
+}
+html:not(.dark) .landing-footer-sep {
+  background: #dce4ef;
+}
+/* Ensure --dash-* exist on html.dark for any leftover var() usage */
+html.dark {
+  --surface-card: #131e2e;
+  --surface-active: rgba(42, 111, 209, 0.16);
+  --arena-line: #243347;
+  --dash-border: #243347;
+  --dash-line: #243347;
+  --dash-text: #f3f6fb;
+  --dash-ink: #f3f6fb;
+  --dash-muted: #8fa3bb;
+  --dash-mute: #8fa3bb;
+}

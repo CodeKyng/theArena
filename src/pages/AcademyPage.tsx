@@ -145,7 +145,7 @@ export default function AcademyPage() {
                       {path.modules.map((mod) => {
                         const modDone = isCompleted('module', mod.id)
                         return (
-                          <div key={mod.id} style={{ padding: 14, border: '1px solid #d7e2f1', borderRadius: 9, background: '#f9fbfe' }}>
+                          <div key={mod.id} className="surface-card-soft" style={{ padding: 14 }}>
                             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, marginBottom: 8, flexWrap: 'wrap' }}>
                               <div>
                                 <b style={{ fontSize: 14.5 }}>{mod.title}</b>
@@ -162,7 +162,7 @@ export default function AcademyPage() {
                                 const picked = selectedAnswers[lesson.id]
 
                                 return (
-                                  <div key={lesson.id} style={{ padding: 12, background: '#fff', border: '1px solid #e1e9f4', borderRadius: 8 }}>
+                                  <div key={lesson.id} className="surface-card" style={{ padding: 12 }}>
                                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
                                       <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                                         <BookOpen size={15} color="#1e5cb5" />
@@ -178,7 +178,7 @@ export default function AcademyPage() {
 
                                     <p style={{ margin: '6px 0 10px', fontSize: 13, color: '#52647d' }}>{lesson.summary}</p>
 
-                                    <div style={{ padding: 10, background: '#f7faff', borderRadius: 7, border: '1px solid #e3ecf7' }}>
+                                    <div className="surface-card-soft" style={{ padding: 10 }}>
                                       <div style={{ fontSize: 12.5, fontWeight: 700, marginBottom: 6 }}>
                                         Knowledge Check: {lesson.knowledgeCheckQuestion}
                                       </div>
@@ -218,7 +218,7 @@ export default function AcademyPage() {
                       })}
 
                       {assessment && (
-                        <div style={{ padding: 14, border: '1px solid #c3d7f2', borderRadius: 9, background: '#eff6ff' }}>
+                        <div className="surface-card-active" style={{ padding: 14 }}>
                           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
                             <div>
                               <span className="section-kicker" style={{ color: '#1e5cb5' }}>PRACTICAL ASSESSMENT</span>

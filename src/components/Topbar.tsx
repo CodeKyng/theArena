@@ -205,7 +205,7 @@ export default function Topbar({
               </button>
 
               {notifOpen && (
-                <div className="arena-popover" role="region" aria-label="Notifications">
+                <div className="arena-popover topbar-notif-panel" role="region" aria-label="Notifications">
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10 }}>
                     <strong style={{ fontSize: 13 }}>Notifications ({unreadNotificationsCount})</strong>
                     {unreadNotificationsCount > 0 && (
@@ -220,7 +220,7 @@ export default function Topbar({
                     )}
                   </div>
                   {myNotifications.length === 0 ? (
-                    <p style={{ margin: 0, fontSize: 12.5, color: '#647790' }}>You’re all caught up.</p>
+                    <p style={{ margin: 0, fontSize: 12.5, color: 'var(--dash-mute, #647790)' }}>You’re all caught up.</p>
                   ) : (
                     <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
                       {myNotifications.map((n) => (
@@ -232,27 +232,20 @@ export default function Topbar({
                             setNotifOpen(false)
                             if (n.linkPath) navigate(n.linkPath)
                           }}
-                          style={{
-                            textAlign: 'left',
-                            border: '1px solid #d7e2f1',
-                            background: n.read ? '#fff' : '#eff6ff',
-                            borderRadius: 8,
-                            padding: '8px 10px',
-                            cursor: 'pointer',
-                          }}
+                          className={`notif-item ${n.read ? '' : 'notif-item-unread'}`.trim()}
                         >
                           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
-                            <span style={{ fontSize: 12.5, fontWeight: 700, color: '#080d16' }}>{n.title}</span>
+                            <span className="notif-item-title">{n.title}</span>
                             {n.category === 'announcement' && (
                               <span className="listing-kind kind-featured" style={{ fontSize: 10 }}>Announcement</span>
                             )}
                           </div>
-                          <div style={{ fontSize: 11.5, color: '#52647d', marginTop: 2 }}>{n.body}</div>
+                          <div className="notif-item-body">{n.body}</div>
                         </button>
                       ))}
                     </div>
                   )}
-                  <div style={{ borderTop: '1px solid #e5ecf6', marginTop: 10, paddingTop: 10, display: 'flex', justifyContent: 'flex-end' }}>
+                  <div style={{ borderTop: '1px solid var(--dash-line, #e5ecf6)', marginTop: 10, paddingTop: 10, display: 'flex', justifyContent: 'flex-end' }}>
                     <Link
                       to="/notifications"
                       className="text-link"
