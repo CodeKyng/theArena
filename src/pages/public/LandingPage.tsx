@@ -2,83 +2,67 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import '../../omega-landing.css'
 
-function EmptyImg({ className = '', style }: { className?: string; style?: React.CSSProperties }) {
-  return <span className={`img-empty ${className}`.trim()} style={style} aria-hidden="true" />
+/** Empty image location — fill later without changing layout */
+function ImgSlot({ className = '', alt = '' }: { className?: string; alt?: string }) {
+  return <span className={['img-slot', className].filter(Boolean).join(' ')} role="img" aria-label={alt || undefined} />
 }
 
 const HOUSES = [
   {
     n: '01',
     name: 'Scribes',
-    desc: 'Writing, storytelling\nand communication.',
+    icon: 'quill',
+    desc: <>Writing, storytelling<br />and communication.</>,
     tag: 'WORDS THAT MOVE',
-    path: 'M37 8C24 8 11 17 10 31c8 2 19-1 24-9 3-5 3-10 3-14ZM10 39c5-9 12-15 22-22M15 31l-5 1m12-8-2-5m8 0-1-5',
+    svg: '<path d="M37 8C24 8 11 17 10 31c8 2 19-1 24-9 3-5 3-10 3-14ZM10 39c5-9 12-15 22-22M15 31l-5 1m12-8-2-5m8 0-1-5"/>',
   },
   {
     n: '02',
     name: 'Heralds',
-    desc: 'Speaking, hosting and\ncommunity communication.',
+    icon: 'herald',
+    desc: <>Speaking, hosting and<br />community communication.</>,
     tag: 'VOICES THAT CONNECT',
-    path: 'M24 7v34m-12-28h24v13c0 7-5 12-12 12s-12-5-12-12V13Zm-6 0h6m24 0h6M17 20h14',
+    svg: '<path d="M24 7v34m-12-28h24v13c0 7-5 12-12 12s-12-5-12-12V13Zm-6 0h6m24 0h6M17 20h14"/>',
   },
   {
     n: '03',
     name: 'Artisans',
-    desc: 'Design, editing and\nvisual creativity.',
+    icon: 'artisan',
+    desc: <>Design, editing and<br />visual creativity.</>,
     tag: 'IDEAS MADE VISIBLE',
-    path: 'm9 36 20-23 10 10-23 20-7-7Zm18-19 8 8M12 33l6 6m-6-19 6 6m8-17 2-5m8 8 5-2',
+    svg: '<path d="m9 36 20-23 10 10-23 20-7-7Zm18-19 8 8M12 33l6 6m-6-19 6 6m8-17 2-5m8 8 5-2"/>',
   },
   {
     n: '04',
     name: 'Echoes',
-    desc: 'Distribution, outreach\nand amplification.',
+    icon: 'echo',
+    desc: <>Distribution, outreach<br />and amplification.</>,
     tag: 'GOOD WORK, HEARD',
-    path: 'M8 24h8l17-11v22L16 24m0 0 4 14h8l-4-11m15-11c3 4 3 12 0 16m-5-20c5 6 5 18 0 24',
+    svg: '<path d="M8 24h8l17-11v22L16 24m0 0 4 14h8l-4-11m15-11c3 4 3 12 0 16m-5-20c5 6 5 18 0 24"/>',
   },
   {
     n: '05',
     name: 'Forge Masters',
-    desc: 'Development, technology\nand building.',
+    icon: 'forge',
+    desc: <>Development, technology<br />and building.</>,
     tag: 'TURN THOUGHT INTO THING',
-    path: 'M9 37h30M13 37V22l11-11 11 11v15m-19-9h16m-8-17v10m-6 8v8m12-8v8',
+    svg: '<path d="M9 37h30M13 37V22l11-11 11 11v15m-19-9h16m-8-17v10m-6 8v8m12-8v8"/>',
   },
   {
     n: '06',
     name: 'Seers',
-    desc: 'Research, analysis and\ndiscovering opportunities.',
+    icon: 'seer',
+    desc: <>Research, analysis and<br />discovering opportunities.</>,
     tag: "SEE WHAT'S NEXT",
-    path: 'M23 10a12 12 0 1 1 0 24 12 12 0 0 1 0-24Zm9 21 9 9M19 22l3 3 6-7m-5-16v4M7 22H3m38 0h4M8 7l3 3m27-3-3 3',
+    svg: '<circle cx="23" cy="22" r="12"/><path d="m32 31 9 9M19 22l3 3 6-7m-5-16v4M7 22H3m38 0h4M8 7l3 3m27-3-3 3"/>',
   },
 ]
 
-const JOURNEY = [
-  { n: '01', t: 'Explore', p: 'Follow a question\nor a spark.' },
-  { n: '02', t: 'Discover', p: 'Notice what feels\nlike you.' },
-  { n: '03', t: 'Practice', p: 'Learn by making\nand doing.' },
-  { n: '04', t: 'Contribute', p: 'Put your skills\nto work for others.' },
-  { n: '05', t: 'Grow', p: 'Carry your progress\nforward.' },
-]
-
-const PILLARS = [
-  { n: '01', t: 'Skills', p: 'Confidence earned through practice.' },
-  { n: '02', t: 'Experience', p: 'Real work you can point to.' },
-  { n: '03', t: 'Reputation', p: 'A track record shaped over time.' },
-  { n: '04', t: 'Relationships', p: 'People who learn and build beside you.' },
-  { n: '05', t: 'Opportunities', p: 'New paths made possible by what you do.' },
-]
-
-const PROGRESS = [
-  { n: '01', s: '⌕', t: 'Discover', p: 'Find what pulls you in.' },
-  { n: '02', s: '◉', t: 'Learn & practice', p: 'Build ability through action.' },
-  { n: '03', s: '⌁', t: 'Contribute', p: 'Make something useful together.' },
-  { n: '04', s: '＋', t: 'Earn XP', p: 'See your effort take shape.' },
-  { n: '05', s: '↗', t: 'Build reputation', p: 'Let consistency open doors.' },
-  { n: '06', s: '✳', t: 'Create opportunities', p: 'Take what you build into the world.' },
-]
 
 export default function LandingPage() {
   const [menuOpen, setMenuOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
+  const [activeNav, setActiveNav] = useState('top')
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12)
@@ -88,7 +72,8 @@ export default function LandingPage() {
   }, [])
 
   useEffect(() => {
-    const els = document.querySelectorAll('.omega-landing .reveal')
+    // Reveal + XP meter (parity with Omega script.js)
+    const reveals = document.querySelectorAll('.omega-landing .reveal')
     const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((e) => {
@@ -97,29 +82,43 @@ export default function LandingPage() {
       },
       { threshold: 0.12, rootMargin: '0px 0px -8% 0px' },
     )
-    els.forEach((el) => io.observe(el))
+    reveals.forEach((el) => io.observe(el))
 
     const xp = document.querySelector('.omega-landing .xp-panel')
-    let xpIo: IntersectionObserver | null = null
-    if (xp) {
-      xpIo = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((e) => {
-            if (e.isIntersecting) e.target.classList.add('is-visible')
-          })
-        },
-        { threshold: 0.35 },
-      )
-      xpIo.observe(xp)
-    }
+    const xpIo = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) e.target.classList.add('is-visible')
+        })
+      },
+      { threshold: 0.35 },
+    )
+    if (xp) xpIo.observe(xp)
+
+    // Active nav section highlighting
+    const sections = ['about', 'houses', 'progression', 'community']
+    const navIo = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) setActiveNav(e.target.id)
+        })
+      },
+      { rootMargin: '-40% 0px -50% 0px', threshold: 0 },
+    )
+    sections.forEach((id) => {
+      const el = document.getElementById(id)
+      if (el) navIo.observe(el)
+    })
 
     return () => {
       io.disconnect()
-      xpIo?.disconnect()
+      xpIo.disconnect()
+      navIo.disconnect()
     }
   }, [])
 
   const closeMenu = () => setMenuOpen(false)
+  const navClass = (id: string) => `nav-link${activeNav === id || (id === 'top' && activeNav === 'top') ? ' is-active' : ''}`
 
   return (
     <div className="omega-landing">
@@ -129,49 +128,42 @@ export default function LandingPage() {
 
       <header className={`site-header${scrolled ? ' is-scrolled' : ''}`} id="top">
         <div className="header-inner">
-          <a className="brand" href="#top" aria-label="The Arena home">
-            <EmptyImg className="brand-mark" />
+          <a className="brand" href="#top" aria-label="The Arena home" onClick={() => setActiveNav('top')}>
+            <ImgSlot className="brand-mark" alt="" />
             <span className="brand-name">
               <span>THE</span> ARENA
             </span>
           </a>
           <nav className="desktop-nav" aria-label="Main navigation">
-            <a className="nav-link is-active" href="#top">
+            <a className={navClass('top')} href="#top" onClick={() => setActiveNav('top')}>
               Home
             </a>
-            <a className="nav-link" href="#about">
+            <a className={navClass('about')} href="#about">
               About
             </a>
-            <a className="nav-link" href="#houses">
+            <a className={navClass('houses')} href="#houses">
               Houses
             </a>
-            <a className="nav-link" href="#progression">
+            <a className={navClass('progression')} href="#progression">
               Progression
             </a>
-            <a className="nav-link" href="#community">
+            <a className={navClass('community')} href="#community">
               Community
             </a>
           </nav>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <Link className="button button-primary" to="/register" style={{ minHeight: 42, padding: '0 14px' }}>
-              Join <span className="button-arrow" aria-hidden="true">
-                ↗
-              </span>
-            </Link>
-            <button
-              className="menu-toggle"
-              type="button"
-              aria-expanded={menuOpen}
-              aria-controls="mobile-nav"
-              onClick={() => setMenuOpen((v) => !v)}
-            >
-              <span className="menu-icon" aria-hidden="true">
-                <i />
-                <i />
-              </span>
-              <span className="menu-label">Menu</span>
-            </button>
-          </div>
+          <button
+            className="menu-toggle"
+            type="button"
+            aria-expanded={menuOpen}
+            aria-controls="mobile-nav"
+            onClick={() => setMenuOpen((v) => !v)}
+          >
+            <span className="menu-icon" aria-hidden="true">
+              <i />
+              <i />
+            </span>
+            <span className="menu-label">Menu</span>
+          </button>
         </div>
         <nav className="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden={!menuOpen}>
           <a href="#top" onClick={closeMenu}>
@@ -207,7 +199,7 @@ export default function LandingPage() {
       <main id="main">
         {/* HERO */}
         <section className="hero section-shell" aria-labelledby="hero-title">
-          <EmptyImg className="watermark watermark-hero" />
+          <ImgSlot className="watermark watermark-hero" />
           <div className="hero-copy reveal">
             <p className="eyebrow">
               <span className="eyebrow-line" /> A community for becoming
@@ -243,8 +235,8 @@ export default function LandingPage() {
           </div>
           <div className="hero-visual reveal">
             <div className="image-frame">
-              {/* Image slot left empty by request */}
-              <EmptyImg className="hero-image" />
+              {/* Image location intentionally empty */}
+              <ImgSlot className="hero-image" alt="Hero community image placeholder" />
               <div className="image-shade" />
               <div className="image-caption">
                 <span className="caption-index">01 / 06</span>
@@ -253,7 +245,7 @@ export default function LandingPage() {
               <span className="image-corner" aria-hidden="true" />
             </div>
             <div className="hero-stamp">
-              <EmptyImg />
+              <ImgSlot />
               <span>
                 Find your
                 <br />
@@ -311,8 +303,7 @@ export default function LandingPage() {
             </p>
             <span className="manifesto-aside">
               A simple idea.
-              <br />
-              A different kind of community.
+              <br />A different kind of community.
             </span>
           </div>
         </section>
@@ -320,7 +311,7 @@ export default function LandingPage() {
         {/* ABOUT */}
         <section className="about section-shell section-pad" id="about" aria-labelledby="about-title">
           <div className="about-watermark" aria-hidden="true">
-            <EmptyImg />
+            <ImgSlot />
           </div>
           <div className="about-left reveal">
             <p className="eyebrow eyebrow-light">02 — The idea</p>
@@ -367,8 +358,8 @@ export default function LandingPage() {
               </h2>
             </div>
             <p className="heading-aside">
-              The Arena is organised around different skill paths called Houses. Follow your curiosity, or discover a
-              new direction.
+              The Arena is organised around different skill paths called Houses. Follow your curiosity, or discover a new
+              direction.
             </p>
           </div>
           <div className="house-grid">
@@ -376,21 +367,12 @@ export default function LandingPage() {
               <a className="house-card reveal" href="#discovery" key={h.n}>
                 <div className="house-top">
                   <span className="house-number">{h.n}</span>
-                  <span className="house-icon" aria-hidden="true">
-                    <svg viewBox="0 0 48 48">
-                      <path d={h.path} fill="none" stroke="currentColor" strokeWidth="1.6" />
-                    </svg>
+                  <span className={`house-icon icon-${h.icon}`} aria-hidden="true">
+                    <svg viewBox="0 0 48 48" dangerouslySetInnerHTML={{ __html: h.svg }} />
                   </span>
                 </div>
                 <h3>{h.name}</h3>
-                <p>
-                  {h.desc.split('\n').map((line, i) => (
-                    <span key={i}>
-                      {i > 0 ? <br /> : null}
-                      {line}
-                    </span>
-                  ))}
-                </p>
+                <p>{h.desc}</p>
                 <div className="house-footer">
                   <span>{h.tag}</span>
                   <span className="house-arrow" aria-hidden="true">
@@ -420,20 +402,25 @@ export default function LandingPage() {
             <p>Part of the journey is discovering what you are good at. Take the next step, not every step.</p>
           </div>
           <div className="journey-track" aria-label="Explore, discover, practice, contribute, grow">
-            {JOURNEY.map((s) => (
-              <div className="journey-step reveal" key={s.n}>
-                <span className="step-count">{s.n}</span>
+            {(
+              [
+                ['01', 'Explore', 'Follow a question', 'or a spark.'],
+                ['02', 'Discover', 'Notice what feels', 'like you.'],
+                ['03', 'Practice', 'Learn by making', 'and doing.'],
+                ['04', 'Contribute', 'Put your skills', 'to work for others.'],
+                ['05', 'Grow', 'Carry your progress', 'forward.'],
+              ] as const
+            ).map(([n, t, a, b]) => (
+              <div className="journey-step reveal" key={n}>
+                <span className="step-count">{n}</span>
                 <span className="step-node">
                   <span />
                 </span>
-                <h3>{s.t}</h3>
+                <h3>{t}</h3>
                 <p>
-                  {s.p.split('\n').map((line, i) => (
-                    <span key={i}>
-                      {i > 0 ? <br /> : null}
-                      {line}
-                    </span>
-                  ))}
+                  {a}
+                  <br />
+                  {b}
                 </p>
               </div>
             ))}
@@ -561,19 +548,29 @@ export default function LandingPage() {
         {/* COMMUNITY */}
         <section className="community section-shell section-pad" id="community" aria-labelledby="community-title">
           <div className="community-heading reveal">
-            <p className="eyebrow">07 — Grow with it</p>
-            <h2 id="community-title">
-              Contribution should
-              <br />
-              <span>help you build.</span>
-            </h2>
+            <div>
+              <p className="eyebrow">07 — Grow with it</p>
+              <h2 id="community-title">
+                Contribution should
+                <br />
+                <span>help you build.</span>
+              </h2>
+            </div>
           </div>
           <div className="pillars-grid" aria-label="What contribution helps you build">
-            {PILLARS.map((p) => (
-              <div className="pillar reveal" key={p.n}>
-                <span>{p.n}</span>
-                <h3>{p.t}</h3>
-                <p>{p.p}</p>
+            {(
+              [
+                ['01', 'Skills', 'Confidence earned through practice.'],
+                ['02', 'Experience', 'Real work you can point to.'],
+                ['03', 'Reputation', 'A track record shaped over time.'],
+                ['04', 'Relationships', 'People who learn and build beside you.'],
+                ['05', 'Opportunities', 'New paths made possible by what you do.'],
+              ] as const
+            ).map(([n, t, p]) => (
+              <div className="pillar reveal" key={n}>
+                <span>{n}</span>
+                <h3>{t}</h3>
+                <p>{p}</p>
               </div>
             ))}
           </div>
@@ -599,18 +596,26 @@ export default function LandingPage() {
               </h2>
             </div>
             <p>
-              A living record of contribution can help you understand how far you've come — and what you can do
-              next.
+              A living record of contribution can help you understand how far you've come — and what you can do next.
             </p>
           </div>
           <div className="progression-list">
-            {PROGRESS.map((item) => (
-              <div className="progress-item reveal" key={item.n}>
-                <span className="progress-index">{item.n}</span>
-                <span className="progress-symbol">{item.s}</span>
+            {(
+              [
+                ['01', '⌕', 'Discover', 'Find what pulls you in.'],
+                ['02', '◉', 'Learn & practice', 'Build ability through action.'],
+                ['03', '⌁', 'Contribute', 'Make something useful together.'],
+                ['04', '＋', 'Earn XP', 'See your effort take shape.'],
+                ['05', '↗', 'Build reputation', 'Let consistency open doors.'],
+                ['06', '✳', 'Create opportunities', 'Take what you build into the world.'],
+              ] as const
+            ).map(([n, s, t, p]) => (
+              <div className="progress-item reveal" key={n}>
+                <span className="progress-index">{n}</span>
+                <span className="progress-symbol">{s}</span>
                 <div>
-                  <h3>{item.t}</h3>
-                  <p>{item.p}</p>
+                  <h3>{t}</h3>
+                  <p>{p}</p>
                 </div>
                 <span className="progress-arrow">↗</span>
               </div>
@@ -626,7 +631,7 @@ export default function LandingPage() {
 
         {/* FINAL CTA */}
         <section className="final-cta section-shell section-pad" id="start" aria-labelledby="final-title">
-          <EmptyImg className="watermark watermark-final" />
+          <ImgSlot className="watermark watermark-final" />
           <div className="final-inner reveal">
             <p className="eyebrow">Your story, still unfolding</p>
             <h2 id="final-title">
@@ -635,17 +640,17 @@ export default function LandingPage() {
               <span>Build from there.</span>
             </h2>
             <p>
-              The Arena gives you a place to learn through practice, discover your strengths, contribute meaningfully,
-              and grow alongside others.
+              The Arena gives you a place to learn through practice, discover your strengths, contribute meaningfully, and
+              grow alongside others.
             </p>
-            <Link className="button button-primary" to="/register">
+            <a className="button button-primary" href="#houses">
               Explore The Arena <span className="button-arrow" aria-hidden="true">
                 ↗
               </span>
-            </Link>
+            </a>
           </div>
           <div className="final-aside">
-            <EmptyImg />
+            <ImgSlot />
             <span>
               LEARN TOGETHER.
               <br />
@@ -659,7 +664,7 @@ export default function LandingPage() {
         <div className="footer-main section-shell">
           <div className="footer-brand">
             <a className="brand brand-footer" href="#top">
-              <EmptyImg className="brand-mark" />
+              <ImgSlot className="brand-mark" />
               <span className="brand-name">
                 <span>THE</span> ARENA
               </span>
@@ -681,14 +686,28 @@ export default function LandingPage() {
           </div>
           <div className="footer-social">
             <p className="footer-label">FOLLOW THE JOURNEY</p>
-            <a href="https://x.com/_THE_ARENA" target="_blank" rel="noopener noreferrer">
+            <a href="https://x.com/_THE_ARENA" target="_blank" rel="noopener noreferrer" aria-label="Follow The Arena on X">
               X / @_THE_ARENA <span aria-hidden="true">↗</span>
             </a>
-            <a href="https://the-arena-1.gitbook.io/the-arena" target="_blank" rel="noopener noreferrer">
+            <a
+              href="https://the-arena-1.gitbook.io/the-arena"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Read The Arena GitBook"
+            >
               GitBook <span aria-hidden="true">↗</span>
             </a>
             <p className="footer-statement">
               A community built for learning, contribution, skill development, and growth.
+            </p>
+            <p className="footer-statement" style={{ marginTop: 12 }}>
+              <Link to="/register" style={{ color: '#91a4ff', fontWeight: 600 }}>
+                Create account ↗
+              </Link>
+              {' · '}
+              <Link to="/login" style={{ color: '#91a4ff', fontWeight: 600 }}>
+                Sign in ↗
+              </Link>
             </p>
           </div>
         </div>
